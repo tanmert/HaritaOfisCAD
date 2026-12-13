@@ -6,7 +6,7 @@ Harita ve kadastro büroları için Windows masaüstü CAD programı. Ölçü no
 
 ## Son sürümü indir
 
-**[HaritaOfis-CAD-setup.exe](https://github.com/tanmert/HaritaOfisCAD/releases/latest/download/HaritaOfis-CAD-setup.exe)**: her zaman en son sürüm. Tanıtım ve indirme sayfası: <https://tanmert.github.io/HaritaOfisCAD/>
+**[HaritaOfis-CAD-setup.exe](https://github.com/tanmert/HaritaOfisCAD/releases/latest/download/HaritaOfis-CAD-setup.exe)**: her zaman en son sürüm. Tanıtım ve indirme sayfası: <https://cad.haritaofis.com/>
 
 Bu sürümde neler var: [sürüm notları](https://github.com/tanmert/HaritaOfisCAD/releases/latest). Bu depoda yalnız son sürüm bulunur.
 
@@ -16,7 +16,7 @@ Bu sürümde neler var: [sürüm notları](https://github.com/tanmert/HaritaOfis
 - **Veri alışverişi:**
   - Açılan dosyalar: NCZ, DXF, DWG ve GeoCAD.
   - İçe aktarılan noktalar: TXT, CSV, NCN ve Excel.
-  - Dışa aktarma: DXF, KML/KMZ ve GeoJSON.
+  - Dışa aktarma: DXF, NCZ, KML/KMZ ve GeoJSON.
 - **İmar:**
   - Parsel üretme.
   - İfraz, tevhit, terk, ihdas ve cins değişikliği.
@@ -26,10 +26,11 @@ Bu sürümde neler var: [sürüm notları](https://github.com/tanmert/HaritaOfis
 - **Arazi modeli:**
   - Üçgen ağı ve eş yükselti eğrileri.
   - Kot yazıları.
-  - Hacim hesabı ve enkesit.
+  - Hacim hesabı ve enkesit; özet, kotlu plan, enkesit paftaları ve kübaj cetvelli PDF hacim raporu.
   - 3B görünüm.
 - **Nokta bulutu, DEM ve ortofoto:**
   - LAS/LAZ nokta bulutu ve GeoTIFF yükseklik verisi (DEM) açılır, 3B'de gösterilir; ortofoto yüzeye giydirilir.
+  - ECW, JPEG2000 ve MrSID altlıklar bilgisayardaki QGIS'in GDAL'ıyla GeoTIFF'e çevrilip eklenir.
   - Sınıflanmamış buluttan zemin süzülür; buluttan ya da DEM'den otomatik plankote, üçgen ağı ve eş yükselti üretilir.
   - Noktalara ve çizgilere yüzeyden kot verilir; kontrol noktalarıyla kot doğruluğu raporlanır (RMSE).
   - 3B'de ve kesitte kotlu nokta, çizgi ve kırık hat çizilir; bordür, şev üstü gibi kenarlar yarı otomatik izlenir.
@@ -44,6 +45,7 @@ Bu sürümde neler var: [sürüm notları](https://github.com/tanmert/HaritaOfis
   - Bileşenli enkesit şablonları, kesit gezgini, verev kesit; kübaj, Brückner ve taşıma, kırmızı kot önerisi.
   - Aplikasyon cetvelleri (Excel, PDF), enkesit ve boykesit paftaları, yol yüzeyi, şevli kotlu plan, LandXML ve ölçüm cihazına aktarım.
   - Duvarlar, kutu menfez, hendek ve otokorkuluk denetimi, eşdüzey kavşak, koridor analizi, güzergah sürümleri.
+- **3B Yapı (deneysel):** TKGM 3B sayısal yapı modelini (M-YapıID.gml) mimari kat planlarından üretir, açar, ön doğrulamadan geçirir ve Yapı Özet Formu çıkarır. [Örnek binayı tarayıcıda 3B gezin](https://cad.haritaofis.com/3b-yapi/).
 - **Hesap:**
   - COGO hesapları.
   - Koordinat dönüşümleri (TUREF ve ED50 TM dilimleri).

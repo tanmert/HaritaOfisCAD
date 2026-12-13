@@ -3,157 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>HaritaOfis CAD — Windows masaüstü CAD programı</title>
-<meta name="description" content="Harita ve kadastro büroları için Windows masaüstü CAD programı: çizim, imar, arazi modeli, nokta bulutu, kazı-şev ve yol projesi tek uygulamada.">
+<title>HaritaOfis CAD — harita büroları için Windows CAD programı</title>
+<meta name="description" content="Harita ve kadastro büroları için ücretsiz Windows masaüstü CAD programı: çizim, imar, arazi modeli, nokta bulutu, kazı-şev, yol projesi ve 3B yapı modeli tek uygulamada.">
 <meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/">
 <link rel="icon" href="ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="stil.css">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="HaritaOfis CAD">
 <meta property="og:title" content="HaritaOfis CAD — ücretsiz indir">
-<meta property="og:description" content="Çizim, imar, arazi modeli, nokta bulutu, kazı-şev ve yol projesi araçları tek Windows uygulamasında.">
-<meta property="og:url" content="https://tanmert.github.io/HaritaOfisCAD/">
-<meta property="og:image" content="https://tanmert.github.io/HaritaOfisCAD/ekran/web/paylasim.jpg">
+<meta property="og:description" content="Çizim, imar, arazi modeli, nokta bulutu, kazı-şev, yol projesi ve 3B yapı modeli tek Windows uygulamasında.">
+<meta property="og:url" content="https://cad.haritaofis.com/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<style>
-  :root {
-    --lacivert: #15365a;
-    --lacivert-koyu: #0d2440;
-    --mavi: #1e88e5;
-    --zemin: #f4f6f9;
-    --kart: #ffffff;
-    --yazi: #1b2430;
-    --soluk: #5b6878;
-    --cizgi: #dde3ea;
-    --golge: 0 1px 2px rgba(13, 36, 64, .06), 0 8px 24px rgba(13, 36, 64, .08);
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
-    color: var(--yazi);
-    background: var(--zemin);
-    line-height: 1.55;
-  }
-  a { color: var(--mavi); }
-  .kap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
-
-  /* Üst bölüm */
-  .ust {
-    background: linear-gradient(160deg, var(--lacivert) 0%, var(--lacivert-koyu) 100%);
-    color: #fff;
-    padding: calc(28px + env(safe-area-inset-top)) 0 112px;
-  }
-  .marka { display: flex; align-items: center; gap: 12px; font-weight: 600; font-size: 20px; letter-spacing: .2px; }
-  .marka img { width: 40px; height: 40px; }
-  h1 { font-size: clamp(26px, 6vw, 42px); line-height: 1.2; margin: 28px 0 12px; font-weight: 700; }
-  .ozet { font-size: clamp(16px, 3.6vw, 19px); color: #d5e2f0; max-width: 680px; margin: 0; }
-
-  .indir-kutu { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 26px; }
-  .indir {
-    display: inline-flex; align-items: center; gap: 10px;
-    background: #fff; color: var(--lacivert);
-    font-weight: 700; font-size: 18px; text-decoration: none;
-    padding: 15px 26px; border-radius: 12px;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, .25);
-  }
-  .indir:active { transform: translateY(1px); }
-  .indir svg { width: 22px; height: 22px; flex: none; }
-  .surum { color: #b9cbe0; font-size: 14px; }
-
-  /* Telefon uyarısı */
-  .telefon {
-    display: none;
-    margin-top: 18px; padding: 14px 16px;
-    background: #e8f1fb; border: 1px solid #c4daf2;
-    border-radius: 12px; font-size: 15px; color: #23405f;
-  }
-  .telefon b { color: var(--lacivert); }
-  .telefon .dugmeler { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-  .telefon button {
-    font: inherit; font-size: 14px; font-weight: 600; cursor: pointer;
-    background: #fff; color: var(--lacivert); border: 1px solid #9fbfe2;
-    padding: 9px 14px; border-radius: 9px;
-  }
-  .mobil .telefon { display: block; }
-
-  /* Ana ekran görüntüsü */
-  .vitrin { margin-top: -84px; }
-  .vitrin figure { margin: 0; }
-  .vitrin img {
-    display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
-    border-radius: 12px; box-shadow: var(--golge); background: #fff; cursor: zoom-in;
-  }
-  .vitrin figcaption { font-size: 14px; color: var(--soluk); margin-top: 10px; text-align: center; }
-
-  h2 { font-size: clamp(21px, 4.6vw, 28px); margin: 52px 0 18px; color: var(--lacivert); }
-
-  /* Ekran görüntüleri: telefonda yana kaydırmalı, geniş ekranda ızgara */
-  .galeri {
-    display: grid; grid-auto-flow: column; grid-auto-columns: 86%;
-    gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory;
-    padding: 4px 20px 14px; margin: 0 -20px;
-    -webkit-overflow-scrolling: touch; scrollbar-width: thin;
-  }
-  .galeri figure {
-    margin: 0; scroll-snap-align: center;
-    background: var(--kart); border-radius: 12px; box-shadow: var(--golge); overflow: hidden;
-  }
-  .galeri img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #e9edf2; cursor: zoom-in; }
-  .galeri figcaption { padding: 12px 14px 14px; font-size: 14.5px; color: var(--soluk); }
-  .galeri figcaption b { color: var(--yazi); display: block; margin-bottom: 2px; }
-  .kaydir-ipucu { font-size: 13px; color: var(--soluk); margin: -8px 0 6px; }
-  @media (min-width: 820px) {
-    .galeri { grid-auto-flow: row; grid-template-columns: repeat(2, 1fr); overflow: visible; padding: 4px 0; margin: 0; }
-    .kaydir-ipucu { display: none; }
-  }
-
-  /* Özellikler */
-  .ozellikler { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
-  .ozellik { background: var(--kart); border-radius: 12px; padding: 16px 18px; box-shadow: var(--golge); }
-  .ozellik h3 { margin: 0 0 6px; font-size: 17px; color: var(--lacivert); }
-  .ozellik p { margin: 0; font-size: 14.5px; color: var(--soluk); }
-
-  .kurulum { background: var(--kart); border-radius: 12px; padding: 18px 20px; box-shadow: var(--golge); }
-  .kurulum ul { margin: 0; padding-left: 20px; }
-  .kurulum li { margin: 6px 0; }
-
-  .alt-indir { text-align: center; margin: 44px 0 8px; }
-  .alt-indir .indir { background: var(--lacivert); color: #fff; }
-
-  footer { color: var(--soluk); font-size: 13px; padding: 28px 0 calc(36px + env(safe-area-inset-bottom)); }
-  footer p { margin: 6px 0; }
-
-  /* Büyütme */
-  dialog {
-    border: 0; padding: 0; background: transparent; max-width: 100vw; max-height: 100vh;
-    width: 100vw; height: 100vh; margin: 0;
-  }
-  dialog::backdrop { background: rgba(8, 16, 28, .92); }
-  dialog .buyuk { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; overflow: auto; }
-  dialog img { max-width: 100%; max-height: 100%; object-fit: contain; }
-  dialog button {
-    position: fixed; top: calc(12px + env(safe-area-inset-top)); right: 12px;
-    width: 44px; height: 44px; border-radius: 50%; border: 0;
-    background: rgba(255, 255, 255, .16); color: #fff; font-size: 26px; line-height: 44px; cursor: pointer;
-  }
-  .bildirim {
-    position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom)); transform: translateX(-50%);
-    background: #1b2430; color: #fff; padding: 10px 16px; border-radius: 10px; font-size: 14px;
-    opacity: 0; transition: opacity .2s; pointer-events: none;
-  }
-  .bildirim.gorunur { opacity: 1; }
-</style>
 </head>
 <body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
 <header class="ust">
   <div class="kap">
-    <div class="marka"><img src="ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</div>
+    <div class="cubuk">
+      <a class="marka" href="./"><img src="ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="#ozellikler">Özellikler</a>
+        <a href="3b-yapi/">3B Yapı</a>
+        <a href="kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
     <h1>Harita büroları için Windows masaüstü CAD programı</h1>
-    <p class="ozet">Kendi işlerimiz için yapay zekâ desteğiyle geliştirdik. Çizim, imar, arazi modeli, nokta bulutu, kazı-şev ve yol projesi araçları tek uygulamada.</p>
+    <p class="ozet">Kendi ofis işlerimiz için yapay zekâ desteğiyle geliştirdik. Çizim, imar, arazi modeli, nokta bulutu, kazı-şev, yol projesi ve 3B yapı modeli tek uygulamada.</p>
     <div class="indir-kutu">
       <a class="indir" id="indir" href="https://github.com/tanmert/HaritaOfisCAD/releases/latest/download/HaritaOfis-CAD-setup.exe" data-goatcounter-click="indir-ust" data-goatcounter-title="İndir düğmesi (üst)">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
@@ -164,7 +44,7 @@
   </div>
 </header>
 
-<main class="kap">
+<main class="kap" id="icerik">
   <section class="vitrin">
     <figure>
       <img src="ekran/web/genel.webp" width="1600" height="900" alt="HaritaOfis CAD ana penceresi: eş yükselti eğrileri üzerinde yol projesi ve şevli kotlu plan" data-buyut>
@@ -180,11 +60,22 @@
     </div>
   </div>
 
+  <h2 id="ozellikler">Neler yapar</h2>
+  <div class="ozellikler">
+    <div class="ozellik"><h3>Çizim ve veri</h3><p>Nokta, çizgi, yay, yazı ve sembol; katmanlar, nesne yakalama. NCZ, DXF, DWG ve GeoCAD açar; TXT, CSV, NCN, Excel nokta alır; DXF, NCZ, KML, GeoJSON verir.</p></div>
+    <div class="ozellik"><h3>İmar</h3><p>Parsel üretme, ifraz, tevhit, terk, ihdas, 18. madde uygulaması, yanılma sınırı denetimi, belge ve raporlar.</p></div>
+    <div class="ozellik"><h3>Arazi modeli</h3><p>Üçgen ağı, eş yükselti eğrileri, kot yazıları, plankote, enkesit, 3B görünüm; hacim hesabı ve kotlu planlı, enkesitli PDF hacim raporu.</p></div>
+    <div class="ozellik"><h3>Nokta bulutu ve altlık</h3><p>LAS/LAZ, GeoTIFF ve dünya dosyalı resim açılır; ECW, JPEG2000 ve MrSID bilgisayardaki QGIS ile çevrilip eklenir. Zemin süzülür, ortofoto yüzeye giydirilir.</p></div>
+    <div class="ozellik"><h3>SlopeX: kazı ve şev</h3><p>Bina temeli ve saha kazısı, kademeli şev, iksa; kazı-dolgu hacmi, kazı planı ve raporlar.</p></div>
+    <div class="ozellik"><h3>InfraX: yol projesi</h3><p>Karayolu Tasarım El Kitabı 2022 kriterleriyle yatay ve düşey tasarım, enkesit, kübaj, aplikasyon cetvelleri ve paftalar.</p></div>
+    <a class="ozellik" href="3b-yapi/"><h3>3B Yapı <span class="etiket">Deneysel</span></h3><p>TKGM 3B sayısal yapı modelini mimari kat planlarından üretir, açar ve yüklemeden önce denetler.</p><span class="devam">Örnek binayı 3B gezin →</span></a>
+  </div>
+
   <h2>Ekran görüntüleri</h2>
   <p class="kaydir-ipucu">Yana kaydırın, büyütmek için dokunun.</p>
   <div class="galeri">
     <figure><img loading="lazy" src="ekran/web/imar.webp" width="1600" height="900" alt="İmar sekmesi ve parsel tablosu" data-buyut><figcaption><b>İmar</b>Parseller, parsel tablosu ve yanılma sınırı denetimi.</figcaption></figure>
-    <figure><img loading="lazy" src="ekran/web/arazi-modeli.webp" width="1600" height="900" alt="Arazi modeli ve eş yükselti eğrileri" data-buyut><figcaption><b>Arazi modeli</b>Ölçü noktalarından üçgen ağı ve kota göre renklenen eş yükselti eğrileri.</figcaption></figure>
+    <figure><img loading="lazy" src="ekran/web/arazi-modeli.webp" width="1600" height="900" alt="Arazi modeli ve eş yükselti eğrileri" data-buyut><figcaption><b>Arazi modeli</b>Ölçü noktalarından üçgen ağı ve eş yükselti eğrileri.</figcaption></figure>
     <figure><img loading="lazy" src="ekran/web/3b-gorunum.webp" width="1600" height="900" alt="Arazi modelinin 3B görünümü" data-buyut><figcaption><b>3B görünüm</b>Arazi yüzeyi, kot lejantı ve alan bilgisi.</figcaption></figure>
     <figure><img loading="lazy" src="ekran/web/slopex.webp" width="1600" height="900" alt="SlopeX kazı tasarımı" data-buyut><figcaption><b>SlopeX</b>Bina temeli kazısı, şevli kazı planı ve canlı şev şeması.</figcaption></figure>
     <figure><img loading="lazy" src="ekran/web/infrax-yatay.webp" width="1600" height="900" alt="InfraX yatay tasarım" data-buyut><figcaption><b>Yol projesi: yatay tasarım</b>Yarıçap ve klotoid girilir; dever ve genişletme hesaplanır.</figcaption></figure>
@@ -192,27 +83,17 @@
     <figure><img loading="lazy" src="ekran/web/infrax-kesit.webp" width="1600" height="900" alt="InfraX kesit gezgini" data-buyut><figcaption><b>Kesit gezgini</b>Dever ve genişletme, şevler, kazı ve dolgu alanları.</figcaption></figure>
     <figure><img loading="lazy" src="ekran/web/infrax-koridor.webp" width="1600" height="900" alt="InfraX koridor analizi" data-buyut><figcaption><b>Koridor analizi</b>Azami eğimi aşmayan aday eksenler ve karşılaştırma tablosu.</figcaption></figure>
     <figure><img loading="lazy" src="ekran/web/nokta-editoru.webp" width="1600" height="900" alt="Nokta editörü" data-buyut><figcaption><b>Nokta editörü</b>Noktalar tablo halinde düzenlenir, aranır ve süzülür.</figcaption></figure>
-  </div>
-
-  <h2>Neler yapar</h2>
-  <div class="ozellikler">
-    <div class="ozellik"><h3>Çizim ve veri</h3><p>Nokta, çizgi, yay, yazı ve sembol; katmanlar, nesne yakalama. NCZ, DXF, DWG açar; TXT, CSV, NCN, Excel nokta alır; DXF, KML, GeoJSON verir.</p></div>
-    <div class="ozellik"><h3>İmar</h3><p>Parsel üretme, ifraz, tevhit, terk, ihdas, 18. madde uygulaması, yanılma sınırı denetimi, belge ve raporlar.</p></div>
-    <div class="ozellik"><h3>Arazi modeli</h3><p>Üçgen ağı, eş yükselti eğrileri, kot yazıları, plankote, hacim hesabı, enkesit ve 3B görünüm.</p></div>
-    <div class="ozellik"><h3>Nokta bulutu ve ortofoto</h3><p>LAS/LAZ ve GeoTIFF açılır; zemin süzülür, buluttan plankote ve eş yükselti üretilir, ortofoto yüzeye giydirilir.</p></div>
-    <div class="ozellik"><h3>SlopeX: kazı ve şev</h3><p>Bina temeli ve saha kazısı, kademeli şev, iksa; kazı-dolgu hacmi, kazı planı ve raporlar.</p></div>
-    <div class="ozellik"><h3>InfraX: yol projesi</h3><p>Karayolu Tasarım El Kitabı 2022 kriterleriyle yatay ve düşey tasarım, enkesit, kübaj, aplikasyon cetvelleri ve paftalar.</p></div>
+    <figure><img loading="lazy" src="3b-yapi/bolumler.webp" width="1600" height="900" alt="3B yapı modeli: bağımsız bölümlere göre renklenmiş odalar" data-buyut><figcaption><b>3B Yapı (deneysel)</b>TKGM 3B sayısal yapı modeli; bağımsız bölümler ve odalar. <a href="3b-yapi/">Örnek binayı 3B gezin →</a></figcaption></figure>
   </div>
 
   <h2>Kurulum</h2>
-  <div class="kurulum">
+  <div class="kutu">
     <ul>
       <li>Windows 10 ya da 11 (64 bit) gerekir.</li>
-      <li>Kurulum dosyası dijital olarak imzalı değildir. Windows “Bilgisayarınız korundu” uyarısı verirse <b>Ek bilgi</b> ▸ <b>Yine de çalıştır</b> ile devam edin.</li>
-      <li>İlk açılışta kayıt istenir: ad ve e-postanızı yazar, e-postanıza gelen 6 haneli kodu girersiniz. Kayıt bir kez yapılır, internet bağlantısı ister; kayıt olmadan program 14 gün açılır.</li>
-      <li>Bir e-postayla en çok 3 bilgisayar kaydolabilir.</li>
-      <li>Kayıtlı bilgisayarda program yeni sürümü açılışta kendisi bulur ve güncellenir.</li>
+      <li>İlk açılışta ad ve e-postanızla kaydolursunuz; e-postanıza gelen 6 haneli kodu girmeniz yeterli. Kayıt olmadan program 14 gün açılır.</li>
+      <li>Kayıtlı bilgisayarda program yeni sürümü kendisi bulur ve güncellenir.</li>
     </ul>
+    <p style="margin-top:10px"><a href="kurulum/">Kurulum, kayıt ve sık sorulanlar →</a></p>
   </div>
 
   <div class="alt-indir">
@@ -221,78 +102,22 @@
       Windows için indir
     </a>
   </div>
-
-  <footer>
-    <p>Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır. Ekran görüntüleri örnek (gerçek olmayan) verilerle alınmıştır.</p>
-    <p><a href="https://github.com/tanmert/HaritaOfisCAD/releases/latest">Bu sürümün notları</a></p>
-    <p>Kayıtta yalnız ad, e-posta ve isteğe bağlı büro adı tutulur; çizim, proje ya da koordinat gönderilmez.</p>
-    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
-    <p>Bu sayfada ziyaretçi sayısı çerez kullanılmadan, kişisel veri toplanmadan sayılır (GoatCounter).</p>
-  </footer>
 </main>
+
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="kurulum/">Kurulum ve kayıt</a><a href="3b-yapi/">3B Yapı</a><a href="gizlilik/">Gizlilik ve kişisel veriler</a><a href="https://github.com/tanmert/HaritaOfisCAD/releases/latest">Bu sürümün notları</a></nav>
+    <p>Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır. Ekran görüntüleri örnek (gerçek olmayan) verilerle alınmıştır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
 
 <dialog id="buyutme" aria-label="Ekran görüntüsü">
   <div class="buyuk"><img alt=""></div>
   <button type="button" aria-label="Kapat">×</button>
 </dialog>
 <div class="bildirim" id="bildirim" role="status"></div>
-
-<script>
-  (function () {
-    var SAYFA = 'https://tanmert.github.io/HaritaOfisCAD/';
-
-    // Telefon / tablet: Windows programı orada çalışmaz; bağlantıyı bilgisayara göndermeyi öner
-    var ua = navigator.userAgent || '';
-    var mobil = /Android|iPhone|iPad|iPod|Mobile/i.test(ua) ||
-      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-    if (mobil) document.documentElement.classList.add('mobil');
-
-    var bildirim = document.getElementById('bildirim');
-    function bildir(m) {
-      bildirim.textContent = m;
-      bildirim.classList.add('gorunur');
-      setTimeout(function () { bildirim.classList.remove('gorunur'); }, 2200);
-    }
-
-    var paylas = document.getElementById('paylas');
-    if (navigator.share) {
-      paylas.hidden = false;
-      paylas.addEventListener('click', function () {
-        navigator.share({ title: 'HaritaOfis CAD', text: 'HaritaOfis CAD — Windows için indir', url: SAYFA }).catch(function () {});
-      });
-    }
-    document.getElementById('kopyala').addEventListener('click', function () {
-      if (navigator.clipboard) {
-        navigator.clipboard.writeText(SAYFA).then(function () { bildir('Bağlantı kopyalandı'); }, function () { bildir(SAYFA); });
-      } else bildir(SAYFA);
-    });
-
-    // Son sürüm bilgisi (olmazsa sabit yazı kalır)
-    fetch('https://api.github.com/repos/tanmert/HaritaOfisCAD/releases/latest')
-      .then(function (y) { return y.ok ? y.json() : null; })
-      .then(function (r) {
-        if (!r || !r.tag_name) return;
-        var a = (r.assets || []).filter(function (x) { return x.name === 'HaritaOfis-CAD-setup.exe'; })[0];
-        var mb = a ? ' · ' + Math.round(a.size / 1048576) + ' MB' : '';
-        var t = r.published_at ? new Date(r.published_at).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
-        document.getElementById('surum').textContent =
-          'Sürüm ' + r.tag_name.replace(/^v/, '') + (t ? ' · ' + t : '') + mb + ' · Ücretsiz, e-postayla kayıt · Windows 10 / 11 (64 bit)';
-      })
-      .catch(function () {});
-
-    // Ekran görüntüsünü büyüt
-    var d = document.getElementById('buyutme');
-    var di = d.querySelector('img');
-    document.querySelectorAll('[data-buyut]').forEach(function (img) {
-      img.addEventListener('click', function () {
-        di.src = img.currentSrc || img.src;
-        di.alt = img.alt;
-        if (d.showModal) d.showModal(); else window.open(di.src);
-      });
-    });
-    d.addEventListener('click', function () { d.close(); });
-  })();
-</script>
+<script src="site.js"></script>
 <!-- Ziyaretçi sayacı (GoatCounter; çerez yok, kişisel veri toplanmaz) -->
 <script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>3B Yapı: TKGM 3B sayısal yapı modeli — HaritaOfis CAD</title>
+<meta name="description" content="HaritaOfis CAD 3B Yapı (deneysel): TKGM 3B sayısal yapı modelini (M-YapıID.gml) mimari kat planlarından üretir, açar ve TKGM doğrulamasına yüklemeden önce denetler. Örnek binayı tarayıcıda 3B gezin.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/3b-yapi/">
+<link rel="icon" href="../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../stil.css">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="3B Yapı: TKGM 3B sayısal yapı modeli — HaritaOfis CAD">
+<meta property="og:description" content="Mimari kat planlarından M-YapıID.gml üretimi, ön doğrulama ve Yapı Özet Formu. Örnek binayı tarayıcıda 3B gezin.">
+<meta property="og:url" content="https://cad.haritaofis.com/3b-yapi/">
+<meta property="og:image" content="https://cad.haritaofis.com/3b-yapi/onizleme.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../"><img src="../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../#ozellikler">Özellikler</a>
+        <a href="./" aria-current="page">3B Yapı</a>
+        <a href="../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <h1>3B Yapı <span class="etiket">Deneysel</span></h1>
+    <p class="ozet">TKGM 3B sayısal yapı modelini (M-YapıID.gml) mimari kat planlarından üretir, açar ve TKGM doğrulamasına yüklemeden önce denetler.</p>
+  </div>
+</header>
+
+<main class="kap" id="icerik">
+  <p class="uyari" style="margin-top:22px"><b>Deneysel.</b> Programda Ayarlar ▸ Gelişmiş ▸ Deneysel ▸ <i>3B yapı modeli</i> işaretlenince açılır. Gerçek bir işte TKGM doğrulamasından geçti; yine de üretilen modeli teslimden önce TKGM doğrulama sitesinde mutlaka kontrol edin.</p>
+
+  <h2 id="ornek">Örnek bina</h2>
+  <div class="goruntu" id="goruntu" data-model="./">
+    <canvas aria-label="Örnek binanın 3B görünümü: sürükleyerek döndürün, tekerlek ya da iki parmakla yakınlaştırın"></canvas>
+    <div class="arac">
+      <div class="grup" role="group" aria-label="Detay düzeyi">
+        <button type="button" data-duzey="lod2" aria-pressed="true">Dış görünüm</button>
+        <button type="button" data-duzey="lod4" aria-pressed="false">Bağımsız bölümler</button>
+        <button type="button" data-duzey="lod1" aria-pressed="false">Kütle</button>
+      </div>
+      <div class="grup sag">
+        <button type="button" data-islem="sifirla" title="Görünümü başa al">Başa al</button>
+        <button type="button" data-islem="tam" title="Tam ekran">Tam ekran</button>
+      </div>
+    </div>
+    <div class="katlar" role="group" aria-label="Kat" hidden></div>
+    <div class="lejant" hidden></div>
+    <div class="yukleniyor">3B görünüm yükleniyor…</div>
+  </div>
+  <p class="goruntu-alt">Sürükleyerek döndürün, tekerlekle ya da iki parmakla yakınlaştırın. <b>Bağımsız bölümler</b> görünümünde odalar ait oldukları bağımsız bölümün rengindedir, ortak alanlar gridir; kat seçerek katlar tek tek incelenir. Model programla üretildi; görünüm programdaki 3B görüntüleyicinin verisinden çizilir. Bina, koordinatlar ve kimlikler uydurmadır.</p>
+  <div class="sayilar">
+    <div><b>3</b><span>kat (zemin + 2)</span></div>
+    <div><b>6</b><span>bağımsız bölüm</span></div>
+    <div><b>27</b><span>oda ve ortak alan</span></div>
+    <div><b>4</b><span>balkon</span></div>
+    <div><b>0</b><span>ön doğrulama hatası</span></div>
+  </div>
+  <p style="margin-top:14px"><a href="M-999000123-A.gml" download data-goatcounter-click="ornek-gml" data-goatcounter-title="Örnek GML indirildi">Örnek GML dosyasını indirin</a> (M-999000123-A.gml) ve programda <i>3B yapı modeli aç</i> ile açın.</p>
+
+  <h2>Görünümler</h2>
+  <p class="kaydir-ipucu">Yana kaydırın, büyütmek için dokunun.</p>
+  <div class="galeri">
+    <figure><img loading="lazy" src="dis.webp" width="1600" height="900" alt="Örnek binanın dış görünümü: kırma çatı, balkonlar, pencereler" data-buyut><figcaption><b>Dış görünüm (LoD2)</b>Duvarlar, kırma çatı, balkonlar, kapı ve pencereler; yeşil çizgi zemin kesişim eğrisi (TIC).</figcaption></figure>
+    <figure><img loading="lazy" src="bolumler.webp" width="1600" height="900" alt="Bağımsız bölümlere göre renklenmiş odalar" data-buyut><figcaption><b>Bağımsız bölümler (LoD4)</b>Odalar ait oldukları bağımsız bölümün renginde, ortadaki merdiven ortak alan.</figcaption></figure>
+    <figure><img loading="lazy" src="kat1.webp" width="1600" height="900" alt="Yalnız 1. katın odaları" data-buyut><figcaption><b>Tek kat</b>1. katın iki dairesi ve ortak merdiven; kapı ve pencereler odalarla birlikte.</figcaption></figure>
+  </div>
+
+  <h2>3B sayısal yapı modeli nedir</h2>
+  <div class="kutu">
+    <p>Kat irtifakı gibi tapu işlemlerinde yapının; katlarıyla, bağımsız bölümleriyle, odalarıyla, kapı-pencere ve balkonlarıyla birlikte üç boyutlu modeli istenir. Model TKGM'nin şartnamesine (Fihrist) uygun CityGML dosyasıdır ve <b>M-YapıID.gml</b> adıyla teslim edilir. Genelge 2025/2, belediyenin ve kadastronun bu modelde neleri denetleyeceğini sayar.</p>
+    <p>HaritaOfis CAD bu modeli harita bürosunun elindeki verilerle, yani mimari proje ve yapı aplikasyon projesiyle, tek programda üretmeyi amaçlar.</p>
+  </div>
+
+  <h2>Nasıl çalışır</h2>
+  <ol class="adimlar">
+    <li><h3>Mimari proje altlık olur</h3><p>Kat planları DWG/DXF olarak eklenir; taranmış proje raster altlık yapılıp ölçeğe getirilir. Paftalar aks noktasıyla birbirine, sonra aplikasyon binasının köşelerine oturtulur (rijit ya da Helmert, kalan fark gösterilir).</p></li>
+    <li><h3>Katlar, bağımsız bölümler ve odalar</h3><p>Kat sınırı, bağımsız bölüm, ortak alan, oda, balkon-teras, kapı, pencere ve iç yapı (merdiven, sütun, asansör) çizimin içine tıklanarak tanımlanır. <i>DWG'den al</i> bir katmandaki kapalı çizgileri topluca alır; oda kullanımı ve bağımsız bölüm numarası plan yazılarından tanınır. Bodrum, dubleks, asma kat, galeri, depo ve eklenti, çok blok desteklenir.</p></li>
+    <li><h3>Çatı</h3><p>Düz çatı döşeme ve parapetle, eğimli çatı düzlemleri mimari çatı planından tıklanarak kurulur: kırma, beşik, mansart, yarım kırma, saçak taşması ve çatı arası.</p></li>
+    <li><h3>Araziye oturtma</h3><p>Model yapı aplikasyon projesinin koordinat sistemine taşınır. Zemin kesişim eğrisi (TIC) aplikasyon binasının kotlu köşelerinden kurulur ve şartnamenin istediği gibi 30 cm aralıkla sıklaştırılır.</p></li>
+    <li><h3>Üretim ve ön doğrulama</h3><p>Program LoD1, LoD2 ve LoD4 düzeylerini içeren GML'i yazar ve TKGM kurallarına göre denetler: kapalı kabuklar, yüzey yönleri, bağımsız bölüm-oda ilişkileri, kod listeleri, alanlar. Model aplikasyon projesiyle karşılaştırılır; Genelge 2025/2 Ek-2 ve Ek-4 kontrol listesi madde madde çıkar. Hata satırına tıklayınca ilgili çizim seçilir.</p></li>
+    <li><h3>Yapı Özet Formu ve teslim</h3><p>Yapı Özet Formu modelden hazırlanır; dosya M-YapıID.gml adıyla kaydedilir ve TKGM doğrulama sitesine yüklenir.</p></li>
+  </ol>
+
+  <h2>Var olan modeli açma</h2>
+  <div class="kutu">
+    <p>Başka bir yazılımla üretilmiş M-YapıID.gml açılır: 3B incelenir, katlara ve bağımsız bölümlere göre süzülür, Yapı Özet Formu çıkarılır, ön doğrulamadan geçirilir ve haritaya eklenir.</p>
+  </div>
+
+  <h2>Sınırlar</h2>
+  <div class="kutu">
+    <ul>
+      <li>Özellik deneyseldir; arayüzü ve davranışı sürümden sürüme değişebilir.</li>
+      <li>Her kat dikey prizma kabul edilir. Tonoz ve kubbe gibi eğri çatılar çizilemez; bloklar arası ortak bodrum desteklenmez.</li>
+      <li>Ön doğrulama TKGM doğrulamasının yerine geçmez; son karar TKGM doğrulama sitesinindir.</li>
+    </ul>
+  </div>
+
+  <div class="alt-indir">
+    <a class="indir" href="https://github.com/tanmert/HaritaOfisCAD/releases/latest/download/HaritaOfis-CAD-setup.exe" data-goatcounter-click="indir-3b" data-goatcounter-title="İndir düğmesi (3B Yapı)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+      Windows için indir
+    </a>
+  </div>
+</main>
+
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../">Ana sayfa</a><a href="../kurulum/">Kurulum ve kayıt</a><a href="../gizlilik/">Gizlilik ve kişisel veriler</a><a href="https://github.com/tanmert/HaritaOfisCAD/releases/latest">Bu sürümün notları</a></nav>
+    <p>Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır. 3B görünüm three.js (MIT lisansı) ile çizilir.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<dialog id="buyutme" aria-label="Görüntü">
+  <div class="buyuk"><img alt=""></div>
+  <button type="button" aria-label="Kapat">×</button>
+</dialog>
+<div class="bildirim" id="bildirim" role="status"></div>
+<script src="../site.js"></script>
+<script type="module">
+  // 3B görünüm yalnız ekrana gelince yüklenir (yaklaşık 140 KB)
+  const kap = document.getElementById('goruntu');
+  const yukle = async () => {
+    try {
+      const gl = document.createElement('canvas').getContext('webgl2') || document.createElement('canvas').getContext('webgl');
+      if (!gl) throw new Error('webgl');
+      const { baslat } = await import('./goruntuleyici.js');
+      await baslat(kap, kap.dataset.model);
+    } catch (e) {
+      kap.querySelector('.yukleniyor').textContent = 'Bu tarayıcıda 3B görünüm açılamadı (WebGL gerekir). Örnek GML dosyasını indirip programda açabilirsiniz.';
+    }
+  };
+  if ('IntersectionObserver' in window) {
+    const g = new IntersectionObserver((l) => { if (l.some((x) => x.isIntersecting)) { g.disconnect(); yukle(); } }, { rootMargin: '200px' });
+    g.observe(kap);
+  } else yukle();
+</script>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
