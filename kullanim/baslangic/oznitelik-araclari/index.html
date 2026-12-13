@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Öznitelikle seç, tematik renklendirme ve öznitelikten yazı — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Objeleri öznitelik değerlerine göre seçer, katmanı öznitelikten renk sınıflarıyla gösterir ve öznitelik değerlerini yazı olarak çizime ekler.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/baslangic/oznitelik-araclari/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Öznitelikle seç, tematik renklendirme ve öznitelikten yazı — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Objeleri öznitelik değerlerine göre seçer, katmanı öznitelikten renk sınıflarıyla gösterir ve öznitelik değerlerini yazı olarak çizime ekler.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/baslangic/oznitelik-araclari/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Başlangıç</a></nav>
+    <h1>Öznitelikle seç, tematik renklendirme ve öznitelikten yazı</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Objeleri öznitelik değerlerine göre seçer, katmanı öznitelikten renk sınıflarıyla gösterir ve öznitelik değerlerini yazı olarak çizime ekler.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Düzenle sekmesi ▸ Öznitelik ▸ <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Öznitelikle seç (ifade)</b>. Katman seçin (ya da tümü) ve ifade yazın: <code>CINS = Tarla VE #alan &gt; 500</code>, <code>ADA = 101..120</code>, <code>NOT içerir &quot;terk&quot;</code>, <code>KOD boş</code>. Alan adı düğmeleri ifadeye eklenir; uyan obje ve nokta sayısı canlı görünür.</p></li>
+<li><p>Karşılaştırmalar: <code>=</code>, <code>!=</code>, <code>&gt;</code>, <code>&lt;</code>, <code>&gt;=</code>, <code>&lt;=</code>, <code>içerir</code>, <code>başlar</code>, <code>biter</code>, <code>boş</code>, <code>dolu</code>; <code>VE</code>, <code>VEYA</code>, <code>DEĞİL</code> ve parantez. Eşitlikte <code>*</code> ve <code>?</code> joker, <code>1..50</code> aralık, <code>A;B</code> liste kullanılabilir. Sanal alanlar: <code>#alan</code>, <code>#uzunluk</code>, <code>#katman</code>, <code>#tur</code>, <code>#metin</code>; noktalarda <code>NO</code>, <code>KOD</code>, <code>Z</code>, <code>ACIKLAMA</code>.</p></li>
+<li><p>&quot;Seç&quot; sonucu seçim yapar ve yaklaşır; &quot;Seçime ekle&quot; mevcut seçimi korur. Seçimle sonra her komut (sil, tabaka değiştir, toplu değiştir…) çalışır.</p></li>
+<li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Tematik renklendir (öznitelikten renk sınıfı)</b>: katman ve öznitelik seçin; benzersiz değerler ya da eşit aralıklı sayısal sınıflar paletle renklenir. Sınıf renklerini ve lejant metinlerini değiştirebilir, kapalı alanları doldurabilirsiniz. Uygula katmanın görüntüsünü değiştirir; obje üretmez, Çizdir çıktısına da uygulanır. Lejant öğesi tematik sınıfları ayrı grup olarak gösterir.</p></li>
+<li><p>Tematik kaldırılınca katman eski rengine döner. Tematik NCZ/DXF'e yazılmaz; renk orada katman rengidir.</p></li>
+<li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Öznitelikten yazı (etiket)</b>: objeleri seçin, şablon yazın (<code>{ADA}/{PARSEL}</code>, <code>{#alan:2} m²</code>). Yazılar kapalı alanın merkezine, çizginin ortasına (çizgiye paralel) ve noktanın sağına seçilen katmanda tek adımda eklenir; alanları boş olan öğeye yazı konmaz. Sayısal değerler (alan, uzunluk, kot) &quot;Ondalık hane&quot; listesinden seçilen kadar ondalıkla yazılır (varsayılan 2); şablonda <code>{#alan:3}</code> gibi yazılan hane önceliklidir.</p></li>
+<li><p>Katmanın alan şeması (Tabaka Özellikleri ▸ Öznitelik) denetlenir: sayı alanına metin, liste dışı değer, geçersiz tarih (YYYY-AA-GG ya da GG.AA.YYYY) ya da zorunlu alanın boşaltılması Mesajlar panelinde uyarı olarak bildirilir; değişiklik yine uygulanır. Programın iç etiketleriyle (uretim, etiket, katman, pafta_…, infrax_… gibi) alan açılamaz; pencere başka bir ad önerir.</p></li></ol>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Öznitelikle seç, tematik renklendirme ve öznitelikten yazı” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

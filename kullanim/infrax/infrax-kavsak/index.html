@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eşdüzey kavşak — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Ana yol ile tali yolun eşdüzey kavşağında köşe kurplarını el kitabının tablolarından kurar, ana yolun enine eğimini tali yola taşır ve kavşak ölçütlerini denetler.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/infrax/infrax-kavsak/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Eşdüzey kavşak — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Ana yol ile tali yolun eşdüzey kavşağında köşe kurplarını el kitabının tablolarından kurar, ana yolun enine eğimini tali yola taşır ve kavşak ölçütlerini denetler.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/infrax/infrax-kavsak/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">InfraX (yol projesi)</a></nav>
+    <h1>Eşdüzey kavşak</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Ana yol ile tali yolun eşdüzey kavşağında köşe kurplarını el kitabının tablolarından kurar, ana yolun enine eğimini tali yola taşır ve kavşak ölçütlerini denetler.</p>
+<p class="onkosul"><b>Önce:</b> Ana ve tali yol aynı projede iki güzergah olmalı, yatay eksenleri kesişmeli. Kot taşıma için ana yolun düşey ekseni gerekir. Kaplama ve platform genişliği o km'ye atanan şablondan, yoksa proje parametrelerinden alınır.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Yol projeleri panelinden ana yolu etkin güzergah yapın ve <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Eşdüzey kavşak</b> penceresini açın.</p></li>
+<li><p>Tali yolu, tasarım taşıtını (P, SU-9, WB-12, WB-19) ve köşe kurbunu (basit, simetrik ya da asimetrik bileşik) seçin.</p></li>
+<li><p>Kesişim km'lerini ve açısını, köşe tablosunda her köşenin dönüş açısını ve kurp elemanlarını okuyun. Yarı genişlikler şablondan gelir; gerekirse elle girin.</p></li>
+<li><p>Kot taşıma tablosunu denetleyip &quot;Tali düşeyine uygula&quot; deyin; noktalar tali yolun düşey eksenine yazılır.</p></li>
+<li><p>&quot;Çizime yaz&quot; ile köşeleri YOL_KAVSAK katmanına yazın; &quot;Kaydet&quot; ile kavşağı ana güzergaha kaydedin.</p></li></ol>
+<p class="uyari"><b>Dikkat:</b> Köşeler kesişimdeki teğetlere paralel kenarlarla kurulur; kavşakta yatay kurp varsa sonuç yaklaşıktır. Görüş üçgenleri, dönüş şeritleri ve kavşak yüzeyi bu sürümde yoktur. Sonuç taslaktır; sorumlu mühendis kontrolü gerekir.</p>
+<nav class="icindekiler" aria-label="İçindekiler"><h2>İçindekiler</h2><ol><li><a href="#koseler">Köşeler</a></li><li><a href="#kot-tasima">Kot taşıma</a></li><li><a href="#denetimler">Denetimler</a></li></ol></nav>
+<section class="bolum" id="koseler"><h3>Köşeler</h3>
+<p>Her köşe, farklı yollara ait iki komşu kolun kaplama kenarları arasındadır. Kenarlar eksenden kaplama yarı genişliği kadar uzakta, kesişimdeki teğete paraleldir. Dönüş açısı 180° eksi kollar arası açıdır ve Tablo 5-14 / 5-15'in en yakın satırına (30°, 45° … 180°) yuvarlanır.</p>
+<div class="tablo-kap"><table><thead><tr><th>Kurp</th><th>Kurulum</th></tr></thead><tbody><tr><td>Basit (Tablo 5-14)</td><td>Yarıçap R'lik yay, kenarlardan öteleme kadar dışarıdaki doğrulara teğet; uçları kenara rakortmanla bağlanır (boyu öteleme × oran). Kaplama köşede genişler</td></tr><tr><td>Simetrik bileşik (Tablo 5-15)</td><td>R1-R2-R1: orta yay kenarlardan öteleme kadar dışarıda; uç yaylar kenarlara ve orta yaya teğet</td></tr><tr><td>Asimetrik bileşik (Tablo 5-15)</td><td>R1-R2-R3 ve iki öteleme</td></tr></tbody></table></div>
+<p>Tabloda değer yoksa (ör. küçük dönüş açısında otomobil) köşe kurulmaz, nedeni yazılır. Bileşik kurp kurulamazsa basit kurp kullanılır. Örnek: WB-12 ve 90°'de basit kurp R 14 m, öteleme 1,2 m, rakortman 10:1; yay köşeden 15,2 m'de başlar (Şekil 5-22).</p>
+</section>
+<section class="bolum" id="kot-tasima"><h3>Kot taşıma</h3>
+<p>Ana yolun yüzeyi (kırmızı kot ve platform enine eğimi, dever dahil) tali eksen boyunca alınır. Ana platform kenarından sonra aynı eğimle en az 20 m sürdürülür (Şekil 5-15). Kesişim, platform kenarı ve 20 m ucu tali düşey eksenine kırık PVI olarak yazılır; aradaki eski PVI'ler kalkar.</p>
+</section>
+<section class="bolum" id="denetimler"><h3>Denetimler</h3>
+<div class="tablo-kap"><table><thead><tr><th>Ölçüt</th><th>Sınır</th></tr></thead><tbody><tr><td>Kesişme açısı</td><td>En az 75° (Bölüm 5.2.5.1)</td></tr><tr><td>Kavşakta yatay ve düşey kurp</td><td>Olmamalı</td></tr><tr><td>Boyuna eğim (kavşak civarı)</td><td>%3; zorunlu hallerde %6 (Bölüm 5.2.5.2)</td></tr><tr><td>Anayol enine eğimi</td><td>%4–6 (Bölüm 5.2.5.3, 5.2.8)</td></tr><tr><td>Tali yolda eğim</td><td>Drenaj için en az %0,5</td></tr><tr><td>Kırık birleşim</td><td>Eğim farkı %2'yi aşarsa düşey kurp gerekir (Bölüm 5.2.5.4)</td></tr></tbody></table></div>
+</section>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../infrax/infrax-kilavuzu/">InfraX kılavuzu: yol projesi (eksen, enkesit, kübaj, cetvel, pafta)</a><span>Bir yol projesini baştan sona kurar: kriter seti ve parametreler, yatay ve düşey eksen, enkesit şablonu, dever, proje kesitleri, kübaj, cetveller, paftalar ve yol yüzeyi.</span></li>
+<li><a href="../../infrax/infrax-yatay-tasarim/">Yatay tasarım: some tablosu, kurp ve geçiş eğrisi</a><span>Yol eksenini some tablosuyla tanımlar, kurp ve geçiş eğrisi büyüklüklerini ve ölçüt denetimini gösterir, ekseni çizime yazar.</span></li>
+<li><a href="../../infrax/infrax-dusey-tasarim/">Düşey tasarım: kırmızı çizgi ve düşey kurplar</a><span>Boykesit üzerinde kırmızı çizgiyi düşey somelerle kurar; düşey kurp boyunu kriter setinden hesaplar ve düşey ölçütleri denetler.</span></li>
+<li><a href="../../infrax/infrax-enkesit-sablonu/">Enkesit şablonu: bileşenler, şevler, hendek ve üstyapı</a><span>Yolun enkesit şablonunu bileşenler, hendek, şevler ve üstyapı tabakalarıyla kurar, örnek yamaçta önizler ve güzergahın km aralığına atar.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Eşdüzey kavşak” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

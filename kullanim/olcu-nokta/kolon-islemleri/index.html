@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kolon işlemleri (nokta formülleri) — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Y, X ve Z kolonlarını yazdığınız formülle topluca değiştirir; örneğin y+100, Y ile X takası, z-5 ya da Z = 0.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/olcu-nokta/kolon-islemleri/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Kolon işlemleri (nokta formülleri) — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Y, X ve Z kolonlarını yazdığınız formülle topluca değiştirir; örneğin y+100, Y ile X takası, z-5 ya da Z = 0.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/olcu-nokta/kolon-islemleri/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Ölçü ve nokta</a></nav>
+    <h1>Kolon işlemleri (nokta formülleri)</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Y, X ve Z kolonlarını yazdığınız formülle topluca değiştirir; örneğin y+100, Y ile X takası, z-5 ya da Z = 0.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Nokta editöründe Düzenle menüsünden &quot;Kolon işlemleri&quot;ni seçin; çizimdeki tüm noktalar için doğrudan <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Kolon işlemleri (nokta formülleri)</b> komutunu da kullanabilirsiniz.</p></li>
+<li><p>&quot;İşlem Görecekler&quot; kutusuna işlenecek nokta adlarını yazın: <code>*</code> hepsi, <code>3B*</code> joker, <code>K1, K5</code> liste, <code>1..50</code> aralık. Nokta editöründe seçili satır varsa yalnız onlar, yoksa süzgeçteki noktalar arasından süzülür.</p></li>
+<li><p>&quot;Y =&quot;, &quot;X =&quot; ve &quot;Z =&quot; kutularına formülleri yazın. Boş bırakılan kolon değişmez. Kutunun altındaki önizleme ilk noktanın sonucunu gösterir.</p></li>
+<li><p>Sık kullanılan işlemler için &quot;Hazır Formüller&quot; listesinden birini seçin; kutular dolar, isterseniz değiştirin.</p></li>
+<li><p>&quot;Tamam&quot;a basın. Nokta editöründe değişiklikler tabloya yazılır ve &quot;Sakla&quot; ile çizime tek Geri al adımı olarak geçer; komut paletinden açtıysanız çizime hemen, tek Geri al adımıyla yazılır.</p></li>
+<li><p>Noktaya bağlı çizgiler ve parseller noktayı izler. Noktaya bağlı olmayan çizgi köşelerinin de taşınması için &quot;Bağlı çizgileri güncelle&quot; açık kalsın.</p></li></ol>
+<div class="girisler"><b>Kullanılan girişler:</b> <span>Enter: bitir</span><span>Esc: komuttan çık</span></div>
+<p class="uyari"><b>Dikkat:</b> Formül hatalıysa ilgili satırın altında ileti çıkar ve hiçbir nokta değişmez. Formülü z kullanan kotsuz noktalar atlanır, sayısı bildirilir.</p>
+<nav class="icindekiler" aria-label="İçindekiler"><h2>İçindekiler</h2><ol><li><a href="#formul-yazimi">Formül yazımı</a></li><li><a href="#ornekler">Örnekler</a></li><li><a href="#atlanan-noktalar">Atlanan noktalar</a></li><li><a href="#sik-hatalar-ve-sorun-giderme">Sık hatalar ve sorun giderme</a></li></ol></nav>
+<section class="bolum" id="formul-yazimi"><h3>Formül yazımı</h3>
+<p>Değişkenler noktanın <strong>eski</strong> değerleridir: <code>y</code>, <code>x</code>, <code>z</code> ve <code>n</code> (nokta adının son sayı grubu: 3B12 için 12). Bütün kolonlar eski değerlerle hesaplanır; bu yüzden <code>Y = x</code>, <code>X = y</code> takası doğru çalışır. Büyük ve küçük harf fark etmez.</p>
+<p>İşlemler: <code>+ - * /</code>, üs için <code>^</code> ve parantez. Fonksiyonlar: <code>abs</code>, <code>round(a; hane)</code>, <code>floor</code>, <code>ceil</code>, <code>sqrt</code>, <code>min</code>, <code>max</code>, <code>sin</code>, <code>cos</code>, <code>tan</code> (açılar grad). Türkçe eşleri: <code>mutlak</code>, <code>yuvarla</code>, <code>karekok</code>. Ondalık ayırıcı noktadır; fonksiyon dışında <code>0,15</code> gibi virgül de kabul edilir.</p>
+<p>Kısaltma: formül bir işlemle başlarsa kendi kolonuna uygulanır. <code>Y</code> kutusundaki <code>+100</code>, <code>y+100</code> demektir; <code>Z</code> kutusundaki <code>-5</code>, <code>z-5</code> demektir. Bir kolona eksi bir sabit vermek için <code>(-5)</code> ya da <code>0-5</code> yazın.</p>
+</section>
+<section class="bolum" id="ornekler"><h3>Örnekler</h3>
+<div class="tablo-kap"><table><thead><tr><th>İstenen</th><th>Y =</th><th>X =</th><th>Z =</th></tr></thead><tbody><tr><td>Doğuya 100 m kaydır</td><td>+100</td><td></td><td></td></tr><tr><td>Y ile X takası</td><td>x</td><td>y</td><td></td></tr><tr><td>Kotu 5 m düşür</td><td></td><td></td><td>-5</td></tr><tr><td>Kotu sıfırla (kotsuzlara da 0 verir)</td><td></td><td></td><td>0</td></tr><tr><td>Kotu santimetreden metreye çevir</td><td></td><td></td><td>z/100</td></tr><tr><td>2 haneye yuvarla</td><td>round(y; 2)</td><td>round(x; 2)</td><td>round(z; 2)</td></tr><tr><td>Nokta numarasını kot yap</td><td></td><td></td><td>n</td></tr></tbody></table></div>
+</section>
+<section class="bolum" id="atlanan-noktalar"><h3>Atlanan noktalar</h3>
+<ul><li>Formülü <code>z</code> kullanan kotsuz nokta atlanır; <code>Z = 0</code> gibi z kullanmayan formül kotsuz noktaya da kot verir.</li><li>Formülü <code>n</code> kullanan, adında sayı olmayan nokta atlanır.</li><li>Kilitli noktalar değişmez. Atlanan noktaların sayısı işlem sonunda bildirilir.</li><li>Sonuç eskisinden 1 µm'den az farklıysa nokta değişmiş sayılmaz. Sonuç yuvarlanmadan yazılır; yuvarlamak için <code>round(y; 2)</code> kullanın.</li></ul>
+</section>
+<section class="bolum" id="sik-hatalar-ve-sorun-giderme"><h3>Sık hatalar ve sorun giderme</h3>
+<div class="tablo-kap"><table><thead><tr><th>Belirti</th><th>Neden</th><th>Çözüm</th></tr></thead><tbody><tr><td>Satırın altında &quot;Bilinmeyen ad&quot;</td><td>Değişken adı yanlış yazılmış</td><td>Yalnız y, x, z ve n kullanın</td></tr><tr><td>&quot;Formül yarım kaldı&quot;</td><td>Formül bir işlemle bitiyor ya da parantez kapanmamış</td><td>Eksik sayıyı ya da parantezi tamamlayın</td></tr><tr><td>&quot;sayı vermedi&quot; iletisi, hiçbir nokta değişmedi</td><td>Bir noktada sıfıra bölme ya da eksi sayının kökü</td><td>Formülü ya da İşlem Görecekler süzgecini düzeltin</td></tr><tr><td>Z kutusuna -5 yazınca kot 5 azaldı</td><td>Başta işlem kısaltmadır (z-5)</td><td>Sabit -5 için (-5) yazın</td></tr><tr><td>Bazı noktalar değişmedi</td><td>Kotsuz, adında sayı yok ya da kilitli</td><td>Sonuç iletisindeki atlanan sayılarına bakın</td></tr></tbody></table></div>
+</section>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../olcu-nokta/nokta-editoru/">Nokta Editörü</a><span>Noktaları tabloda düzenler; değişiklikler Sakla ya da Tamam ile tek Geri al adımı olarak çizime yazılır.</span></li>
+<li><a href="../../baslangic/toplu-kot/">Toplu kot ver / sıfırla</a><span>Seçili noktaların ve objelerin serbest köşelerinin kotuna tek adımda sabit değer, öteleme, sıfır ya da &quot;kotsuz&quot; uygular.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Kolon işlemleri (nokta formülleri)” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

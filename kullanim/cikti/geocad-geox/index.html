@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GeoCAD (.geox) dosyasını açma ve GeoCAD olarak kaydetme — HaritaOfis CAD kullanım</title>
+<meta name="description" content="GeoCAD projesini HaritaOfis CAD'de açar, düzenlenen çizimi yeniden GeoCAD biçiminde yazar.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/cikti/geocad-geox/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="GeoCAD (.geox) dosyasını açma ve GeoCAD olarak kaydetme — HaritaOfis CAD kullanım">
+<meta property="og:description" content="GeoCAD projesini HaritaOfis CAD'de açar, düzenlenen çizimi yeniden GeoCAD biçiminde yazar.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/cikti/geocad-geox/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Çıktı</a></nav>
+    <h1>GeoCAD (.geox) dosyasını açma ve GeoCAD olarak kaydetme</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">GeoCAD projesini HaritaOfis CAD'de açar, düzenlenen çizimi yeniden GeoCAD biçiminde yazar.</p>
+<p class="onkosul"><b>Önce:</b> GeoCAD koordinatları metredir. Koordinat sistemi dosyadan okunur (TUREF/ITRF96 TM dilimi).</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Dosya ▸ Aç ile .geox dosyasını seçin. GeoCAD'in yedeği .$geox da aynı biçimdedir ve açılır. Proje dosya adıyla açılır; koordinat sistemi dosyadaki TM diliminden alınır.</p></li>
+<li><p>Çizimi başka bir projeye eklemek için Dosya ▸ Ekle ▸ <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Çizim ekle (DXF, DWG, GeoCAD)</b> ile .geox seçin. Referans katman ya da Projeye aktar seçilir; birim seçimi GeoCAD'de yoktur (metre).</p></li>
+<li><p>Katmanlar, renkleri, noktalar (ad, Y, X, Z), doğru, çoklu doğru, yay, daire ve yazılar okunur. Taramalar sınır çizgisi (kapalı çoklu doğru) olarak gelir; tarama deseni okunmaz. Okunamayanlar durum çubuğunda &quot;aktarılamayan&quot; olarak yazılır.</p></li>
+<li><p>GeoCAD'den açılan projede Kaydet (Ctrl+S) aynı .geox dosyasına yazar. Koordinat sistemi, görünüm ve yazı tipleri açılan dosyadan korunur; katman tablosu, nesneler ve önizleme yeniden yazılır.</p></li>
+<li><p>Başka bir projeyi GeoCAD'e vermek için Dosya ▸ Kaydet ▸ <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">GeoCAD olarak kaydet (GEOX)</b> (kopya, proje bağlı kalır) ya da Farklı kaydet ile GeoCAD projesi seçin (proje o dosyaya bağlanır).</p></li>
+<li><p>Semboller, resimler ve çizgi tipi/kalınlık GeoCAD dosyasına yazılmaz. Bombeli çoklu doğrular kırık çizgiye açılır. Kotsuz noktalar GeoCAD'in kotsuz işaretiyle (−3548,725) yazılır.</p></li></ol>
+<nav class="icindekiler" aria-label="İçindekiler"><h2>İçindekiler</h2><ol><li><a href="#bilinen-sinirlar">Bilinen sınırlar</a></li></ol></nav>
+<section class="bolum" id="bilinen-sinirlar"><h3>Bilinen sınırlar</h3>
+<ul><li>GeoCAD biçimi belgesizdir; kullanıcı dosyalarının aynı işin NCZ ve DWG'siyle karşılaştırılmasıyla çözüldü. Yazılan dosya HaritaOfis CAD'de geri okunarak denetlenir. GeoCAD'in kendisinde açılıp açılmadığı henüz doğrulanmadı: önemli bir işi GeoCAD'e vermeden önce dosyayı GeoCAD'de açıp deneyin.</li><li>Katman görünürlük ve kilit bayrakları okunmaz; bütün katmanlar görünür açılır.</li><li>Yazı tipi adı ve kalın/italik okunmaz; yazılar projenin varsayılan yazı tipiyle çizilir.</li></ul>
+</section>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../cikti/katman-ayri-kaydet/">Seçili katmanları ayrı proje olarak kaydet</a><span>Seçilen katmanları noktaları, objeleri ve parselleriyle yeni bir projeye (.hoc, NCZ, DXF) yazar; açık proje değişmez.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “GeoCAD (.geox) dosyasını açma ve GeoCAD olarak kaydetme” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

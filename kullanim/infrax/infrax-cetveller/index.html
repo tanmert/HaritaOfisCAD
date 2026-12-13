@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yol cetvelleri, aplikasyon noktaları ve dışa aktarım — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Güzergahın kurp, eleman, özel km, dever, eksen koordinat ve kazık cetvellerini üretir, dosyaya kaydeder, noktaları çizime aktarır; güzergahı LandXML olarak, aplikasyon noktalarını ölçüm cihazına dosya olarak verir.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/infrax/infrax-cetveller/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Yol cetvelleri, aplikasyon noktaları ve dışa aktarım — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Güzergahın kurp, eleman, özel km, dever, eksen koordinat ve kazık cetvellerini üretir, dosyaya kaydeder, noktaları çizime aktarır; güzergahı LandXML olarak, aplikasyon noktalarını ölçüm cihazına dosya olarak verir.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/infrax/infrax-cetveller/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">InfraX (yol projesi)</a></nav>
+    <h1>Yol cetvelleri, aplikasyon noktaları ve dışa aktarım</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Güzergahın kurp, eleman, özel km, dever, eksen koordinat ve kazık cetvellerini üretir, dosyaya kaydeder, noktaları çizime aktarır; güzergahı LandXML olarak, aplikasyon noktalarını ölçüm cihazına dosya olarak verir.</p>
+<p class="onkosul"><b>Önce:</b> Güzergahın yatay ekseni tanımlı olmalı (<b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Yatay tasarım</b>). Kazık cetveli için Kesit gezgininde arazi kesitleri alınmış olmalı (<b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Kesit gezgini</b>).</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Cetveller</b> penceresini açın.</p></li>
+<li><p>Üstteki sekmelerden cetveli seçin: kurp (some), eleman, özel km, dever, eksen koordinat, kenar ve şev kazıkları.</p></li>
+<li><p>Dever ve eksen koordinat cetvelinde aralığı yazın: cetvele aralığın tam katlarındaki km'ler eklenir. Boş bırakırsanız yalnız uçlar ve ana noktalar yazılır.</p></li>
+<li><p>Kazık cetvelinde noktaları seçin: yalnız eksen, platform kenarı ve şev ucu ya da kesitin bütün noktaları.</p></li>
+<li><p>Cetveli &quot;Excel…&quot;, &quot;PDF…&quot; ya da &quot;TXT…&quot; ile kaydedin. Geniş cetveller PDF'te bölümlere ayrılır.</p></li>
+<li><p>Eksen koordinat ve kazık cetvelinde &quot;Çizime aktar&quot; deyin: noktalar proje noktası olarak yazılır; nokta numarası km'dir.</p></li></ol>
+<p class="uyari"><b>Dikkat:</b> Çizime aktarılan noktalar yeniden aktarımda yenilenir; bir çizimde kullandığınız eski nokta silinmez, yerinde kalır.</p>
+<nav class="icindekiler" aria-label="İçindekiler"><h2>İçindekiler</h2><ol><li><a href="#cetveller">Cetveller</a></li><li><a href="#birimler-ve-isaretler">Birimler ve işaretler</a></li><li><a href="#cizime-aktarilan-noktalar">Çizime aktarılan noktalar</a></li><li><a href="#disa-aktarim-landxml-ve-olcum-cihazi">Dışa aktarım: LandXML ve ölçüm cihazı</a></li><li><a href="#duz-metin-dosyasi">Düz metin dosyası</a></li></ol></nav>
+<section class="bolum" id="cetveller"><h3>Cetveller</h3>
+<div class="tablo-kap"><table><thead><tr><th>Cetvel</th><th>İçerik</th></tr></thead><tbody><tr><td>Kurp (some)</td><td>Some koordinatı, semt, some arası, yön, sapma açısı, yarıçap, geçiş eğrisi boyu ve parametresi, teğet boyları, yay ve kurp boyu, dış uzaklık, kurp başı ve sonu</td></tr><tr><td>Eleman</td><td>Aliyman, geçiş eğrisi ve daire yayı: km, boy, baş ve son yarıçap, parametre, yön, semtler, uç koordinatları</td></tr><tr><td>Özel km</td><td>Eksen başı ve sonu, yatay kurp ana noktaları, kırık köşeler, düşey someler, düşey kurp başı, sonu ve dönüm noktası, dever rakortmanı noktaları</td></tr><tr><td>Dever</td><td>Sol ve sağ enine eğim, genişletme; serbest tanımdan gelen satırlar işaretlenir</td></tr><tr><td>Eksen koordinat</td><td>Km, koordinat, semt, kırmızı kot, boyuna eğim; arazi kesiti alınmış km'lerde arazi kotu ve fark</td></tr><tr><td>Kenar ve şev kazıkları</td><td>Her proje kesitinin kodlu noktaları: ofset, koordinat, kot, eksene göre kot farkı</td></tr></tbody></table></div>
+</section>
+<section class="bolum" id="birimler-ve-isaretler"><h3>Birimler ve işaretler</h3>
+<ul><li>Açılar grad, semt Kuzey'den saat yönündedir.</li><li>Km mutlaktır (başlangıç km'si dahil).</li><li>Kesit ofseti eksenin solunda eksi, sağında artıdır.</li><li>Enine eğim dışa doğru aşağı artıdır.</li><li>Dış uzaklık, someden daire yayına en kısa uzaklıktır.</li><li>Kazık kotları proje kotudur (yol yüzeyi, hendek ve şev). Araziyle buluşmayan şevin ucu açıklamada işaretlenir.</li></ul>
+</section>
+<section class="bolum" id="cizime-aktarilan-noktalar"><h3>Çizime aktarılan noktalar</h3>
+<p>Eksen noktaları YOL_APL_EKSEN, kazık noktaları YOL_APL_KAZIK tabakasına yazılır. Kazık noktasının numarası km ve nokta kodudur. Aynı numarada başka bir nokta varsa sonuna sıra numarası eklenir. Noktalar nokta editöründe, aplikasyon çıktılarında ve nokta dışa aktarımında öbür proje noktaları gibi kullanılır. Güzergah silinince bu noktalar da silinir; çizimde kullandıklarınız kalır.</p>
+</section>
+<section class="bolum" id="disa-aktarim-landxml-ve-olcum-cihazi"><h3>Dışa aktarım: LandXML ve ölçüm cihazı</h3>
+<p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Dışa aktarım</b> penceresinde aplikasyon noktaları seçilir: eksen noktaları (aralık ve ana noktalar) ya da kenar ve şev kazıkları (Kesit gezgininde arazi kesitleri alınmış olmalı). Nokta numarası km (kazıkta km ve kod) ya da önek ve sıra olabilir; numaradaki boşluklar &quot;_&quot; olur.</p>
+<p><strong>Ölçüm cihazı dosyası</strong>:</p>
+<ul><li>Leica GSI-16: her nokta bir satır; nokta numarası (en çok 16 karakter), Y (doğu), X (kuzey) ve kot; birim metre, son hane mm. Kot yoksa yazılmaz; kod yazılmaz. Numara 16 karakteri aşarsa pencere nedenini yazar; &quot;önek ve sıra&quot; numarasını seçin.</li><li>Metin (CSV / TXT): sütun sırası (No Y X Z Kod, No X Y Z Kod, kodsuz biçimleri) ve ayırıcı (virgül, noktalı virgül, boşluk, sekme) seçilir; ondalık ayırıcı nokta, 3 ondalık.</li></ul>
+<p>Pencere dosyanın ilk satırlarını önizler. Cihazın kabul ettiği biçimi cihazın kullanım kılavuzundan denetleyin.</p>
+<p><strong>LandXML 1.2</strong>:</p>
+<div class="tablo-kap"><table><thead><tr><th>Bölüm</th><th>İçerik</th></tr></thead><tbody><tr><td>Eksen</td><td>Doğru, daire ve klotoid elemanları; km eşitlikleri</td></tr><tr><td>Kırmızı çizgi</td><td>PVI'ler ve parabolik düşey kurplar</td></tr><tr><td>Enkesitler</td><td>Her kurulan kesitte arazi ve proje noktaları (ofset sol −, sağ +), kazı ve dolgu alanı; verev kesitte açı (derece)</td></tr><tr><td>Aplikasyon noktaları</td><td>Seçilen noktalar, kodlarıyla</td></tr></tbody></table></div>
+<p>Profil ve kesit km'leri eşitliksiz (sürekli) km'dir; km eşitlikleri ayrıca yazılır. Yol yüzeyinin üçgen modeli Arazi Modeli sekmesindeki LandXML kaydıyla verilir. LandXML'den eksen okuma bu sürümde yoktur.</p>
+</section>
+<section class="bolum" id="duz-metin-dosyasi"><h3>Düz metin dosyası</h3>
+<p>Sütunlar sabit genişliklidir, sayılarda ondalık ayırıcı noktadır. Dosyanın başında cetvel adı ve proje bilgisi, sonunda notlar yer alır.</p>
+</section>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../infrax/infrax-kilavuzu/">InfraX kılavuzu: yol projesi (eksen, enkesit, kübaj, cetvel, pafta)</a><span>Bir yol projesini baştan sona kurar: kriter seti ve parametreler, yatay ve düşey eksen, enkesit şablonu, dever, proje kesitleri, kübaj, cetveller, paftalar ve yol yüzeyi.</span></li>
+<li><a href="../../infrax/infrax-yatay-tasarim/">Yatay tasarım: some tablosu, kurp ve geçiş eğrisi</a><span>Yol eksenini some tablosuyla tanımlar, kurp ve geçiş eğrisi büyüklüklerini ve ölçüt denetimini gösterir, ekseni çizime yazar.</span></li>
+<li><a href="../../infrax/infrax-kesit-kubaj/">Proje kesitleri ve kübaj</a><span>Arazi kesitlerini modelden alır, her km'de proje kesitini kurup gezdirir; kesitlerden toprak işi, sıyırma ve üstyapı hacimlerini hesaplar.</span></li>
+<li><a href="../../olcu-nokta/nokta-editoru/">Nokta Editörü</a><span>Noktaları tabloda düzenler; değişiklikler Sakla ya da Tamam ile tek Geri al adımı olarak çizime yazılır.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Yol cetvelleri, aplikasyon noktaları ve dışa aktarım” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

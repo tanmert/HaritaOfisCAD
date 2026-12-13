@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Makro düzenleyici (JavaScript ile otomasyon) — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Tekrarlanan işleri JavaScript makrosuyla otomatikleştirir; makro projenin kopyasında çalışır, sonuç tek Ctrl+Z ile geri alınır.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/baslangic/makro/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Makro düzenleyici (JavaScript ile otomasyon) — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Tekrarlanan işleri JavaScript makrosuyla otomatikleştirir; makro projenin kopyasında çalışır, sonuç tek Ctrl+Z ile geri alınır.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/baslangic/makro/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Başlangıç</a></nav>
+    <h1>Makro düzenleyici (JavaScript ile otomasyon)</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Tekrarlanan işleri JavaScript makrosuyla otomatikleştirir; makro projenin kopyasında çalışır, sonuç tek Ctrl+Z ile geri alınır.</p>
+<p class="onkosul"><b>Önce:</b> Açık bir proje. Makro ağa ve dosyalara erişemez; parselleri yalnız okuyabilir.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Ölçülendir ▸ Analiz ▸ <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Makro düzenleyici</b> ya da komut paletinde &quot;makro&quot;. Hazır iş için &quot;Hazır makrolar…&quot; listesinden (ya da alttaki Hazır makrolar sekmesinden) seçin: sık kullanılan işler (kot sıfırla, nokta çek, çakışan yazılar, grid noktalama, biçim boya, üçgen model sınırı…) ve örnekler. Parametreleri ayarlayıp Çalıştır.</p></li>
+<li><p>Kodun başındaki <code>// @makro ad</code>, <code>// @aciklama …</code> ve <code>// @parametre ad tür varsayılan açıklama</code> satırları makroyu tanımlar. Parametreler editörün üstünde kutu olarak çıkar (tür: sayi, metin, boole, secenek:a,b).</p></li>
+<li><p>Kullanılabilenler: <code>proje</code> (katmanlar, noktalar, objeler, parseller, <code>sec('CINS = Tarla')</code>, <code>araziKotu</code>), objede <code>koseler</code> (kotlu, yazılabilir), <code>merkez</code>, <code>kapsam</code>; <code>secim</code> (başlarken seçili öğeler), <code>parametre</code>, <code>komut</code> (program komutları, ör. <code>await komut.tampon({ ogeler, mesafe: 10 })</code>), <code>hesap</code> (mesafe, semt, polar, alan, ağırlık merkezi, içinde mi, en yakın), <code>mesaj</code>, <code>uyari</code>, <code>rapor.tablo</code>. Nokta yazınca öneriler çıkar.</p></li>
+<li><p>Çalıştır (F5): kod ayrı bir iş parçacığında, projenin kopyasında çalışır. Bitince değişiklikler tek geri alma adımı olarak projeye uygulanır; Ctrl+Z hepsini geri alır. Hata olursa satırıyla gösterilir, proje değişmez. Büyük çizim (hızlı görüntüleme kipi) olarak açılan dosyada da makro bütün kayıtları görür: <code>proje.noktalar()</code>, <code>proje.nesneler()</code>, katman listeleri, <code>proje.nokta(no)</code>, <code>sec(...)</code> ve <code>secim</code> büyük çizimdeki nokta ve objeleri de verir. Okumak kaydı açmaz. Bir özelliği yazınca (<code>z</code>, <code>kod</code>, <code>koseler</code>, <code>oznitelikYaz</code>, <code>katman</code>…) ya da öğeyi değiştiren bir komut çağırınca (<code>komut.kaydir</code>, <code>komut.alanBirlestir</code>…) kayıt kendiliğinden düzenlemeye açılır, öğenin <code>id</code>si aynı kalır; açma da aynı Ctrl+Z adımına girer. <code>komut.tampon</code> ve <code>komut.oznitelikleBirlestir</code> kayıtları açmadan okur. <code>sil()</code> büyük çizim kaydını açmadan siler.</p></li>
+<li><p>Uzun süren ya da takılan makroyu Durdur ile kesin; 30 saniyede kendiliğinden durur.</p></li>
+<li><p>Tablolar Çıktı bölümünde görünür, CSV olarak kaydedilir. &quot;Komut kapsamı&quot; sekmesi hangi komutun makroda karşılığı olduğunu gösterir.</p></li>
+<li><p>Kaydet (.js) düz dosya yazar. Paket (.hom) makroyu bu bilgisayardaki yazar anahtarınızla imzalar. Açan kişi değiştirilmediğini ve anahtar parmak izini görür. Kod pakette okunabilir durur; şifreleme yoktur.</p></li>
+<li><p>İmzasız ya da imzası bozuk paketi kaynağından emin değilseniz çalıştırmayın. Makro ağa, dosyalara ve malik/takyidat bilgisine yine de erişemez.</p></li></ol>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../baslangic/oznitelik-araclari/">Öznitelikle seç, tematik renklendirme ve öznitelikten yazı</a><span>Objeleri öznitelik değerlerine göre seçer, katmanı öznitelikten renk sınıflarıyla gösterir ve öznitelik değerlerini yazı olarak çizime ekler.</span></li>
+<li><a href="../../olcu-nokta/tampon-birlestir/">Tampon (buffer) ve öznitelikle birleştirme</a><span>Seçilen öğelerin çevresinde verilen mesafede alan üretir (tampon) ya da aynı öznitelik değerli alanları sınırlarını kaldırarak birleştirir (dissolve).</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Makro düzenleyici (JavaScript ile otomasyon)” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

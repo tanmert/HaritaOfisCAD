@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Röperli kroki — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Bina köşelerini iki röper ölçüsüyle zemine bağlayan TKGM/LİHKAB tipi A4 dikey röperli krokiyi, köşe koordinatları, röper ölçüleri ve yapı kotları tablolarıyla ayrı bir koordinatlı proje olarak hazırlar.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/imar/roperli-kroki/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Röperli kroki — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Bina köşelerini iki röper ölçüsüyle zemine bağlayan TKGM/LİHKAB tipi A4 dikey röperli krokiyi, köşe koordinatları, röper ölçüleri ve yapı kotları tablolarıyla ayrı bir koordinatlı proje olarak hazırlar.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/imar/roperli-kroki/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">İmar</a></nav>
+    <h1>Röperli kroki</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Bina köşelerini iki röper ölçüsüyle zemine bağlayan TKGM/LİHKAB tipi A4 dikey röperli krokiyi, köşe koordinatları, röper ölçüleri ve yapı kotları tablolarıyla ayrı bir koordinatlı proje olarak hazırlar.</p>
+<p class="onkosul"><b>Önce:</b> Parsel oluşturulmuş, binalar kapalı çoklu doğru olarak çizilmiş olmalı.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Çizimde parseli ve binaların kapalı çoklu doğrularını birlikte seçin. Parsel seçilmezse &quot;Parseller / alanlar&quot; alanına adını yazın (ör. <code>101/5</code>); bina seçili kalır.</p></li>
+<li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Belge ve raporlar (kroki şablonları)</b> düğmesine basın ve soldaki listeden &quot;Yapı Ruhsatı › Röperli Kroki&quot;yi seçin.</p></li>
+<li><p>Röper noktaları varsayılan olarak parsel köşeleridir. Sabit tesis noktalarını (elektrik direği, rögar, komşu bina köşesi) da kullanmak için bunları bir katmana nokta olarak koyun ve &quot;Ek röper noktaları (katman)&quot; listesinden seçin; binaların 100 m çevresindeki noktalar alınır.</p></li>
+<li><p>Her bina köşesine iki röper ölçüsü seçilir: en yakın uygun nokta ve köşede onunla 30°–150° açı yapan en yakın nokta. Ölçü çizgisi bina içinden geçmez. &quot;En uzun röper ölçüsü (m)&quot; bunun üstündeki uzaklıkları dışarıda bırakır.</p></li>
+<li><p>Her blok için mimari projeden temel altı, ±0.00 ve subasman kotunu girin. Kotlar YAPI KOTLARI tablosuna ve kroki projesindeki bina kopyasına yazılır; temel ve ±0.00 yapı aplikasyon projesiyle ortaktır.</p></li>
+<li><p>&quot;Tamam&quot;a basın, kutuyu yerleştirin ve Enter'a basın. Röperli kroki ayrı ve koordinatlı bir proje olarak açılır. Çıktıyı Çizdir ▸ &quot;Paftadan al&quot; ile alın.</p></li></ol>
+<nav class="icindekiler" aria-label="İçindekiler"><h2>İçindekiler</h2><ol><li><a href="#paftada-neler-var">Paftada neler var</a></li><li><a href="#uyarilar">Uyarılar</a></li></ol></nav>
+<section class="bolum" id="paftada-neler-var"><h3>Paftada neler var</h3>
+<ul><li>Parsel ve komşular, binalar (birden çoksa blok adı), köşe numaraları (tek binada Y1, Y2 …; çok blokta A-Y1, B-Y1 …), bina kenar ölçüleri, parsel sınırına dik uzaklıklar.</li><li>Röper ölçüleri: köşeden röper noktasına kesik çizgi ve uzunluk (ROPER_OLCU katmanı). Parsel köşesi olmayan röper noktaları daireyle işaretlenip adı yazılır.</li><li>Tablolar: BİNA KÖŞE KOORDİNATLARI, RÖPER ÖLÇÜLERİ, YAPI KOTLARI (blok, temel altı, ±0.00, subasman).</li><li>Antette büro logosu, firma ve iletişim, koordinat ve kot sistemi; il/ilçe, mahalle, ada/parsel, pafta, alan, yapı sahibi; düzenleyen mühendis, oda sicil no, tarih ve imza kutusu.</li></ul>
+</section>
+<section class="bolum" id="uyarilar"><h3>Uyarılar</h3>
+<ul><li>Röperi bulunamayan ya da iki röperi uygun açıyla bulunamayan köşeler pencerede ve kroki uyarılarında listelenir; röper noktası ekleyin ya da uzaklık sınırını artırın.</li><li>Biçim TKGM/LİHKAB röperli kroki düzenine göre hazırlanmıştır; kurumunuzun istediği bir örnek varsa şablonu &quot;Şablonu düzenle&quot; ile ona göre değiştirebilirsiniz.</li></ul>
+</section>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../imar/belge-ve-raporlar/">Belge ve raporlar: koordinatlı kroki projesi</a><span>Seçilen ya da adı yazılan parseller ve kapalı alanlar için krokiyi ayrı ve koordinatlı bir proje olarak hazırlar. Referans projenin çizimi değişmez.</span></li>
+<li><a href="../../imar/yapi-aplikasyon/">Yapı aplikasyon projesi ve zemin kotları</a><span>Parsel ve bina köşelerine zemin kotu sembolü, kot ve numara yazar; Yapı Aplikasyon Projesi ve Genel Vaziyet Aplikasyon Planı paftalarını dijital proje yönetmeliğine (HR katmanları, EK-2 dosya adı, PDF/A) uygun hazırlar.</span></li>
+<li><a href="../../imar/plankote/">Plankote paftası</a><span>Yapı ruhsatına esas plankoteyi, büro antetli ve parsel köşe kotlu ayrı bir koordinatlı proje olarak hazırlar; kâğıt ve ölçek parsele göre kendiliğinden seçilir.</span></li>
+<li><a href="../../cikti/cikti-al/">Çıktı alma (çizdir, PDF, pafta)</a><span>Çizimi seçilen ölçek ve kağıtla yazıcıya ya da PDF'e gönderir; gerekirse pafta üretir.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Röperli kroki” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

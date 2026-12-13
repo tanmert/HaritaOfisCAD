@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PostGIS ile katman eşitleme (yol, bina, altyapı) — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Parsel dışı bir katmanın çizgi ve alanlarını PostGIS tablosuyla anahtar sütununa göre karşılaştırır; seçilen farkları projeye alır ya da tabloya gönderir.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/baslangic/postgis-katman/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="PostGIS ile katman eşitleme (yol, bina, altyapı) — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Parsel dışı bir katmanın çizgi ve alanlarını PostGIS tablosuyla anahtar sütununa göre karşılaştırır; seçilen farkları projeye alır ya da tabloya gönderir.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/baslangic/postgis-katman/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Başlangıç</a></nav>
+    <h1>PostGIS ile katman eşitleme (yol, bina, altyapı)</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Parsel dışı bir katmanın çizgi ve alanlarını PostGIS tablosuyla anahtar sütununa göre karşılaştırır; seçilen farkları projeye alır ya da tabloya gönderir.</p>
+<p class="onkosul"><b>Önce:</b> Masaüstü uygulaması ve PostGIS bağlantısı. Tablo çizgi ya da alan türlü olmalı (geometry_columns); nokta tabloları henüz desteklenmez.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Veri tabanı (PostGIS) eşitleme</b> penceresinde bağlanın, &quot;Eşitlenecek&quot; listesinden &quot;Katman objeleri&quot;ni seçip Tabloları listele'ye basın.</p></li>
+<li><p>Tabloyu, projedeki katmanı ve anahtar sütununu seçin. Anahtar objede aynı adlı öznitelikle eşleşir (ör. yol_id). Eşitlenecek sütunlar da objede aynı adla aranır.</p></li>
+<li><p>Karşılaştır: her obje &quot;Aynı&quot;, &quot;Farklı&quot;, &quot;Yalnız projede&quot;, &quot;Yalnız veri tabanında&quot; ya da &quot;Anahtarı yok&quot; olarak listelenir; farklarda geometri sapması ve değişen değerler yazar.</p></li>
+<li><p>Anahtarı boş objelere &quot;Anahtarı olmayanlara numara ver&quot; ile tablodaki ve katmandaki en büyük numaradan devam eden numara verilir (tek geri alma adımı). Aynı anahtar iki objede varsa ikisi de gönderilmez.</p></li>
+<li><p>Seçilenleri projeye al: tablodaki geometri ve değerler projeye yazılır, tek Ctrl+Z ile geri alınır. Alınan köşeler serbest koordinattır; çok parçalı kayıtta ilk parça, alanda dış halka gelir.</p></li>
+<li><p>Seçilenleri gönder: obje tabloda anahtarla bulunup güncellenir, yoksa eklenir. Onay ister ve veri tabanında geri alınamaz. Değerler sütun türüne çevrilir; koordinatlar PostGIS'te tablo sistemine dönüştürülür.</p></li>
+<li><p>Hiçbir şey kendiliğinden silinmez ya da üzerine yazılmaz. Parseller bu yoldan gitmez; parsel eşitlemesi malik ve takyidatı hiç göndermez.</p></li></ol>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../baslangic/geopackage/">GeoPackage (GPKG) ekle ve kaydet</a><span>GeoPackage dosyasındaki obje tablolarını öznitelikleriyle yeni katmanlara aktarır; seçili katmanları GeoPackage olarak kaydeder.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “PostGIS ile katman eşitleme (yol, bina, altyapı)” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

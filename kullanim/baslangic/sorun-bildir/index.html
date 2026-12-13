@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sorun bildir (hata günlüğü ve sorun paketi) — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Karşılaşılan hatayı açıklama, sürüm bilgisi ve programın hata günlüğüyle bir zip dosyasına koyar; dosyayı siz gönderirsiniz.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/baslangic/sorun-bildir/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Sorun bildir (hata günlüğü ve sorun paketi) — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Karşılaşılan hatayı açıklama, sürüm bilgisi ve programın hata günlüğüyle bir zip dosyasına koyar; dosyayı siz gönderirsiniz.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/baslangic/sorun-bildir/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Başlangıç</a></nav>
+    <h1>Sorun bildir (hata günlüğü ve sorun paketi)</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Karşılaşılan hatayı açıklama, sürüm bilgisi ve programın hata günlüğüyle bir zip dosyasına koyar; dosyayı siz gönderirsiniz.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Ayarlar ▸ Program ▸ Sorun bildir… ya da komut paletinde (Ctrl+K) <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Sorun bildir</b>.</p></li>
+<li><p>Ne yapıyordunuz, ne bekliyordunuz ve ne oldu, kısaca yazın.</p></li>
+<li><p><strong>Paketi kaydet…</strong> ile zip dosyasının yerini seçin. Tarayıcı sürümünde dosya indirilir.</p></li>
+<li><p>Zip dosyasını, varsa ekran görüntüsü ve örnek dosyayla birlikte destek için gönderin.</p></li></ol>
+<nav class="icindekiler" aria-label="İçindekiler"><h2>İçindekiler</h2><ol><li><a href="#pakette-ne-var">Pakette ne var</a></li><li><a href="#program-yavassa-performans-kaydi">Program yavaşsa: performans kaydı</a></li><li><a href="#gunluk-dosyasi">Günlük dosyası</a></li><li><a href="#bir-bolum-cokerse">Bir bölüm çökerse</a></li></ol></nav>
+<section class="bolum" id="pakette-ne-var"><h3>Pakette ne var</h3>
+<ul><li>Yazdığınız açıklama</li><li>Sürüm, ekran, işlemci çekirdeği, bellek ve ekran kartı bilgisi</li><li>Bu oturumdaki hata ve uyarılar</li><li>Programın günlük dosyaları (masaüstü)</li></ul>
+<p>Proje verisi, dosya adları ve ayarlar pakete girmez. Program paketi hiçbir yere göndermez; göndermeden önce zip'i açıp bakabilirsiniz.</p>
+</section>
+<section class="bolum" id="program-yavassa-performans-kaydi"><h3>Program yavaşsa: performans kaydı</h3>
+<ol><li>Sorun bildir penceresinde <strong>Performans kaydını başlat</strong>'a basın. Pencere kapanır, durum çubuğunun sağında kırmızı <strong>● Kaydı durdur</strong> düğmesi görünür.</li><li>Yavaş bulduğunuz işleri her zamanki gibi yapın: dosyayı açın, tümünü gösterin, yakınlaştırıp uzaklaştırın, kaydırın, parsel numarasıyla arayın.</li><li><strong>● Kaydı durdur</strong>'a basın ve JSON dosyasının yerini seçin. Dosyayı destek için gönderin.</li></ol>
+<p>Kayıtta şunlar var:</p>
+<ul><li>dosya açmanın adımları ve ilk tam görüntüye kadar geçen süre,</li><li>her ekran karesinin çizim süresi, ekran ölçeğiyle birlikte,</li><li>takılmalar ve programı donduran uzun işler,</li><li>arama süreleri ve bellek,</li><li>projedeki nesne sayıları.</li></ul>
+<p>Proje içeriği, dosya adları ve aradığınız metin kayda girmez.</p>
+</section>
+<section class="bolum" id="gunluk-dosyasi"><h3>Günlük dosyası</h3>
+<p>Program açılışı, uyarıları, hataları ve çökmeleri günlük dosyasına yazar. Koordinat, malik adı ya da dosya içeriği yazılmaz. Dosya <code>%LOCALAPPDATA%\com.haritaofis.cad\logs</code> klasöründedir; tam yol Sorun bildir penceresinde görünür. Günlük 1 MB'ı geçince yenisine geçilir; en çok iki eski dosya tutulur.</p>
+</section>
+<section class="bolum" id="bir-bolum-cokerse"><h3>Bir bölüm çökerse</h3>
+<ul><li>Panel, tablo ya da 3B görünüm çizilirken hata olursa o bölümün yerinde &quot;… hata verdi&quot; kutusu çıkar. Programın geri kalanı ve proje çalışmaya devam eder.</li><li><strong>Yeniden dene</strong> bölümü sıfırdan açar. <strong>Sorun bildir…</strong> bu pencereyi çöken bölümün adıyla açar.</li><li>Programın tamamı çökerse <strong>Sorun paketini kaydet…</strong> ile paketi kaydedin, sonra <strong>Programı yeniden yükle</strong> ile devam edin.</li></ul>
+</section>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../baslangic/mesaj-paneli/">Mesajlar paneli (bildirim geçmişi)</a><span>Programın bildirimlerini (komut sonuçları, uyarılar, hatalar) saatiyle ve türüyle listeler; bildirimler yalnız burada görünür.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Sorun bildir (hata günlüğü ve sorun paketi)” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

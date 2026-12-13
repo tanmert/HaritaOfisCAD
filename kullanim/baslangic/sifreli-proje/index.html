@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Şifreli proje (.hocs) — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Projeyi parolayla şifreli .hocs dosyası olarak kaydeder; dosya parolasız açılamaz, kopyalansa da okunamaz.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/baslangic/sifreli-proje/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Şifreli proje (.hocs) — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Projeyi parolayla şifreli .hocs dosyası olarak kaydeder; dosya parolasız açılamaz, kopyalansa da okunamaz.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/baslangic/sifreli-proje/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Başlangıç</a></nav>
+    <h1>Şifreli proje (.hocs)</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Projeyi parolayla şifreli .hocs dosyası olarak kaydeder; dosya parolasız açılamaz, kopyalansa da okunamaz.</p>
+<p class="onkosul"><b>Önce:</b> Masaüstü uygulaması. Parola unutulursa proje açılamaz; kurtarma yolu yoktur.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Dosya ▸ Kaydet ▸ <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Şifreli kaydet (.hocs)</b>: dosya adını seçin, parolayı iki kez girin (en az 8 karakter). Proje bundan sonra bu dosyaya şifreli olarak otomatik kaydedilir; eski .hoc dosyası olduğu gibi kalır, isterseniz silin.</p></li>
+<li><p>Yeni proje ve Farklı kaydet pencerelerinde de dosya türü olarak &quot;Şifreli HaritaOfis CAD projesi (.hocs)&quot; seçilebilir.</p></li>
+<li><p>&quot;Bu bilgisayarda hatırla&quot; işaretlenirse parola Windows Kimlik Bilgisi Yöneticisi'nde, dosya yoluna bağlı saklanır ve bu Windows kullanıcısıyla açılışta sorulmaz. Ortak bilgisayarda işaretlemeyin.</p></li>
+<li><p>.hocs açılırken parola sorulur; yanlışsa yeniden sorulur. Dosya taşınırsa ya da saklı parola eskiyse yine sorulur.</p></li>
+<li><p>Parolayı değiştirmek için proje açıkken <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Proje parolasını değiştir</b>: dosya yerinde yeniden şifrelenir.</p></li>
+<li><p>Şifresiz kopya için Farklı kaydet ile .hoc seçin. Programın eski sürümleri .hocs açamaz; DXF, NCZ ve GeoJSON gibi dışa aktarımlar şifresizdir.</p></li>
+<li><p>Şifreleme SQLCipher 4 düzenindedir (AES-256): projenin tamamı, otomatik kayıt günlüğü ve sürüm yükseltme öncesi yedek şifrelidir. Malik ve takyidat bilgisi içeren projelerde önerilir.</p></li></ol>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../baslangic/proje-olustur/">Proje oluşturma ve koordinat sistemi</a><span>Yeni bir .hoc projesi açar ve çalışılacak koordinat sistemini seçer.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Şifreli proje (.hocs)” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

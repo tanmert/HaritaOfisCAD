@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KML / KMZ olarak kaydetme (Google Earth) — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Seçilen katmanları öznitelikleriyle birlikte Google Earth ve KML okuyan programlarda açılacak dosyaya yazar.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/cikti/kml-kaydet/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="KML / KMZ olarak kaydetme (Google Earth) — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Seçilen katmanları öznitelikleriyle birlikte Google Earth ve KML okuyan programlarda açılacak dosyaya yazar.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/cikti/kml-kaydet/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Çıktı</a></nav>
+    <h1>KML / KMZ olarak kaydetme (Google Earth)</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Seçilen katmanları öznitelikleriyle birlikte Google Earth ve KML okuyan programlarda açılacak dosyaya yazar.</p>
+<p class="onkosul"><b>Önce:</b> Projenin koordinat sistemi tanımlı olmalı (TUREF ya da ED50 dilimi). ED50 projesinde pencere WGS84'e geçiş için EPSG:1784 (±2 m, görsel) onayı ister.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Dosya ▸ Kaydet ▸ <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">KML / KMZ olarak kaydet (Google Earth)</b> ya da Hesap sekmesi ▸ Çıktı grubundaki KML düğmesi.</p></li>
+<li><p>Yazılacak katmanları işaretleyin. Görünür katmanlar seçili gelir; üçgen modeli (ÜÇGEN…) katmanları dosyayı büyüttüğü için seçili gelmez. Raster ve altlık katmanları yazılmaz; büyük çizim (hızlı görüntüleme kipi) kayıtları kendi katmanlarıyla yazılır.</p></li>
+<li><p>Noktalar, yazılar ve parseller isteğe bağlıdır. Noktanın no, kod, kot ve açıklaması; objenin öznitelikleri; parselin ada, parsel, mahalle, pafta, cins ve tescil alanı ExtendedData olarak yazılır. Malik ve takyidat bilgisi hiçbir zaman yazılmaz.</p></li>
+<li><p>Biçimi seçin: KMZ (sıkıştırılmış, önerilir) ya da KML. Kaydet'e basıp dosya yerini verin.</p></li>
+<li><p>Her katman Google Earth'te ayrı klasör olur; renk ve kalınlık katmandan, nesneye özel renk varsa nesneden gelir. Kapalı çoklu doğrular ve parseller yarı saydam alan olarak, yazılar etiket olarak görünür.</p></li>
+<li><p>Koordinatlar projenin sisteminden WGS84 boylam/enleme çevrilir. Kot yazılmaz; Google Earth objeleri zemine oturtur. Kot noktalarda öznitelik olarak durur.</p></li></ol>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../cikti/cikti-al/">Çıktı alma (çizdir, PDF, pafta)</a><span>Çizimi seçilen ölçek ve kağıtla yazıcıya ya da PDF'e gönderir; gerekirse pafta üretir.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “KML / KMZ olarak kaydetme (Google Earth)” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

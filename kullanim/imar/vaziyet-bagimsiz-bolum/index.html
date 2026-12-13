@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vaziyet planı ve bağımsız bölüm planı — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Vaziyet planını ve her kat için bağımsız bölüm planını, büro düzenindeki bilgi kutusu, koordinat ve bağımsız bölüm tabloları ve imza bloğuyla ayrı koordinatlı projeler olarak hazırlar.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/imar/vaziyet-bagimsiz-bolum/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Vaziyet planı ve bağımsız bölüm planı — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Vaziyet planını ve her kat için bağımsız bölüm planını, büro düzenindeki bilgi kutusu, koordinat ve bağımsız bölüm tabloları ve imza bloğuyla ayrı koordinatlı projeler olarak hazırlar.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/imar/vaziyet-bagimsiz-bolum/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">İmar</a></nav>
+    <h1>Vaziyet planı ve bağımsız bölüm planı</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Vaziyet planını ve her kat için bağımsız bölüm planını, büro düzenindeki bilgi kutusu, koordinat ve bağımsız bölüm tabloları ve imza bloğuyla ayrı koordinatlı projeler olarak hazırlar.</p>
+<p class="onkosul"><b>Önce:</b> Parsel oluşturulmuş, bina kapalı çoklu doğru olarak çizilmiş olmalı. Bağımsız bölüm planı için mimarın kat planı projeye eklenmiş (Ctrl ile bırakma ya da Çizim ekle, iki noktayla yerine oturtma) ve bağımsız bölümler ayrı bir katmanda kapalı çoklu doğru olarak çizilmiş olmalı.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Parseli ve binanın kapalı çoklu doğrusunu birlikte seçin. Bağımsız bölüm planı için önce mimarın kat planını (DWG/DXF) projeye ekleyip yerine oturtun ve her bağımsız bölümü ayrı bir katmana (ör. BAGIMSIZ_BOLUM) kapalı çoklu doğru olarak çizin.</p></li>
+<li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Belge ve raporlar (kroki şablonları)</b> düğmesine basın ve &quot;Yapı Ruhsatı › Vaziyet Planı&quot; ya da &quot;Yapı Ruhsatı › Bağımsız Bölüm Planı&quot;nı seçin.</p></li>
+<li><p>&quot;Blok ve kat adedi&quot;ni yazın (ör. BK+ZK+10NK). Bilgi kutusuna, vaziyet planında binanın içine yazılır ve bina kopyasına kaydedilir.</p></li>
+<li><p>Bağımsız bölüm planında &quot;Bağımsız bölüm katmanı&quot;nı seçin (adı BAĞIMSIZ ya da BB ile başlıyorsa kendiliğinden seçilir); binanın içindeki bölgeler R1, R2 … olarak listelenir. &quot;Plan adı&quot;nı (ör. NORMAL KAT PLANI), &quot;Katlar&quot;ı (ör. ZEMİN ya da 1-10) ve kat yüksekliğini girin.</p></li>
+<li><p>Her bölge için katlar sırasıyla bağımsız bölüm numaralarını (ör. 2 5 8 11 …), niteliği (MESKEN, DÜKKAN …) ve ilk katın taban kodunu (ör. +3.65) girin. Konum (K D G gibi), bölgenin bina dış sınırına oturan cephelerinden kendiliğinden bulunur; değiştirebilirsiniz.</p></li>
+<li><p>&quot;Tamam&quot;a basın, kutuyu yerleştirin ve Enter'a basın. Belge ayrı ve koordinatlı bir proje olarak açılır. Her kat planı için 4–6. adımları yineleyin. Çıktıyı Çizdir ▸ &quot;Paftadan al&quot; ile alın.</p></li></ol>
+<nav class="icindekiler" aria-label="İçindekiler"><h2>İçindekiler</h2><ol><li><a href="#paftada-neler-var">Paftada neler var</a></li><li><a href="#sinirlar">Sınırlar</a></li></ol></nav>
+<section class="bolum" id="paftada-neler-var"><h3>Paftada neler var</h3>
+<ul><li>Ortak: bilgi kutusu (İli, İlçesi, Mahallesi/Köyü, Pafta No, Ada/Parsel, Blok ve Kat Adedi; künyeden ve parselden), başlık, kuzey oku ve ölçek, imza bloğu (Düzenleyen: harita mühendisi büro profilinden, tarih bugün, kaşe/imza görseli varsa yerleşir; Kontrol Eden; Onaylayan; &quot;Uygundur – Belediye / Özel İdare&quot;).</li><li>Vaziyet planı: parsel köşe numaraları ve kenar ölçüleri, komşular, bina köşeleri (B1, B2 …) ve kenar ölçüleri, binanın içinde blok ve kat adedi; solda N.No | Y | X koordinat tablosu (önce parsel, sonra bina köşeleri).</li><li>Bağımsız bölüm planı: bina köşeleri ve ölçüleri, her bölgenin içinde konum, &quot;BA BÖL NO&quot;, numaralar ve nitelik; solda KAT | B.B NO | NİTELİK | KONUM | TABAN KODU tablosu (taban kodu her katta kat yüksekliği kadar artar), sağda bina köşe koordinatları ve yön açıklaması. Mimarın kat planı referans projeden aynen gelir.</li><li>Bölge değerleri kroki projesindeki bölge kopyasına (<code>bbNo</code>, <code>nitelik</code>, <code>konum</code>, <code>tabanKodu</code>) yazılır.</li></ul>
+</section>
+<section class="bolum" id="sinirlar"><h3>Sınırlar</h3>
+<ul><li>Ölçek kroki alanına göre önerilir; &quot;Ölçek 1/&quot; alanından değiştirin (ör. vaziyet 1/350, bağımsız bölüm 1/200).</li><li>Bir bölgenin numara sayısı kat sayısından farklıysa uyarı verilir; eksik katlar tabloya yazılmaz.</li></ul>
+</section>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../imar/belge-ve-raporlar/">Belge ve raporlar: koordinatlı kroki projesi</a><span>Seçilen ya da adı yazılan parseller ve kapalı alanlar için krokiyi ayrı ve koordinatlı bir proje olarak hazırlar. Referans projenin çizimi değişmez.</span></li>
+<li><a href="../../imar/yapi-aplikasyon/">Yapı aplikasyon projesi ve zemin kotları</a><span>Parsel ve bina köşelerine zemin kotu sembolü, kot ve numara yazar; Yapı Aplikasyon Projesi ve Genel Vaziyet Aplikasyon Planı paftalarını dijital proje yönetmeliğine (HR katmanları, EK-2 dosya adı, PDF/A) uygun hazırlar.</span></li>
+<li><a href="../../imar/kot-kesit/">Plankote-kot kesit belgesi</a><span>Bina köşelerinin zemin kotlarını A, B, C … harfleriyle gösteren, arazi ortalama kotu ve subasman kotu hesabını açık yazan A4 dikey plankote-kot kesit belgesini ayrı bir koordinatlı proje olarak hazırlar.</span></li>
+<li><a href="../../imar/plankote/">Plankote paftası</a><span>Yapı ruhsatına esas plankoteyi, büro antetli ve parsel köşe kotlu ayrı bir koordinatlı proje olarak hazırlar; kâğıt ve ölçek parsele göre kendiliğinden seçilir.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Vaziyet planı ve bağımsız bölüm planı” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

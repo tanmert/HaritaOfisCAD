@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SlopeX: hacim, kazı planı, kazık noktaları ve raporlar — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Bütün elemanları uygular; kazı-dolgu hacmini, kotlar arası hacmi, kazı planını ve şev kazık noktalarını üretir, raporları alır.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/slopex/slopex-hacim-rapor/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="SlopeX: hacim, kazı planı, kazık noktaları ve raporlar — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Bütün elemanları uygular; kazı-dolgu hacmini, kotlar arası hacmi, kazı planını ve şev kazık noktalarını üretir, raporları alır.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/slopex/slopex-hacim-rapor/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">SlopeX (kazı tasarımı)</a></nav>
+    <h1>SlopeX: hacim, kazı planı, kazık noktaları ve raporlar</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Bütün elemanları uygular; kazı-dolgu hacmini, kotlar arası hacmi, kazı planını ve şev kazık noktalarını üretir, raporları alır.</p>
+<p class="onkosul"><b>Önce:</b> Elemanları tanımlanmış kazı tasarımı ve zemin modeli (ÜÇGEN) olmalı.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">SlopeX: Uygula</b> bütün elemanların şevlerini hesaplar; tasarım yüzeylerini, birleşik parsel yüzeyini (ÜÇGEN_PARSEL) ve kazı planını tek geri alma adımında çizime yazar. Durum satırı parsel kazı ve dolgu hacmini yazar.</p></li>
+<li><p>Tasarımı değiştirdikten sonra <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">SlopeX: Projeyi Yenile</b> yüzeyleri, kazı planını ve kesit editöründe kaydedilmiş kesitleri aynı yerine yeniden çizer.</p></li>
+<li><p>Hacim → <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">SlopeX: Hacim Hesapla</b> etkin elemanın hacmini Sonuçlar sekmesinde gösterir; <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">SlopeX: Kotlar Arası Hacim</b> parsel kazısını kot bantlarına böler (ör. sert zemin ya da kaya kotunun altı). Sonuçlar sekmesinde kotları elle yazın ya da &quot;ya da sabit aralık (m)&quot; alanına aralık girin (ör. 1 m: 101,00; 102,00 …). Sonuç tablosunun altındaki &quot;Rapor&quot; kotlar arası kazı raporunu açar, &quot;3B'de bantlar&quot; 3B görünümü her bant ayrı renkte açar; Sonuçlar sekmesindeki &quot;Geri dolgu&quot; bina temelinin tretuar kotuna kadar doldurulma hacmini, &quot;Kazı-dolgu dengeleme&quot; saha ya da platform tabanının dengeli kotunu verir; <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">SlopeX: Kazı-Dolgu Oluştur</b> kazı ve dolgu alanlarını HACIM_KAZI / HACIM_DOLGU katmanlarına çizer.</p></li>
+<li><p>Kazı planı → <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">SlopeX: Kazı Planı Üret</b> şev üstü ve palye çizgilerini, şev taramasını ve kot yazılarını üretir; <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">SlopeX: Şev Kazık Noktaları</b> şev topuğu (ST), palye (PL) ve şev üstü (SU) aplikasyon noktalarını 5 m aralıkla SEV_KAZIK katmanına yazar.</p></li>
+<li><p>Raporlar → <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">SlopeX: Hacim Raporu</b> eleman bazında hacmi ve parsel toplamını, <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">SlopeX: Enkesit Raporu</b> kaydedilen enkesitlerin alanlarını ve kübajı, <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">SlopeX: Tasarım Raporu</b> parametreleri, palyeleri ve uyarıları verir. Rapor penceresinden Excel ya da PDF kaydedin ya da Çizime yerleştir düğmesiyle tabloları çizime yazın.</p></li>
+<li><p>Çizimi başka programa vermek için <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">SlopeX: DXF Aktar</b> (komut paleti ya da Dosya) ile SlopeX katmanları dahil DXF kaydedin; pafta çıktısı için Çizdir'i kullanın.</p></li></ol>
+<p class="uyari"><b>Dikkat:</b> Zemin modelinin dışında kalan alan hacme girmez; Sonuçlar sekmesinde &quot;Zemin modeli dışı&quot; satırına bakın.</p>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../slopex/slopex-parsel-kazisi/">SlopeX kılavuzu: parselde birden fazla kazı alanı</a><span>Bir parseldeki bina temeli, eğimli saha kazısı, platform ve istinat temelini tek kazı tasarımında kurar; şemada ve haritada önizler, uygular, kesit, plan, hacim ve rapor alır.</span></li>
+<li><a href="../../slopex/slopex-kesit-editoru/">SlopeX: Kazı Kesit Editörü (kesitte önizle, Kaydet / İptal)</a><span>Seçilen güzergahlarda arazinin ilk durumunu (siyah) ve şevli kazı tasarımını (kırmızı) enkesit ve boykesitte önizler; uygunsa çizime kaydeder.</span></li>
+<li><a href="../../slopex/slopex-sev-palye/">SlopeX: şev ve palye tasarımı</a><span>Kazı sınırından araziye şev ve palyeleri önerir, şemada görür, kenar kenar düzenler, tasarımı denetler ve sürüm olarak kaydeder.</span></li>
+<li><a href="../../cikti/cikti-al/">Çıktı alma (çizdir, PDF, pafta)</a><span>Çizimi seçilen ölçek ve kağıtla yazıcıya ya da PDF'e gönderir; gerekirse pafta üretir.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “SlopeX: hacim, kazı planı, kazık noktaları ve raporlar” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

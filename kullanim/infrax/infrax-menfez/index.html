@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Menfez hesabı — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Güzergahtaki kutu menfezlerin debisini (rasyonel ya da McMath) hesaplar, akımı ve kabarmayı bulur, Q10 ve QN için uygunluğu el kitabının sınırlarıyla denetler.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/infrax/infrax-menfez/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Menfez hesabı — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Güzergahtaki kutu menfezlerin debisini (rasyonel ya da McMath) hesaplar, akımı ve kabarmayı bulur, Q10 ve QN için uygunluğu el kitabının sınırlarıyla denetler.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/infrax/infrax-menfez/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">InfraX (yol projesi)</a></nav>
+    <h1>Menfez hesabı</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Güzergahtaki kutu menfezlerin debisini (rasyonel ya da McMath) hesaplar, akımı ve kabarmayı bulur, Q10 ve QN için uygunluğu el kitabının sınırlarıyla denetler.</p>
+<p class="onkosul"><b>Önce:</b> Projede kriter seti (Karayolu Tasarım El Kitabı 2022) olmalı. Menfez boyu girilmezse Kesit gezgininde arazi kesitleri alınmış olmalı (<b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Kesit gezgini</b>). Yağış şiddetleri Meteoroloji Genel Müdürlüğü'nün yağış-şiddet-süre eğrilerinden okunur.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Menfezler</b> penceresini açın ve &quot;Menfez ekle&quot; deyin; menfez etkin km'de açılır.</p></li>
+<li><p>Yer ve kesiti girin: km, yol eksenine dikten sapma açısı (grad), iç genişlik b, iç yükseklik a, taban eğimi (%), giriş akar kotu. Boyu boş bırakırsanız menfez km'sindeki proje kesitinin iki şev ucu arası alınır.</p></li>
+<li><p>Giriş tipini Tablo 7-3 listesinden seçin (giriş kaybı katsayısı Ce dolar). Manning n kriter setinden 0,015 gelir.</p></li>
+<li><p>Hidrolojiyi girin: yöntem (rasyonel ya da McMath), havza alanı, akış katsayısı C (Tablo 7-4 listesi aralığın üst değerini yazar; arazinin durumuna göre düzeltin), McMath'te dere yatağı eğimi.</p></li>
+<li><p>Konsantrasyon süresi için arazi üstü ve dere yatağı uzunluklarını, akış hızını ve kot farkını girin; tc'ye göre DMİ eğrisinden I10 ve IN'yi okuyup girin.</p></li>
+<li><p>Akım tablosunda kontrol &quot;giriş&quot; ise Şekil 7-5 abağından a ve Q/b ile H/a'yı okuyun ve girin.</p></li>
+<li><p>Bulguları okuyun; kesit yetmiyorsa b ya da a'yı büyütün. &quot;Kaydet&quot; ile menfezleri güzergaha yazın; hesabı Excel ya da PDF olarak kaydedin.</p></li></ol>
+<p class="uyari"><b>Dikkat:</b> Giriş kontrollü akımda kabarma Şekil 7-5 abağından okunup H/a olarak girilmeden Q10 ve QN uygunluğu denetlenmez. Sonuç taslaktır; sorumlu mühendis kontrolü gerekir.</p>
+<nav class="icindekiler" aria-label="İçindekiler"><h2>İçindekiler</h2><ol><li><a href="#hesap">Hesap</a></li><li><a href="#uygunluk">Uygunluk</a></li></ol></nav>
+<section class="bolum" id="hesap"><h3>Hesap</h3>
+<div class="tablo-kap"><table><thead><tr><th>Kalem</th><th>Bağıntı</th></tr></thead><tbody><tr><td>Taşkın olasılığı</td><td>P = 1 − (1 − 1/T)^N (Denklem 7-1)</td></tr><tr><td>Konsantrasyon süresi</td><td>t1 = L1 / (V1 · 60), ti = 0,0195 (Li³ / Hi)^0,385, tc = t1 + ti (dakika; 7-4…7-6)</td></tr><tr><td>Rasyonel debi</td><td>Q = C · I · A / 3,6 (A km², I mm/saat; 7-3); havza 10–15 km²'ye kadar</td></tr><tr><td>McMath debisi</td><td>Q = 0,0023 · C · I · A^0,8 · S^0,2 (A hektar, S m/km; 7-8), C = CB + CZ + CT (Tablo 7-5)</td></tr><tr><td>Normal derinlik</td><td>Manning, dikdörtgen kesit</td></tr><tr><td>Kritik derinlik</td><td>Dk = ∛((Q / b)² / g) (7-2)</td></tr><tr><td>Çıkış kabarması</td><td>H = 0,5 (1 + Ce + Cf L / R) V² / g, Cf = 19,52 n² / R^(1/3) (Şekil 7-6; V tam dolu hız)</td></tr></tbody></table></div>
+<p>Normal derinlik kritik derinlikten küçükse akım girişte denetlenir; büyükse çıkışta da denetlenir ve belirleyici kabarma iki kabarmanın büyüğüdür. Normal akımda kesit doluyorsa uyarı verilir.</p>
+</section>
+<section class="bolum" id="uygunluk"><h3>Uygunluk</h3>
+<div class="tablo-kap"><table><thead><tr><th>Ölçüt</th><th>Sınır</th></tr></thead><tbody><tr><td>Q10 kabarması</td><td>Menfez yüksekliğini en çok 0,20 m aşabilir</td></tr><tr><td>QN kabarması</td><td>En çok iki menfez yüksekliği; su yüzü (giriş akar kotu + kabarma) kırmızı kotun 1,25 m altında</td></tr><tr><td>Eğim</td><td>En az %0,5; en çok %10, dağlık arazide zorunlu hallerde %15</td></tr><tr><td>Rasyonel metot</td><td>Havza 10–15 km²'yi aşarsa McMath ya da sentetik metot</td></tr></tbody></table></div>
+<p>Kabarmanın menfez yüksekliğine oranı 1,2'yi aşarsa girişte kabarma vardır (işletme Tip II ya da IV). Sentetik metot ve giriş kontrollü kabarmanın formülü bu sürümde yoktur.</p>
+</section>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../infrax/infrax-kilavuzu/">InfraX kılavuzu: yol projesi (eksen, enkesit, kübaj, cetvel, pafta)</a><span>Bir yol projesini baştan sona kurar: kriter seti ve parametreler, yatay ve düşey eksen, enkesit şablonu, dever, proje kesitleri, kübaj, cetveller, paftalar ve yol yüzeyi.</span></li>
+<li><a href="../../infrax/infrax-kesit-kubaj/">Proje kesitleri ve kübaj</a><span>Arazi kesitlerini modelden alır, her km'de proje kesitini kurup gezdirir; kesitlerden toprak işi, sıyırma ve üstyapı hacimlerini hesaplar.</span></li>
+<li><a href="../../infrax/infrax-dusey-tasarim/">Düşey tasarım: kırmızı çizgi ve düşey kurplar</a><span>Boykesit üzerinde kırmızı çizgiyi düşey somelerle kurar; düşey kurp boyunu kriter setinden hesaplar ve düşey ölçütleri denetler.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Menfez hesabı” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

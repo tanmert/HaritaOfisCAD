@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Proje kesitleri ve kübaj — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Arazi kesitlerini modelden alır, her km'de proje kesitini kurup gezdirir; kesitlerden toprak işi, sıyırma ve üstyapı hacimlerini hesaplar.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/infrax/infrax-kesit-kubaj/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Proje kesitleri ve kübaj — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Arazi kesitlerini modelden alır, her km'de proje kesitini kurup gezdirir; kesitlerden toprak işi, sıyırma ve üstyapı hacimlerini hesaplar.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/infrax/infrax-kesit-kubaj/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">InfraX (yol projesi)</a></nav>
+    <h1>Proje kesitleri ve kübaj</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Arazi kesitlerini modelden alır, her km'de proje kesitini kurup gezdirir; kesitlerden toprak işi, sıyırma ve üstyapı hacimlerini hesaplar.</p>
+<p class="onkosul"><b>Önce:</b> Yatay eksen, kotlu arazi modeli, düşey eksen (<b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Düşey tasarım</b>) ve enkesit şablonu (<b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Enkesit şablonları</b>) bulunmalı. Düşey eksen ya da şablon yoksa kesitler alınır ama kurulamaz.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Kesit gezgini</b> penceresini açın ve arazi modelini seçin.</p></li>
+<li><p>Kesit aralığını ve eksenin soluna, sağına alınacak genişliği yazın. &quot;Ana noktalar&quot; işaretliyken kurp, düşey kurp ve dever rakortmanı noktalarında da kesit alınır. Gerekirse verev kesitleri ekleyin ve kol kırpmayı seçin (aşağıda).</p></li>
+<li><p>&quot;Arazi kesitlerini al&quot; deyin. Kesitler modelden alınır; her km'de kırmızı kot, şablon, dever ve genişletmeyle proje kesiti kurulur.</p></li>
+<li><p>Kesitleri ok düğmeleriyle ya da listeden gezin: kırmızı kot ve arazi kotu, enine eğim, taraf başına yarma ya da dolgu, şev yüksekliği ve oranı, kazı ve dolgu alanı, sıyırma ve üstyapı alanları yazılır. Seçili kesit planda kesit hattıyla işaretlenir.</p></li>
+<li><p>Listede kurulamayan ya da uyarılı kesitlerin nedenini okuyup düzeltin; düşey eksen, şablon ya da dever değişince kesitler arazi yeniden alınmadan yenilenir.</p></li>
+<li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Kübaj</b> penceresini açın: yöntemi ve kabarma katsayısını seçin.</p></li>
+<li><p>Toplam kazı, dolgu ve dengeyi, sıyırma hacmini ve tabaka başına üstyapı hacmini okuyun; cetveli &quot;Excel…&quot; ya da &quot;PDF…&quot; ile kaydedin. Cetvelde tıklanan km kesit gezgininde de seçilir.</p></li></ol>
+<p class="uyari"><b>Dikkat:</b> Kesit genişliği şev ucuna yetmezse şev araziyle buluşmaz ve alanlar eksik kalır; genişliği artırıp arazi kesitlerini yeniden alın.</p>
+<nav class="icindekiler" aria-label="İçindekiler"><h2>İçindekiler</h2><ol><li><a href="#verev-kesit-ve-kol-kirpma">Verev kesit ve kol kırpma</a></li><li><a href="#duvarlar">Duvarlar</a></li><li><a href="#alanlar-nasil-hesaplanir">Alanlar nasıl hesaplanır</a></li><li><a href="#toprak-siniflari-ve-ozel-araliklar">Toprak sınıfları ve özel aralıklar</a></li><li><a href="#dis-kazisi-sev-ve-palye-metraji">Diş kazısı, şev ve palye metrajı</a></li><li><a href="#kubaj-yontemi-ve-bosluklar">Kübaj yöntemi ve boşluklar</a></li><li><a href="#bruckner-ve-tasima">Brückner ve taşıma</a></li><li><a href="#arazi-kesitleri-ne-zaman-yeniden-alinir">Arazi kesitleri ne zaman yeniden alınır</a></li></ol></nav>
+<section class="bolum" id="verev-kesit-ve-kol-kirpma"><h3>Verev kesit ve kol kırpma</h3>
+<p><strong>Verev kesit</strong>: &quot;Verev kesit ekle&quot; ile km ve açı (grad) girilir. Açı eksen normaline göredir; pozitif açıda sol kol ileriye (km artan yöne), sağ kol geriye döner. Açı −80 ile 80 grad arasında olmalıdır. Km listedeki bir kesite denk gelirse o kesit dönük alınır; gelmezse VK kodlu ek kesit olur. Verev kesit listede ve kesit bilgisinde işaretlenir.</p>
+<p>Verev kesitte proje kesiti eksene dik düzlemde kurulur, sonra verev hatta taşınır:</p>
+<ul><li>Platform genişlikleri ve şevler verev hatta 1 / cos(açı) oranında uzar. Noktaların kotu eksen eğimiyle düzeltilir: verev hat ileriye gittikçe yol kotu da eğim kadar değişir.</li><li>Kazı ve dolgu alanları eksene dik kesit alanıdır; kübaj doğru kalır.</li><li>Eksen doğru ve eğimi sabit varsayılır. Kurpta ya da düşey kurpta sonuç yaklaşıktır; kurpta verev kesit için ayrıca uyarı yazılır.</li><li>Yanal görüş açıklığı (<b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Görüş ve uyum</b>) verev kesitlerde ölçülmez.</li></ul>
+<p><strong>Kol kırpma</strong>: &quot;Kolları kırp&quot; işaretliyken (varsayılan), başka bir kesitin hattıyla kesişen kesit kolu kesişim noktasında biter. Dar kurpta iç kollar kurp merkezinde, yarıçap uzunluğunda birleşir; verev kol komşu kesitin hattını geçmez. Kırpılan kolda arazi yalnız kesişim noktasına kadar alınır. Kırpılan kesit sayısı ve en kısa kol pencerede yazılır. Kırpılan kol şevin araziye ulaşmasına yetmezse kesit uyarı verir. Kural programın tanımıdır.</p>
+</section>
+<section class="bolum" id="duvarlar"><h3>Duvarlar</h3>
+<p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Duvarlar</b> penceresinde km aralığı, yan, tür (istinat ya da iksa) ve malzemeyle duvar atanır (el kitabı Bölüm 4.8). Duvar o aralıktaki proje kesitlerinde şevin yerine kurulur:</p>
+<ul><li><strong>İstinat</strong> dolgu yanında kurulur. Taç platform kotundadır; ön yüz eğimiyle araziye iner ve temel arazinin altına gömülür. Dolgu duvarın arka yüzünde biter.</li><li><strong>İksa</strong> yarma yanında kurulur. Ön yüz şev başından (hendekten sonra) araziye çıkar, taç arazidedir. Hamule, taçtan içeride kesitteki en yüksek arazinin taç kotundan yüksekliğidir.</li></ul>
+<p>Kalınlık:</p>
+<ul><li>Harçlı taş duvarda kalınlık boş bırakılırsa Şekil 4-21 tablosundan bulunur. Tabloda h, taçtan temel tabanına toplam yüksekliktir; H, istinatta 0, iksada hamuledir. İkisi de satırdaki değere kadar geçerlidir.</li><li>Ön yüz 1/5, iksada arka yüz 1/5 ve temel 1,00 m varsayılanları aynı çizimdendir.</li><li>Betonarme, gabion, donatılı toprak ve diğer malzemelerde boyut tablosu yoktur; kalınlık ve eğimler projeden girilir.</li></ul>
+<p>Duvar kurulamazsa kesit şevle kalır ve neden Kesit gezgininde yazılır. Nedenler: yan duvar türüyle uyuşmuyor (örneğin istinat ama kesit yarmada), ön yüz araziyle buluşmuyor ya da yükseklik tablonun dışında kalıyor.</p>
+<p>Metraj:</p>
+<ul><li>Toprak işinde dolgu istinatın arka yüzünde, kazı iksanın ön yüzünde biter; duvar gövdesi kazıya ve dolguya girmez.</li><li>Pencere her duvar için uzunluğu, azami ve görünen yüksekliği ve kalınlığı verir.</li><li>Gövde hacmi, duvar kazısı (gövdenin arazi altında kalan kısmı) ve ön yüz alanı ortalama alan yöntemiyle bulunur. Ano sayısı 10 m'lik anolarla hesaplanır.</li><li>Metraj Excel ya da PDF olarak kaydedilir.</li><li>&quot;Ana noktalar&quot; işaretliyken duvar başı ve sonunda kesit alınır (kod DVB, DVS).</li></ul>
+<p>Statik hesap yapılmaz; sonuç taslaktır. El kitabı harçlı taş duvarı yalnız temel kazısının zor olduğu ya da heyelanlı zemin gibi durumlarda önerir.</p>
+</section>
+<section class="bolum" id="alanlar-nasil-hesaplanir"><h3>Alanlar nasıl hesaplanır</h3>
+<p>Kazı ve dolgu alanı <strong>toprak işidir</strong>: sıyrılmış zemin ile tesviye çizgisi (üstyapının altı) arasındadır.</p>
+<div class="tablo-kap"><table><thead><tr><th>Kalem</th><th>Tanım</th></tr></thead><tbody><tr><td>Kazı alanı</td><td>Zeminin tesviye çizgisinin üstünde kalan kısmı; sıyırma kalınlığı düşülür</td></tr><tr><td>Dolgu alanı</td><td>Tesviye çizgisinin zeminin üstünde kalan kısmı; sıyrılan kalınlık kadar artar</td></tr><tr><td>Sıyırma alanı</td><td>Sıyırma kalınlığı ile iki şev ucu arasındaki genişliğin çarpımı; ayrı kalemdir, kazıya eklenmez</td></tr><tr><td>Tabaka alanı</td><td>Tabaka kalınlığı ile serildiği genişliğin çarpımı</td></tr></tbody></table></div>
+<p>Bu kurallar el kitabında tanımlı değildir; programın tanımıdır. Sıyırma ve üstyapı yokken alan arazi ile proje çizgisi arasındadır.</p>
+</section>
+<section class="bolum" id="toprak-siniflari-ve-ozel-araliklar"><h3>Toprak sınıfları ve özel aralıklar</h3>
+<p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Zemin ve özel aralıklar</b> penceresinde üç tablo vardır:</p>
+<div class="tablo-kap"><table><thead><tr><th>Tablo</th><th>Nereye kaydedilir</th><th>İçerik</th></tr></thead><tbody><tr><td>Toprak sınıfları</td><td>Projeye</td><td>Sınıf adı ve katsayısı: kazı hacmi bu sayıyla çarpılarak dengeye girer (1'den büyükse kabarma, küçükse sıkışma)</td></tr><tr><td>Zemin aralıkları</td><td>Güzergaha</td><td>Km aralığında sınıf yüzdeleri; toplam %100 olmalı, çakışan km'de sonraki aralık geçerlidir</td></tr><tr><td>Özel aralıklar</td><td>Güzergaha</td><td>Köprü, viyadük, tünel ya da diğer: içi hacim dışıdır</td></tr></tbody></table></div>
+<p>Katsayılar ve yüzdeler zemin etüdünden girilir; kriter setinde değer yoktur. Kayıt tek adımda geri alınır.</p>
+<ul><li>Kazı, ara uzunluğun bulunduğu zemin aralığındaki yüzdelerle sınıflara dağıtılır. Aralık sınırında ara değerli satır kurulur; böylece her ara uzunluk tek bir aralıkta kalır.</li><li>Zemin aralığı tanımsız km'de Kübaj penceresindeki kabarma katsayısı uygulanır; bu kazı &quot;Zemin aralığı tanımsız&quot; satırında toplanır.</li><li>Özel aralığın içindeki kesitler atlanır ve kesit listesinde işaretlenir. &quot;Ana noktalar&quot; işaretliyken aralığın başında ve sonunda kesit alınır (kod OAB, OAS). Sınırda kesit yoksa alanlar iki komşu kesitten doğrusal ara değerle bulunur; komşulardan biri kurulamadıysa sınıra kadar olan kısım boşluk olarak bildirilir.</li><li>Ara değerli satırlar kübaj cetvelinde eğik yazılır ve &quot;Nokta&quot; sütununda sınırın adını taşır.</li></ul>
+</section>
+<section class="bolum" id="dis-kazisi-sev-ve-palye-metraji"><h3>Diş kazısı, şev ve palye metrajı</h3>
+<p>Yamaçta dolgu yapılırken arazi kademelendirilir (diş kazısı; Karayolu Tasarım El Kitabı 2022, s. 77–78 ve Şekil 4-2). <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Zemin ve özel aralıklar</b> penceresinin &quot;Diş kazısı&quot; bölümünde &quot;Diş kazısı uygula&quot; işaretlenir ve diş genişliği girilir. Alan, kriter setinin önerdiği alt sınırla (0,80 m) dolar; el kitabının aralığı 0,80–1,00 m'dir, aralık dışı değer uyarılır. Ayar güzergaha kaydedilir.</p>
+<ul><li>Diş kazısı, dolgunun araziye oturduğu kısımda (tesviye çizgisi arazinin üstünde) arazi enine eğimi 5 yatay : 1 düşeyden dik olan parçalarda hesaplanır.</li><li>Her basamak genişlik × (genişlik × eğim) / 2'lik üçgendir; bir parçanın toplamı genişlik × kot farkı / 2'dir. Hacim, kübaj yöntemiyle kesit alanlarından bulunur.</li><li>Kübaj penceresinde &quot;Diş kazısı&quot; ayrı kalemdir: kazılan hacim dolguyla geri doldurulur; toprak işi kazı ve dolgusuna, Brückner'e eklenmez.</li><li>Şev ucuna 2,50 m'den yakın kısımdaki 0,40–0,80 m yükseklikli kademe ayrımı yapılmaz; kazı doğal arazide (sıyırmadan önce) ölçülür.</li></ul>
+<p>Kübaj penceresi şev ve palye metrajını da verir: yarma ve dolgu şevi yüzeyi (eğik alan, palyeler hariç), palye alanı (yatay) ve palye hendeği uzunluğu (palye sayısı × ara mesafe). Bunlar kesitler arasında ortalama uzunluk × ara mesafe ile bulunur ve kübaj cetveli raporunda &quot;Diş kazısı, şev ve palye&quot; tablosuna yazılır. Palye hendeğinin beton hacmi hesaplanmaz.</p>
+</section>
+<section class="bolum" id="kubaj-yontemi-ve-bosluklar"><h3>Kübaj yöntemi ve boşluklar</h3>
+<p>Hacim, ardışık iki kesitin alanlarından seçilen yöntemle (ortalama alan, kareköklü ya da prizmoidal) bulunur. Kabarma ya da sınıf katsayısı kazı hacmiyle çarpılır ve yalnız dengeyi (Brückner) etkiler: Brückner = başlangıç + Σ (katsayı × kazı) − Σ dolgu. Sıyırma ve üstyapı hacimleri aynı yöntemle hesaplanır; özel aralıkların içi bunlara da girmez.</p>
+<p>Kırmızı kotu ya da şablonu olmayan kesit kurulamaz. Kurulamayan kesitlerin iki yanındaki kurulan kesitlerin arası hesaba girmez; toplamlar boşluğun üstünden taşınır ve boşluk pencerede ve cetvelde yazılır.</p>
+</section>
+<section class="bolum" id="bruckner-ve-tasima"><h3>Brückner ve taşıma</h3>
+<p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Brückner ve taşıma</b> Kübaj penceresinin &quot;Brückner ve taşıma&quot; sekmesini açar. Yöntem ve kabarma katsayısı kübaj cetveliyle ortaktır.</p>
+<ul><li><strong>Ana hat:</strong> her kesimde yatay bir dengeleme hattı. &quot;Kesim başı ordinatından&quot; seçilirse dengesizlik kesimin sonunda toplanır; &quot;En az taşıma&quot; eğri ile hat arasındaki toplam alanı en küçük yapar (depo ve ariyet toplamı artmaz). Kesimler tablosunda kesim başına elle ordinat da yazılabilir; boş hücre yönteme göredir.</li><li><strong>Döngüler:</strong> her düzeydeki kazı dilimi aynı düzeydeki dolguya taşınır; taşıma mesafesi dilimin genişliğidir. Döngü tablosu taşınan hacmi, ortalama mesafeyi ve yönü (ileri ya da geri) verir. Satıra tıklamak etkin km'yi değiştirir.</li><li><strong>Depo ve ariyet:</strong> kesim uçlarına değen dilimler dengelenemez: fazla kazı depoya gider, eksik dolgu ariyetten gelir.</li><li><strong>Serbest taşıma mesafesi:</strong> verilirse paralı taşıma = dilim × (genişlik − serbest mesafe), m³·km olarak.</li><li><strong>Dozer mesafesi:</strong> verilirse genişliği bu mesafeyi aşmayan dilimler dozerle taşınan hacimdir.</li><li><strong>Ekonomik taşıma sınırı:</strong> verilirse daha uzak taşınacak dilimin kazısı depoya, dolgusu ariyetten alınır; ayırdığı düzeyler yardımcı dengeleme hatlarıdır.</li><li><strong>Özel aralıklar:</strong> &quot;Özel aralıktan taşıma geçer&quot; işaretsizse diyagram özel aralıklarda kesime ayrılır ve her kesim ayrı dengelenir.</li></ul>
+<p>Mesafeler şartnameden girilir; boş bırakılan ölçüt uygulanmaz. Depo ve ariyet yerlerine taşıma bu sürümde hesaplanmaz. Sonuç &quot;Excel…&quot; ya da &quot;PDF…&quot; ile kaydedilir.</p>
+</section>
+<section class="bolum" id="arazi-kesitleri-ne-zaman-yeniden-alinir"><h3>Arazi kesitleri ne zaman yeniden alınır</h3>
+<div class="tablo-kap"><table><thead><tr><th>Değişen</th><th>Ne olur</th></tr></thead><tbody><tr><td>Düşey eksen, şablon, dever, km değişkeni</td><td>Proje kesitleri kendiliğinden yenilenir</td></tr><tr><td>Kesit aralığı, genişlik, ana noktalar, verev kesitler, kol kırpma, duvar km'leri</td><td>Kesit listesinin eskidiği bildirilir; yeniden alın</td></tr><tr><td>Yatay eksen ya da arazi modeli</td><td>Arazi kesitlerinin eskidiği bildirilir; yeniden alın</td></tr></tbody></table></div>
+<p>Arazi kesitleri oturumda tutulur; proje yeniden açıldığında bir kez daha alınır.</p>
+</section>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../infrax/infrax-menfez/">Menfez hesabı</a><span>Güzergahtaki kutu menfezlerin debisini (rasyonel ya da McMath) hesaplar, akımı ve kabarmayı bulur, Q10 ve QN için uygunluğu el kitabının sınırlarıyla denetler.</span></li>
+<li><a href="../../infrax/infrax-kilavuzu/">InfraX kılavuzu: yol projesi (eksen, enkesit, kübaj, cetvel, pafta)</a><span>Bir yol projesini baştan sona kurar: kriter seti ve parametreler, yatay ve düşey eksen, enkesit şablonu, dever, proje kesitleri, kübaj, cetveller, paftalar ve yol yüzeyi.</span></li>
+<li><a href="../../infrax/infrax-dusey-tasarim/">Düşey tasarım: kırmızı çizgi ve düşey kurplar</a><span>Boykesit üzerinde kırmızı çizgiyi düşey somelerle kurar; düşey kurp boyunu kriter setinden hesaplar ve düşey ölçütleri denetler.</span></li>
+<li><a href="../../infrax/infrax-enkesit-sablonu/">Enkesit şablonu: bileşenler, şevler, hendek ve üstyapı</a><span>Yolun enkesit şablonunu bileşenler, hendek, şevler ve üstyapı tabakalarıyla kurar, örnek yamaçta önizler ve güzergahın km aralığına atar.</span></li>
+<li><a href="../../infrax/infrax-cetveller/">Yol cetvelleri, aplikasyon noktaları ve dışa aktarım</a><span>Güzergahın kurp, eleman, özel km, dever, eksen koordinat ve kazık cetvellerini üretir, dosyaya kaydeder, noktaları çizime aktarır; güzergahı LandXML olarak, aplikasyon noktalarını ölçüm cihazına dosya olarak verir.</span></li>
+<li><a href="../../infrax/infrax-pafta-yuzey/">Enkesit paftası, boykesit, yol yüzeyi ve şevli plan</a><span>Proje kesitlerinden enkesit paftasını ve boykesiti çizime yerleştirir; yol yüzeyini üçgen model olarak ÜÇGEN_YOL tabakasına, şevli kotlu planı YOL_PLAN_ tabakalarına yazar.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Proje kesitleri ve kübaj” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

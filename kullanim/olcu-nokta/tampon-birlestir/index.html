@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tampon (buffer) ve öznitelikle birleştirme — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Seçilen öğelerin çevresinde verilen mesafede alan üretir (tampon) ya da aynı öznitelik değerli alanları sınırlarını kaldırarak birleştirir (dissolve).">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/olcu-nokta/tampon-birlestir/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Tampon (buffer) ve öznitelikle birleştirme — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Seçilen öğelerin çevresinde verilen mesafede alan üretir (tampon) ya da aynı öznitelik değerli alanları sınırlarını kaldırarak birleştirir (dissolve).">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/olcu-nokta/tampon-birlestir/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Ölçü ve nokta</a></nav>
+    <h1>Tampon (buffer) ve öznitelikle birleştirme</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Seçilen öğelerin çevresinde verilen mesafede alan üretir (tampon) ya da aynı öznitelik değerli alanları sınırlarını kaldırarak birleştirir (dissolve).</p>
+<p class="onkosul"><b>Önce:</b> Tampon için obje, nokta ya da parsel seçimi; birleştirme için kapalı alanlar (kapalı çoklu doğru, daire, parsel) ya da bir katman.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Tampon: Ölçülendir ▸ Analiz ▸ <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Tampon (buffer)</b>; obje, nokta ya da parselleri seçip Enter. Mesafeyi (m) yazın.</p></li>
+<li><p>Köşe tipini seçin: Yuvarlak (köşe ve uçlar yuvarlatılır) ya da Keskin (dış köşeler sivri, açık çizgi uçları düz). Eksi mesafe alanları içe daraltır; nokta ve çizgiler içe tamponlanmaz.</p></li>
+<li><p>&quot;Çakışan tamponları birleştir&quot; işaretliyse hepsi tek alan olur (ör. yol ağının koruma bandı); işaretsizse her öğenin tamponu ayrıdır ve kaynağın özniteliklerini taşır. Sonuç TAMPON katmanına (adı değiştirilebilir) kapalı çoklu doğru olarak eklenir; TAMPON_M özniteliği mesafeyi tutar.</p></li>
+<li><p>Etkilenen parselleri bulmak için tamponu ve parselleri seçip <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Alan sorgula (birleşik, çakışma, ortak alan)</b> ile ortak alanı hesaplayın.</p></li>
+<li><p>Öznitelikle birleştir: Ölçülendir ▸ Analiz ▸ <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Öznitelikle birleştir (dissolve)</b>. Kaynak olarak seçili alanları ya da bir katmanı, sonra gruplama alanını (ör. CINS, ADA) seçin; boş bırakılırsa hepsi tek alan olur.</p></li>
+<li><p>Sayısal alanları &quot;Toplanacak&quot; bölümünden işaretlerseniz grup toplamları TOPLAM_… olarak yazılır. Her sonuç alanında grup değeri, BIRLESEN (kaynak sayısı) ve ALAN_M2 (grubun net alanı) bulunur.</p></li>
+<li><p>Aynı değerli komşu alanların ortak sınırı kalkar; birbirine değmeyenler ayrı kapalı alan olarak kalır. Değerler büyük/küçük harf farkı gözetmeden karşılaştırılır. Parsellerde ADA, MAHALLE, MEVKİİ, PAFTA, CİNS ve TESCIL_ALAN kullanılabilir (malik bilgisi kullanılmaz).</p></li>
+<li><p>İki işlemde de kaynaklar değişmez, sonuç tek Ctrl+Z ile geri alınır. Delikler ayrı kapalı çoklu doğru olarak çizilir. Hesap büyük seçimlerde arka planda yapılır; bu sırada belge değişirse sonuç uygulanmaz.</p></li></ol>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../olcu-nokta/alan-sorgula/">Alan sorgula (birleşik, çakışma, ortak alan)</a><span>Seçili alanların tek tek alanını, toplamını, birleşik ve çakışma alanını, ortak alanını, farkını ve iç içe net alanını obje üretmeden gösterir.</span></li>
+<li><a href="../../baslangic/oznitelik-araclari/">Öznitelikle seç, tematik renklendirme ve öznitelikten yazı</a><span>Objeleri öznitelik değerlerine göre seçer, katmanı öznitelikten renk sınıflarıyla gösterir ve öznitelik değerlerini yazı olarak çizime ekler.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Tampon (buffer) ve öznitelikle birleştirme” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hendek kaplaması ve otokorkuluk — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Yarma hendeklerinin kapasitesini ve hızını denetler, kaplama gerekip gerekmediğini söyler; proje kesitlerinden otokorkuluk gereken aralıkları ve uzunluklarını çıkarır.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/infrax/infrax-hendek-otokorkuluk/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Hendek kaplaması ve otokorkuluk — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Yarma hendeklerinin kapasitesini ve hızını denetler, kaplama gerekip gerekmediğini söyler; proje kesitlerinden otokorkuluk gereken aralıkları ve uzunluklarını çıkarır.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/infrax/infrax-hendek-otokorkuluk/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">InfraX (yol projesi)</a></nav>
+    <h1>Hendek kaplaması ve otokorkuluk</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Yarma hendeklerinin kapasitesini ve hızını denetler, kaplama gerekip gerekmediğini söyler; proje kesitlerinden otokorkuluk gereken aralıkları ve uzunluklarını çıkarır.</p>
+<p class="onkosul"><b>Önce:</b> Projede kriter seti, güzergahta düşey eksen ve yarma hendekli enkesit şablonu olmalı. Kesit gezgininde arazi kesitleri alınmış olmalı (<b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Kesit gezgini</b>).</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Kesit gezgininde arazi kesitlerini alın, sonra <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Hendek ve otokorkuluk</b> penceresini açın.</p></li>
+<li><p>&quot;Hendek ekle&quot; ile km aralığını ve yanı girin. Hendeğe akan yüzeyin genişliğini (yol yarısı ve yarma şevi), akış katsayısını (Tablo 7-4) ve 10 yıllık yağış şiddetini yazın.</p></li>
+<li><p>Kaplamayı seçin. Kaplamasız hendekte zemin cinsini de seçin; azami hız ona göre belirlenir.</p></li>
+<li><p>Tabloda debiyi, doluluğu ve hızı, bulgularda aşımları ve kaplama önerisini okuyun; &quot;Kaydet&quot; ile hendek kontrollerini güzergaha yazın.</p></li>
+<li><p>Otokorkuluk bölümünde değerlendirme hızını (varsayılan projenin tasarım hızı) ve tehdit türünü seçin; otokorkuluk gereken aralıkları ve toplam uzunluğu okuyun. Satıra tıklamak etkin km'yi o aralığın başına taşır.</p></li>
+<li><p>Hendek ve otokorkuluk sonuçlarını Excel ya da PDF olarak kaydedin.</p></li></ol>
+<p class="uyari"><b>Dikkat:</b> Otokorkuluğun koruma seviyesi, uç düzenlemeleri ve çalışma genişliği bu pencerede belirlenmez; el kitabının karar şemalarıyla mühendis belirler. Sonuçlar taslaktır.</p>
+<nav class="icindekiler" aria-label="İçindekiler"><h2>İçindekiler</h2><ol><li><a href="#hendek">Hendek</a></li><li><a href="#otokorkuluk">Otokorkuluk</a></li></ol></nav>
+<section class="bolum" id="hendek"><h3>Hendek</h3>
+<p>Hendek kesiti, o km'ye atanan enkesit şablonundaki yarma hendeğidir. Debi 10 yıllık yağışla rasyonel metotla bulunur: yüzey genişliği × hendek boyu × C × I. Kapasite ve hız Manning bağıntısıyla hesaplanır (Denklem 7-26). Eğim kırmızı çizgiden alınır: kapasite aralıktaki en az eğimle, hız en çok eğimle denetlenir.</p>
+<div class="tablo-kap"><table><thead><tr><th>Ölçüt</th><th>Sınır (Tablo 7-10)</th></tr></thead><tbody><tr><td>Doluluk</td><td>Akım derinliği hendek derinliğinin %90'ını aşmaz (hava payı %10)</td></tr><tr><td>Hız</td><td>En az 0,6 m/san; en çok: beton 6, taş 3; kaplamasızda yumuşak kaya 6, iri taneli kohezyonlu 2,5, kohezyonsuz 1,5, ince taneli kohezyonsuz 1 m/san, sert kayada sınır yok</td></tr><tr><td>Pürüzlülük</td><td>Beton 0,016, taş 0,025, kaplamasız toprak 0,030, sert kaya 0,040</td></tr></tbody></table></div>
+<p>Yolun boyuna eğimi en az boyuna eğimin (%0,5; Bölüm 3.3.2.1) altına inerse hendek tabanı ayrıca eğimlendirilmelidir; kapasite bu eğimle denetlenir. Kaplamalı hendekte kaplama yüzeyi, tam derinlikteki ıslak çevre ile hendek boyunun çarpımıdır.</p>
+</section>
+<section class="bolum" id="otokorkuluk"><h3>Otokorkuluk</h3>
+<p>Her proje kesitinin her yanında kritik bölgedeki tehlikeler aranır (Bölüm 8):</p>
+<ul><li>Dolgu şevi: Şekil 8-1'e göre 5 m'nin üstünde 1:3'ten, 3 m'de 1:2,5'ten, 2 m'de 1:2'den, 1 m'de 1:1,5'ten dik. Ara yüksekliklerde doğrusal ara değer alınır; 1 m'nin altında gerekmez sayılır.</li><li>İstinat duvarı (yüksekten düşme) ve kritik bölgedeki iksa duvarı.</li><li>50 cm'den derin, iç şevi 1:3 ya da daha dik hendek.</li><li>Kritik bölgede başlayan, 1:1'den dik yarma şevi (yüzeyi çıkıntılıysa tehlikedir).</li><li>Menfez başlıkları (menfez km'sine en yakın kesitte).</li></ul>
+<p>Kritik bölge Tablo 8-1'den alınır: değerlendirme hızına göre hız seviyesi ve tehdit türü (araç kullanıcısı ya da dış kullanıcı) belirler. Kurpta Tablo 8-2 düzeltme faktörüyle büyütülür ve platform kenarından ölçülür. Tehlikeli kesitler yan başına birleştirilir; her kesit komşu kesitlere yarı uzaklık kadar kapsar. Geri çekme mesafesi Tablo 8-3'ten yazılır.</p>
+<p>Kesitte olmayan engeller (ağaç, direk, bina) bilinmez. Trafik işaretleri bu el kitabında yoktur; metrajı yapılmaz.</p>
+</section>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../infrax/infrax-kilavuzu/">InfraX kılavuzu: yol projesi (eksen, enkesit, kübaj, cetvel, pafta)</a><span>Bir yol projesini baştan sona kurar: kriter seti ve parametreler, yatay ve düşey eksen, enkesit şablonu, dever, proje kesitleri, kübaj, cetveller, paftalar ve yol yüzeyi.</span></li>
+<li><a href="../../infrax/infrax-kesit-kubaj/">Proje kesitleri ve kübaj</a><span>Arazi kesitlerini modelden alır, her km'de proje kesitini kurup gezdirir; kesitlerden toprak işi, sıyırma ve üstyapı hacimlerini hesaplar.</span></li>
+<li><a href="../../infrax/infrax-menfez/">Menfez hesabı</a><span>Güzergahtaki kutu menfezlerin debisini (rasyonel ya da McMath) hesaplar, akımı ve kabarmayı bulur, Q10 ve QN için uygunluğu el kitabının sınırlarıyla denetler.</span></li>
+<li><a href="../../infrax/infrax-enkesit-sablonu/">Enkesit şablonu: bileşenler, şevler, hendek ve üstyapı</a><span>Yolun enkesit şablonunu bileşenler, hendek, şevler ve üstyapı tabakalarıyla kurar, örnek yamaçta önizler ve güzergahın km aralığına atar.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Hendek kaplaması ve otokorkuluk” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

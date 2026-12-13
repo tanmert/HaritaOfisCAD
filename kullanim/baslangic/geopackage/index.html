@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GeoPackage (GPKG) ekle ve kaydet — HaritaOfis CAD kullanım</title>
+<meta name="description" content="GeoPackage dosyasındaki obje tablolarını öznitelikleriyle yeni katmanlara aktarır; seçili katmanları GeoPackage olarak kaydeder.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/baslangic/geopackage/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="GeoPackage (GPKG) ekle ve kaydet — HaritaOfis CAD kullanım">
+<meta property="og:description" content="GeoPackage dosyasındaki obje tablolarını öznitelikleriyle yeni katmanlara aktarır; seçili katmanları GeoPackage olarak kaydeder.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/baslangic/geopackage/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Başlangıç</a></nav>
+    <h1>GeoPackage (GPKG) ekle ve kaydet</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">GeoPackage dosyasındaki obje tablolarını öznitelikleriyle yeni katmanlara aktarır; seçili katmanları GeoPackage olarak kaydeder.</p>
+<p class="onkosul"><b>Önce:</b> Masaüstü uygulaması. Yalnız obje (vektör) tabloları okunur; raster ve öznitelik tabloları atlanır.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Dosya ▸ Ekle ▸ <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">GeoPackage ekle</b> ile .gpkg dosyasını seçin. Pencere her tabloyu geometri türü ve kayıt sayısıyla listeler. Dosyanın kendisi açılmaz, kopyası okunur; QGIS'te açıkken de eklenebilir.</p></li>
+<li><p>Aktarılacak tabloları işaretleyin, yeni katman adlarını verin. Koordinat sistemi dosyadan gelir; dosyada tanımsızsa proje sistemi seçili gelir, gerekirse değiştirin.</p></li>
+<li><p>Aktar: her tablo ayrı katmana, proje sistemine dönüştürülerek gelir. Sütunlar obje özniteliği olur, katmanın alan şeması kurulur. Nokta tablolarında no ve kod sütunlarından nokta numarası ve kodu, Z'den kot alınır.</p></li>
+<li><p>Çok parçalı alanlar parça parça, delikler ayrı kapalı çoklu doğru olarak gelir. Eğri geometriler ve boş kayıtlar atlanır; mesaj sayısını söyler. Hepsi tek geri alma adımıdır.</p></li>
+<li><p>Kaydetmek için Dosya ▸ Kaydet ▸ <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">GeoPackage olarak kaydet</b>: katmanları seçip Kaydet. Her katman bir tablo olur; katmanda nokta, çizgi ve alan birlikte varsa katman_nokta, katman_cizgi, katman_alan diye ayrılır.</p></li>
+<li><p>Koordinatlar proje sisteminde (TUREF dilimi, EPSG kodu ve tanımıyla) yazılır; QGIS ve ArcGIS sistemi kendiliğinden tanır. Noktalar kotlu (Point Z), parseller ada, parsel, mahalle ve cinsle yazılır. Malik ve takyidat yazılmaz.</p></li>
+<li><p>Ayarlar ▸ Deneysel ▸ GIS araçları açıksa: kaydederken objelerin kalıcı kimliği <code>hoc_uid</code> sütununa yazılabilir. Dosya QGIS'te düzenlenip geri eklenirken &quot;Kalıcı kimliği eşleşen objeleri güncelle&quot; işaretliyse bu projeden çıkan kayıtlar yeni obje olmaz, aynı objeyi günceller (öznitelikler; köşeler 5 mm'den çok oynadıysa geometri). Eşleşmeyenler yeni katmana gelir.</p></li></ol>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../baslangic/geojson-wfs/">GeoJSON, WFS ve WMS katman listesi</a><span>GeoJSON dosyasını ya da WFS servisinden gelen objeleri öznitelikleriyle yeni katmana aktarır, katmanları GeoJSON olarak kaydeder, WMS servisinin katmanlarını listeden seçtirir.</span></li>
+<li><a href="../../cikti/kml-kaydet/">KML / KMZ olarak kaydetme (Google Earth)</a><span>Seçilen katmanları öznitelikleriyle birlikte Google Earth ve KML okuyan programlarda açılacak dosyaya yazar.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “GeoPackage (GPKG) ekle ve kaydet” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

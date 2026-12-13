@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mesh ve karolu model (oblik çekim): 3B'de açma, cephe görünümü ve çizim — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Eğik (oblik) fotoğraflardan üretilmiş dokulu 3B modeli (tek parça ya da karolu) açar; bina köşesi, saçak ve cephe noktalarını modelin yüzeyinden kotlu olarak çizer; cepheye dik bakışta cephe düzlemine çizer.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/arazi/arazi-3b-mesh/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Mesh ve karolu model (oblik çekim): 3B'de açma, cephe görünümü ve çizim — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Eğik (oblik) fotoğraflardan üretilmiş dokulu 3B modeli (tek parça ya da karolu) açar; bina köşesi, saçak ve cephe noktalarını modelin yüzeyinden kotlu olarak çizer; cepheye dik bakışta cephe düzlemine çizer.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/arazi/arazi-3b-mesh/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Arazi modeli</a></nav>
+    <h1>Mesh ve karolu model (oblik çekim): 3B'de açma, cephe görünümü ve çizim</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Eğik (oblik) fotoğraflardan üretilmiş dokulu 3B modeli (tek parça ya da karolu) açar; bina köşesi, saçak ve cephe noktalarını modelin yüzeyinden kotlu olarak çizer; cepheye dik bakışta cephe düzlemine çizer.</p>
+<p class="onkosul"><b>Önce:</b> Model OBJ (MTL ve dokularla), GLB ya da Cesium 3D Tiles (ZIP ya da tileset.json) olarak dışa aktarılmış olmalı.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Fotogrametri yazılımında (ör. Agisoft Metashape) mesh ve dokuyu üretin. Bina adası ölçeğinde File ▸ Export ▸ Export Model (OBJ), mahalle ölçeğinde Export Tiled Model ▸ Cesium 3D Tiles ile dışa aktarın.</p></li>
+<li><p>Dosya ▸ Ekle ▸ <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Mesh model ekle (OBJ, GLB, 3D Tiles)</b> ile .obj, .glb, .zip (3D Tiles arşivi) ya da tileset.json dosyasını seçin.</p></li>
+<li><p>Açılan pencerede koordinat sistemini ya da öteleme (Shift) değerlerini, karolu modelde kot ofsetini girip Ekle'ye basın. Haritada modelin kapsamı kesik camgöbeği çerçeveyle görünür.</p></li>
+<li><p>Ctrl+K ile <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">3B görünüm</b> yazıp 3B görünümü açın. Şeritteki Mesh seçicisinden modeli seçin.</p></li>
+<li><p>Çiz grubunda Nokta, 3B çizgi ya da Kırık hat seçin ve modelde bina köşelerine, saçağa ya da cepheye tıklayın. Tıklanan yerin koordinatı ve kotu model yüzeyinden alınır.</p></li>
+<li><p>Cephe çizimi için Çiz ▸ Cephe ile cephenin iki ucunu tıklayın; görünüm cepheye dik döner. Nokta, 3B çizgi ya da Kırık hat ile pencere, kat ve saçak çizgilerini çizin.</p></li>
+<li><p>Çift tık ya da Enter çizgiyi bitirir. Çizilenler NOKTA_3B, CIZIM_3B ya da KIRIK_HAT tabakasına kotlu yazılır ve 2B planda görünür.</p></li></ol>
+<p class="uyari"><b>Dikkat:</b> Modelden çizilenler ölçü değildir; konumu ve kotu bilinen bir noktayla denetleyin. Düşey abartma 1 değilse cepheler çarpık görünür.</p>
+<nav class="icindekiler" aria-label="İçindekiler"><h2>İçindekiler</h2><ol><li><a href="#neden-mesh-model">Neden mesh model</a></li><li><a href="#tek-parca-mi-karolu-mu">Tek parça mı, karolu mu</a></li><li><a href="#disa-aktarma-onerileri">Dışa aktarma önerileri</a></li><li><a href="#3b-gorunumde">3B görünümde</a></li><li><a href="#cephe-gorunumu">Cephe görünümü</a></li><li><a href="#sinirlar">Sınırlar</a></li></ol></nav>
+<section class="bolum" id="neden-mesh-model"><h3>Neden mesh model</h3>
+<p>Ortofoto üstten çekilmiş görüntüdür. DEM'e giydirilince bina cepheleri yüzeyde uzayıp bozulur. Oblik (eğik) çekimden üretilen mesh model ise cepheleri ve çatıları gerçek biçimiyle taşır. Bina köşesi, saçak ve cephe noktaları bu yüzden modelin üzerinden doğrudan alınabilir.</p>
+</section>
+<section class="bolum" id="tek-parca-mi-karolu-mu"><h3>Tek parça mı, karolu mu</h3>
+<div class="tablo-kap"><table><thead><tr><th></th><th>Tek parça (OBJ, GLB)</th><th>Karolu model (Cesium 3D Tiles)</th></tr></thead><tbody><tr><td>Metashape</td><td>Export Model</td><td>Export Tiled Model ▸ Cesium 3D Tiles</td></tr><tr><td>Alan</td><td>Bina, yapı adası, parsel çevresi</td><td>Mahalle, ilçe; milyonlarca üçgen</td></tr><tr><td>Okuma</td><td>Model belleğe bir kez okunur</td><td>Yaklaştıkça ayrıntı parça parça yüklenir</td></tr><tr><td>Koordinat</td><td>Proje TM dilimi (ya da EPSG kodu)</td><td>Yer merkezli (WGS 84); program TM'e yerleştirir</td></tr><tr><td>Kot</td><td>Dışa aktarılan sistemdeki kot</td><td>Elipsoidal; kot ofseti girilir</td></tr></tbody></table></div>
+</section>
+<section class="bolum" id="disa-aktarma-onerileri"><h3>Dışa aktarma önerileri</h3>
+<h4>Tek parça (Export Model)</h4>
+<ul><li><strong>Coordinate System:</strong> &quot;Local Coordinates&quot; değil, projenin TM dilimi (ör. TUREF / TM27, EPSG 5253). Yerel koordinatlı model haritada gerçek yerine oturmaz; program eklerken uyarır.</li><li><strong>Shift:</strong> 0 bırakın. Değer verdiyseniz Metashape'teki Shift X'i pencerede Y (Doğu), Shift Y'yi X (Kuzey), Shift Z'yi Z alanına yazın.</li><li><strong>Export texture:</strong> açık, JPEG. &quot;Use UDIM texture layout&quot; kapalı. &quot;Vertex colors&quot; dokulu modelde gerekmez.</li><li><strong>OBJ:</strong> MTL ve doku dosyaları OBJ ile aynı klasörde olmalı. <strong>GLB:</strong> dokular dosyanın içindedir; glTF düzeninde yukarı eksen Y'dir.</li><li><strong>Boyut:</strong> Model belleğe tek parça okunur. 5 milyon üçgenli 480 MB'lık OBJ yaklaşık 15 saniyede açılır ve 600 MB bellek kullanır. Daha büyük modelde önce Tools ▸ Mesh ▸ Decimate Mesh ile üçgen sayısını azaltın ya da karolu model kullanın.</li></ul>
+<h4>Karolu model (Export Tiled Model)</h4>
+<ul><li><strong>Format:</strong> Cesium 3D Tiles. Metashape tek bir .zip arşivi yazar; açmadan seçin. Klasöre açılmışsa tileset.json'u seçin.</li><li><strong>Coordinate System:</strong> WGS 84 (yer merkezli). Program karoları kapsamın merkezinde TM'e yerleştirir; meridyen yakınsaması ve ölçek katsayısı hesaba katılır (eklerken durum satırında yazar).</li><li><strong>Kot ofseti:</strong> 3D Tiles kotları elipsoidaldir. Ortometrik kot için geoit farkını girin; Türkiye'de yaklaşık −30 ile −40 m. Bilinen bir noktada modeldeki kotla ölçülen kotu karşılaştırın (ölçülen − modeldeki).</li><li><strong>Sıkıştırma:</strong> Draco sıkıştırmalı karolar açılır. KTX2 dokulu karolar açılmaz; doku biçimini JPEG seçin.</li><li>Büyük arşivde (birkaç GB) yalnız gezilen karolar okunur; arşivin tamamı belleğe alınmaz.</li></ul>
+</section>
+<section class="bolum" id="3b-gorunumde"><h3>3B görünümde</h3>
+<ul><li><strong>Göster:</strong> Modeli gizler; altındaki üçgen modeli, DEM ya da nokta bulutu görünür.</li><li><strong>Saydam:</strong> Modeli yarı saydam yapar; içindeki ya da arkasındaki veriyle karşılaştırmak için kullanılır.</li><li><strong>Köşeye yakala:</strong> Tıklanan yere 10 piksel içindeki model köşesine oturur. Model yoğunsa köşeler birkaç santimetre aralıklıdır. Kapatılırsa tam tıklanan yer alınır.</li><li><strong>İmleç:</strong> Modelin üstünde durum satırında Y, X, Z ve &quot;Mesh model&quot; yazar.</li><li>Model, üçgen modeli, DEM ve nokta bulutu birlikte gösterilebilir. Tıklamada önce model aranır.</li><li>Düşey abartma 1 değilse durum satırında uyarı çıkar; cepheleri doğru görmek için Ayarlar'da abartmayı 1 yapın.</li></ul>
+</section>
+<section class="bolum" id="cephe-gorunumu"><h3>Cephe görünümü</h3>
+<p>Çiz ▸ Cephe ile cephenin iki ucunu (ör. bina köşelerini) tıklayın: cepheye önden bakar gibi önce sol, sonra sağ ucu. Bu iki noktadan geçen düşey düzlem cephe düzlemi olur; kamera düzleme dik ve ortografik bakar. Eğik bakışta kamera bulunduğu yanda kalır; üstten bakışta yanı tıklama sırası belirler. Döndürme kapanır, kaydırma ve yakınlaştırma açıktır. Pencere cephe boyuna ve en az 12 m yüksekliğe göre açılır.</p>
+<ul><li><strong>Önünü kırp:</strong> Kamera ile cephe arasındaki ağaç, duvar ve öndeki binalar gizlenir. Yanındaki metre, düzlemin önünde görünür kalacak payı verir (balkon, saçak, çıkma için 1–2 m).</li><li><strong>Düzleme oturt:</strong> Tıklanan nokta yatayda cephe düzlemine taşınır; böylece bir cephenin bütün çizgileri aynı düzlemde kalır. Modelde boşluk olan yerde (pencere, kapı) ya da modelin dışında tıklanınca düzlemin kendisi alınır.</li><li><strong>Cepheden çık:</strong> ya da Esc önceki bakışa döner. Hazır görünüm düğmeleri de cepheden çıkar.</li><li>Cephede çizilenler 3B çizgi olarak yazılır; planda cephe hattı boyunca kotlu çizgi olarak görünür.</li></ul>
+</section>
+<section class="bolum" id="sinirlar"><h3>Sınırlar</h3>
+<ul><li>PLY, FBX, SLPK ve OSGB açılmaz. Karolu modelde yalnız Cesium 3D Tiles okunur; KTX2 doku desteklenmez.</li><li>Karolu model TM'e kapsamın merkezinde yerleştirilir; merkezden 500 m uzakta düşeyde yaklaşık 2 cm dünya eğriliği farkı kalır.</li><li>Cephe çizimi 2B görünüş paftası (cephe görünüşü) olarak ayrıca yazılmaz; çizgiler 3B'dir.</li><li>Kesit ve kenar izleme mesh modeli kullanmaz; kesit profili üçgen modeli ya da DEM'den, kenar izleme nokta bulutundan çalışır.</li><li>Model projeye gömülmez; katman dosya yolunu tutar. Projeyi taşırken model dosyasını ya da klasörünü de taşıyın. Tarayıcı sürümünde seçilen dosyalar yalnız o oturumda geçerlidir.</li></ul>
+</section>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../arazi/arazi-3b-ortofoto-dem-bulut/">3B kılavuzu: ortofoto giydirme, DEM, nokta bulutu, 3B çizim ve kesit</a><span>Ortofotoyu üçgen modeline ya da DEM'e giydirir; DEM ve nokta bulutunu açıp 3B'de gösterir; 3B'de ve kesitte kotlu nokta, çizgi ve kırık hat çizer.</span></li>
+<li><a href="../../arazi/arazi-bulut-otomasyon/">Bulut ve DEM otomasyonu: otomatik plankote, zemin süzme, yüzeyden kot, kontrol noktası, kenar izleme</a><span>Nokta bulutu ve DEM'den plankoteyi tek adımda üretir; sınıflanmamış bulutta zemini ayırır; noktalara ve çizgilere yüzeyden kot verir; kontrol noktalarıyla yüzeyin kotunu denetleyip düzeltir; bulutta kenarları yarı otomatik izler.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Mesh ve karolu model (oblik çekim): 3B'de açma, cephe görünümü ve çizim” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

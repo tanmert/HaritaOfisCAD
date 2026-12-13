@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Düşey tasarım: kırmızı çizgi ve düşey kurplar — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Boykesit üzerinde kırmızı çizgiyi düşey somelerle kurar; düşey kurp boyunu kriter setinden hesaplar ve düşey ölçütleri denetler.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/infrax/infrax-dusey-tasarim/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Düşey tasarım: kırmızı çizgi ve düşey kurplar — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Boykesit üzerinde kırmızı çizgiyi düşey somelerle kurar; düşey kurp boyunu kriter setinden hesaplar ve düşey ölçütleri denetler.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/infrax/infrax-dusey-tasarim/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">InfraX (yol projesi)</a></nav>
+    <h1>Düşey tasarım: kırmızı çizgi ve düşey kurplar</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Boykesit üzerinde kırmızı çizgiyi düşey somelerle kurar; düşey kurp boyunu kriter setinden hesaplar ve düşey ölçütleri denetler.</p>
+<p class="onkosul"><b>Önce:</b> Güzergahın yatay ekseni tanımlı olmalı (<b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Yatay tasarım</b>). Arazi boykesiti için kotlu arazi modeli gerekir.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Düşey tasarım</b> penceresini açın.</p></li>
+<li><p>Arazi modelini seçip &quot;Araziyi al&quot; deyin: arazi boykesiti eksen boyunca modelden alınır.</p></li>
+<li><p>&quot;Uçlara PVI ekle&quot; ile güzergahın başına ve sonuna arazi kotunda birer düşey some koyun.</p></li>
+<li><p>Ara someleri ekleyin: boykesitte çift tıklayın, sonra someyi sürükleyin ya da tabloda km ve kotunu yazın.</p></li>
+<li><p>Düşey kurp boyu (L) kriter setinden kendiliğinden gelir. Tabloda kurp türünü, eğim farkını, K değerini ve gereken boyu okuyun; boyu elle yazarsanız korunur, satırdaki ↺ kritere döndürür.</p></li>
+<li><p>Tablonun altındaki bulgulara bakın: azami ve asgari eğim, asgari K, asgari kurp boyu, kurp çakışması.</p></li>
+<li><p>&quot;Kaydet&quot; ile düşey someleri güzergaha yazın. Eksen çizimdeyse proje kotu Arazi Modeli araçlarına da yansır.</p></li></ol>
+<p class="uyari"><b>Dikkat:</b> Tabloda km, kot ya da kurp boyunu yazdıktan sonra Enter ya da Tab ile hücreden çıkın; değer o zaman işlenir.</p>
+<nav class="icindekiler" aria-label="İçindekiler"><h2>İçindekiler</h2><ol><li><a href="#dusey-kurp-boyu-nasil-hesaplanir">Düşey kurp boyu nasıl hesaplanır</a></li><li><a href="#kirmizi-kot-onerisi">Kırmızı kot önerisi</a></li><li><a href="#gorus-ve-uyum">Görüş ve uyum</a></li><li><a href="#denetlenmeyenler">Denetlenmeyenler</a></li><li><a href="#boykesitte-gezinme">Boykesitte gezinme</a></li></ol></nav>
+<section class="bolum" id="dusey-kurp-boyu-nasil-hesaplanir"><h3>Düşey kurp boyu nasıl hesaplanır</h3>
+<p>Kurp paraboldür. Gereken boy iki değerin büyüğüdür: duruş görüş mesafesi için asgari K ile eğim farkının çarpımı ve el kitabındaki asgari kurp boyu (tasarım hızına bağlı). Sonuç yukarı doğru tam metreye yuvarlanır. Eğimler değişince otomatik boy yeniden hesaplanır.</p>
+<p>Bir kurp, K değeri asgari K'nin altındaysa bile kesin görüş mesafesi duruş görüş mesafesini karşılıyorsa ölçütü sağlamış sayılır (kısa kurplarda görüş mesafesi kurp boyundan uzundur).</p>
+</section>
+<section class="bolum" id="kirmizi-kot-onerisi"><h3>Kırmızı kot önerisi</h3>
+<p>Pencerenin altındaki &quot;Kırmızı kot önerisi&quot; bölümü, somelerin kotlarını gerçek kübaja göre iyileştirir. Önce <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Kesit gezgini</b> ile arazi kesitlerini alın; öneri her denemede proje kesitlerini bu arazi kesitlerinden kurar ve kübajı Kübaj penceresindeki yöntem ve kabarma katsayısıyla, toprak sınıfları ve özel aralıklar dahil hesaplar.</p>
+<ol><li>Hedefi seçin: en az toplam hacim (kazı + dolgu) ya da dengeli (kazı ≈ dolgu; toplam hacme dengesizliğin 10 katı eklenir).</li><li>Kotu değişmeyecek someleri &quot;Sabit someler&quot; satırında işaretleyin (varsayılan: ilk ve son some). Bağlantı, köprü ya da kavşak kotu olan someleri sabitleyin. Km'ler değişmez.</li><li>&quot;Öneriyi hesapla&quot;: hesap parça parça çalışır, durdurulabilir. Tabloda some başına başlangıç ve önerilen kot, altta kazı, dolgu, toplam, ölçüt aşımı ve eksik kesit sayısı karşılaştırılır.</li><li>&quot;Öneriyi uygula&quot; kotları editöre aktarır; &quot;Kaydet&quot; ile güzergaha yazın (Ctrl+Z ile geri alınır).</li></ol>
+<p>Kısıtlar: azami boyuna eğim (yol sınıfı ve arazi türüne göre kriter setinden), isteğe bağlı asgari boyuna eğim, kurpların çakışmaması. Önce ölçüt aşımı, sonra kurulamayan ya da şevi araziyle buluşmayan kesit sayısı, en son hacim küçültülür. Kriterden gelen kurp boyları her denemede yeniden hesaplanır; elle yazılan boylar korunur.</p>
+<p>Yöntem: her serbest some için kot adım kadar artırılıp azaltılır, iyileşme kabul edilir; adım 10 m'den 1 cm'ye küçülür. Sonuç başlangıç kırmızı çizgisine bağlı yerel en iyidir. Kurp boyu, görüş ve diğer ölçütler uygulanan çizgide ölçüt denetiminde ayrıca görülür. Öneri taslaktır; sorumlu mühendis kontrolü gerekir.</p>
+</section>
+<section class="bolum" id="gorus-ve-uyum"><h3>Görüş ve uyum</h3>
+<p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Görüş ve uyum</b> penceresi iki denetim yapar:</p>
+<ul><li><strong>Yatay kurpta yanal görüş açıklığı</strong> (Bölüm 3.2.2.4, Denklem 3-5): her kurp için gereken açıklık m = R (1 − cos(28,65 S / R)); R iç şerit ekseninin yarıçapı (yol ekseninden (⌈şerit sayısı / 2⌉ − 0,5) × şerit genişliği içeride), S kurbun hızına göre duruş görüş mesafesi. Arazi kesitleri alındıysa kurp içindeki kesitlerde mevcut açıklık ölçülür: iç şerit ekseninden iç yana doğru, proje çizgisi ve şev ucundan sonra arazi, görüş hattı yüksekliğini (göz ve nesne yüksekliğinin ortalaması) aştığı ilk yere kadar. Mevcut gerekliden azsa uyarı verilir. Engel bulunmayan ama gereken açıklığa uzanmayan dar kesit yeterli sayılmaz; pencere gereken kesit genişliğini yazar. Kesit arazi modelinin dışındaysa açıklık ölçülemez. Kesitte olmayan engeller (bina, bariyer, bitki) hesaba girmez.</li><li><strong>Yatay ve düşey eksen uyumu</strong> (Bölüm 3.4 madde 2): düşey kurbun içinde başlayan yatay kurp uyarı olarak, çakışan kurplar başlar, sonlar ve boylar arasındaki farklarla bildirilir (kısmi çakışma uyarı, biri öbürünün içindeyse bilgi). El kitabı &quot;keskin&quot; kurbu sayısal tanımlamaz; değerlendirme size aittir.</li></ul>
+<p>Satıra ya da bulguya tıklamak etkin km'yi değiştirir. Düşey kurplar paraboldür: el kitabına göre ülkemizde parabolik düşey kurp kullanılır (Bölüm 3.3.5); dairesel düşey kurp yoktur.</p>
+</section>
+<section class="bolum" id="denetlenmeyenler"><h3>Denetlenmeyenler</h3>
+<p>Kritik eğim boyu (el kitabında yalnız abakla verilir) ve geçiş görüş mesafesi denetlenmez. Tepe ve dere noktalarındaki drenaj incelemesi bulguya dönüştürülmez; dönüm noktası tabloda gösterilir.</p>
+</section>
+<section class="bolum" id="boykesitte-gezinme"><h3>Boykesitte gezinme</h3>
+<div class="tablo-kap"><table><thead><tr><th>İşlem</th><th>Nasıl</th></tr></thead><tbody><tr><td>Some ekle</td><td>Boykesitte çift tık</td></tr><tr><td>Some taşı</td><td>Someyi sürükle ya da tabloda km ve kot yaz</td></tr><tr><td>Some sil</td><td>Someyi seçip Del ya da &quot;PVI sil&quot;</td></tr><tr><td>Geri al</td><td>Ctrl+Z ya da &quot;Geri al&quot;</td></tr><tr><td>Yakınlaş, kaydır</td><td>Tekerlek; boş yeri sürükle</td></tr><tr><td>Bütününü gör</td><td>&quot;Sığdır&quot;</td></tr></tbody></table></div>
+</section>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../infrax/infrax-kilavuzu/">InfraX kılavuzu: yol projesi (eksen, enkesit, kübaj, cetvel, pafta)</a><span>Bir yol projesini baştan sona kurar: kriter seti ve parametreler, yatay ve düşey eksen, enkesit şablonu, dever, proje kesitleri, kübaj, cetveller, paftalar ve yol yüzeyi.</span></li>
+<li><a href="../../infrax/infrax-yatay-tasarim/">Yatay tasarım: some tablosu, kurp ve geçiş eğrisi</a><span>Yol eksenini some tablosuyla tanımlar, kurp ve geçiş eğrisi büyüklüklerini ve ölçüt denetimini gösterir, ekseni çizime yazar.</span></li>
+<li><a href="../../infrax/infrax-kesit-kubaj/">Proje kesitleri ve kübaj</a><span>Arazi kesitlerini modelden alır, her km'de proje kesitini kurup gezdirir; kesitlerden toprak işi, sıyırma ve üstyapı hacimlerini hesaplar.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Düşey tasarım: kırmızı çizgi ve düşey kurplar” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

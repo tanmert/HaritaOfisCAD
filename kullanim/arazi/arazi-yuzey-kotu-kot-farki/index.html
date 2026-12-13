@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yüzey kotunu değiştirme ve iki model arası kot farkı — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Model köşelerinin kotunu toplu değiştirir; iki model arasındaki kot farkını renkli yazı ve nokta olarak çizer.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/arazi/arazi-yuzey-kotu-kot-farki/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Yüzey kotunu değiştirme ve iki model arası kot farkı — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Model köşelerinin kotunu toplu değiştirir; iki model arasındaki kot farkını renkli yazı ve nokta olarak çizer.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/arazi/arazi-yuzey-kotu-kot-farki/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Arazi modeli</a></nav>
+    <h1>Yüzey kotunu değiştirme ve iki model arası kot farkı</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Model köşelerinin kotunu toplu değiştirir; iki model arasındaki kot farkını renkli yazı ve nokta olarak çizer.</p>
+<p class="onkosul"><b>Önce:</b> Kot farkı için en az iki üçgen modeli (ÜÇGEN ve ÜÇGEN_… tabakaları) gerekir.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Yalnız bir bölgede çalışmak için önce o bölgeyi çeviren kapalı çoklu doğruyu seçin.</p></li>
+<li><p>Arazi Modeli → Model düzelt ▾ → <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Yüzey kotunu değiştir</b>: modeli seçin; &quot;Kot ekle&quot; (eksi değer alçaltır) ya da &quot;Sabit kota eşitle&quot;yi seçip değeri girin.</p><span class="ipucu">Şeritte Arazi modeli grubu</span></li>
+<li><p>Sonucu yeni bir model tabakasına (ör. ÜÇGEN_PROJE) yazın ya da seçilen modeli yerinde değiştirin; Tamam'a basın.</p></li>
+<li><p>Arazi Modeli → Hacim hesapla ▾ → <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Kot farkı</b>: ilk ve son modeli seçin. Fark &quot;son − ilk&quot;tir; artı değer yükselme (dolgu), eksi değer alçalmadır (kazı).</p></li>
+<li><p>Karşılaştırma yerini seçin: belirli aralıklı ızgara ya da son modelin köşeleri. Çıktı olarak fark yazısını ve/veya Z'si fark olan noktayı işaretleyin.</p></li>
+<li><p>Yazılar farka göre renklenir: mavi alçalma, kırmızı yükselme; renk sınıfı aralığını girin. Sonuç KOT_FARKI tabakasına yazılır, yeniden çalıştırınca önceki fark çizimi değiştirilir.</p></li>
+<li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Modelden kot ver</b> ters işi yapar: seçili noktaların ve çizgi köşelerinin kotunu modelden alır.</p></li></ol>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../arazi/arazi-model-kontrol/">Model kontrol ve onarım (yırtık, boşluk, üçgen kalitesi)</a><span>Üçgen modelinde planda görünmeyen yırtıkları (kotun iki model arasında aniden değiştiği yerler), boşlukları, üst üste binen üçgenleri ve kalitesiz üçgenleri bulur; yırtıkları yamayla onarıp tek ve sürekli yeni model üretir.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Yüzey kotunu değiştirme ve iki model arası kot farkı” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

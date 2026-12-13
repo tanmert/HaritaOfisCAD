@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SlopeX: kademeli şev (sert zemin) ve dolgu şevi — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Şev profiline kota göre kademeler ekleyerek sert zeminde şevi dikleştirir; taban araziden yüksek kalan kenarlarda dolgu şevini tanımlar.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/slopex/slopex-kademeli-dolgu-sevi/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="SlopeX: kademeli şev (sert zemin) ve dolgu şevi — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Şev profiline kota göre kademeler ekleyerek sert zeminde şevi dikleştirir; taban araziden yüksek kalan kenarlarda dolgu şevini tanımlar.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/slopex/slopex-kademeli-dolgu-sevi/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">SlopeX (kazı tasarımı)</a></nav>
+    <h1>SlopeX: kademeli şev (sert zemin) ve dolgu şevi</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Şev profiline kota göre kademeler ekleyerek sert zeminde şevi dikleştirir; taban araziden yüksek kalan kenarlarda dolgu şevini tanımlar.</p>
+<p class="onkosul"><b>Önce:</b> Etkin kazı tasarımı ve zemin modeli (ÜÇGEN) olmalı; sert zeminin üst kotu (geoteknik rapordan) bilinmeli.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">SlopeX: Tasarım Profilleri</b> ile SlopeX penceresinin Şev ve palye sekmesini açın. Üstteki &quot;Şev şeması&quot; etkin elemanın kesitini gösterir. &quot;Kullanıcı profilleri&quot; bölümünde Tür = Şev seçin.</p></li>
+<li><p>Kendi profiliniz yoksa hazır profilin &quot;… kopyası&quot; düğmesine basın (ör. &quot;Orta sıkı zemin kopyası&quot;). Kopya Profil listesinde seçilir ve düzenleyici açılır.</p></li>
+<li><p>Sert zemin için &quot;Kademe ekle&quot;ye basın. İlk satır &quot;Sert zemin&quot; adıyla, 0,1 / 1 oranıyla gelir. &quot;Üst kot (m)&quot; alanına sert zeminin üst kotunu yazın.</p></li>
+<li><p>Dolgu tarafı için &quot;Dolgu şevi yatay&quot; ve &quot;Dolgu şevi düşey&quot; alanlarını doldurun (ör. 1,5 ve 1). &quot;Profili kaydet&quot;e basın.</p></li>
+<li><p>&quot;Tasarımın profilleri&quot; bölümünde Şev satırındaki &quot;Değiştir&quot; listesinden &quot;Kullanıcı: …&quot; profilinizi seçip &quot;Seçilenleri tasarıma uygula&quot;ya basın.</p></li>
+<li><p>Düzenleyicinin altındaki şema (form değerleriyle, kaydetmeden) yazdıkça güncellenir ve kademesiz şev genişliğiyle karşılaştırır. Tasarıma geçirdikten sonra <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">SlopeX: Uygula</b> ile çizime yazın ya da Kazı Kesit Editörü'nde &quot;Yeniden önizle&quot;ye basın.</p></li></ol>
+<p class="uyari"><b>Dikkat:</b> Hazır profiller değiştirilemez; önce &quot;… kopyası&quot; ile kendi profilinizi oluşturun. Profil değişikliği tasarıma ancak &quot;Seçilenleri tasarıma uygula&quot; ile geçer.</p>
+<nav class="icindekiler" aria-label="İçindekiler"><h2>İçindekiler</h2><ol><li><a href="#kademeli-sev-nasil-calisir">Kademeli şev nasıl çalışır</a></li><li><a href="#dolgu-sevi">Dolgu şevi</a></li><li><a href="#profili-birden-cok-elemanda-kullanma">Profili birden çok elemanda kullanma</a></li><li><a href="#sorun-giderme">Sorun giderme</a></li></ol></nav>
+<section class="bolum" id="kademeli-sev-nasil-calisir"><h3>Kademeli şev nasıl çalışır</h3>
+<p>Şev profilinin genel oranı (Yatay / Düşey) tüm şev için geçerlidir. Kademe tablosundaki her satır bir kotun altını farklı oranla çizer:</p>
+<ul><li>Satırın &quot;Üst kot (m)&quot; değerinin altında kalan şev parçası o satırın Yatay / Düşey oranıyla çizilir.</li><li>En üst kademenin üstünde genel oran geçer.</li><li>Birden çok kademe girerseniz her biri kendi üst kotuna kadar geçerlidir (ör. kaya 104,00'e kadar 0,1 / 1, sert kil 106,50'ye kadar 0,5 / 1, üstü 1 / 1).</li><li>Oran yatay / 1 düşeydir: 0,1 / 1 neredeyse düşeydir, 1 / 1 = 45°.</li><li>Kademeler iksalı kenarlara uygulanmaz; iksalı kenar zaten düşeydir.</li></ul>
+<p>Örnek: kazı tabanı 102,50, sert zemin üst kotu 106,00, arazi 110,00. Tabandan 106,00'ya kadar şev 0,1 / 1 ile 0,35 m dışa çıkar, 106,00'dan araziye kadar 1 / 1 ile 4,00 m daha çıkar. Kademesiz 1 / 1 şev 7,50 m çıkardı.</p>
+<p>Kademe kırılma çizgileri tasarım çiziminde HAFRİYAT_ŞEV_KADEMESİ katmanına kesikli çizgiyle, kotuyla birlikte çizilir.</p>
+</section>
+<section class="bolum" id="dolgu-sevi"><h3>Dolgu şevi</h3>
+<p>Taban bir kenarda araziden yüksek kalırsa (ör. eğimli sahanın yol tarafı, arazinin çukur bir yeri) o kenarda kazı yerine dolgu gerekir. Dolgu şevi topuktan (taban kenarı) dışa doğru inerek araziye bağlanır.</p>
+<ul><li>Oran &quot;Dolgu şevi yatay&quot; ve &quot;Dolgu şevi düşey&quot; alanlarından gelir. Hazır profillerde 1,5 / 1, gevşek zeminde 2 / 1'dir; Özel profilde boştur.</li><li>Bir alan boş bırakılırsa dolguda şev üretilmez ve Tasarım Kontrolü &quot;dolgu şevi bu sürümde üretilmez&quot; uyarısını verir.</li><li>Dolgu şevinde palye yoktur.</li><li>Aynı kenarda kazıdan dolguya geçiş varsa geçiş noktası (taban = arazi) kendiliğinden bulunur.</li><li>Dolgu hacmi Hacim Hesapla, Hacim Raporu ve kesit editörünün kübajında kazıdan ayrı gösterilir. Kazı planında dolgu taraması topuktan araziye doğru çizilir.</li></ul>
+</section>
+<section class="bolum" id="profili-birden-cok-elemanda-kullanma"><h3>Profili birden çok elemanda kullanma</h3>
+<p>Profil tasarıma kopyalanarak bağlanır: profili sonradan değiştirirseniz tasarımlar kendiliğinden değişmez. Değişikliği her elemana geçirmek için soldaki listeden elemanı seçin, Şev ve palye sekmesinde &quot;Değiştir&quot; listesinden profili yeniden seçip &quot;Seçilenleri tasarıma uygula&quot;ya basın. Yeni eklenen eleman zaten etkin elemanın profilleriyle başlar. Kenar bazında farklı oran için aynı sekmedeki &quot;Kenar şev oranları&quot; tablosu kullanılır.</p>
+</section>
+<section class="bolum" id="sorun-giderme"><h3>Sorun giderme</h3>
+<div class="tablo-kap"><table><thead><tr><th>Belirti</th><th>Çözüm</th></tr></thead><tbody><tr><td>Şev sert zeminde hâlâ yatık</td><td>Kademenin &quot;Üst kot (m)&quot; değeri boş ya da tabanın altında olabilir. Değeri girip &quot;Profili kaydet&quot;e basın ve profili tasarıma yeniden uygulayın.</td></tr><tr><td>Kademe uyarısı: kot ya da oran eksik</td><td>Satırın Üst kot, Yatay ve Düşey alanlarını doldurun ya da satırı ✕ ile silin.</td></tr><tr><td>Kademe uyarısı: aynı kot tekrar ediyor</td><td>İki kademenin üst kotu aynı olamaz; birini değiştirin.</td></tr><tr><td>Dolgu tarafında şev yok, taban havada</td><td>Dolgu şevi alanları boş; doldurup profili tasarıma uygulayın.</td></tr><tr><td>Profil düzenleyici görünmüyor</td><td>Hazır profil seçilmiş olabilir; &quot;… kopyası&quot; ile kullanıcı profili oluşturun ve Profil listesinden seçin.</td></tr></tbody></table></div>
+</section>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../slopex/slopex-parsel-kazisi/">SlopeX kılavuzu: parselde birden fazla kazı alanı</a><span>Bir parseldeki bina temeli, eğimli saha kazısı, platform ve istinat temelini tek kazı tasarımında kurar; şemada ve haritada önizler, uygular, kesit, plan, hacim ve rapor alır.</span></li>
+<li><a href="../../slopex/slopex-sev-palye/">SlopeX: şev ve palye tasarımı</a><span>Kazı sınırından araziye şev ve palyeleri önerir, şemada görür, kenar kenar düzenler, tasarımı denetler ve sürüm olarak kaydeder.</span></li>
+<li><a href="../../slopex/slopex-parsel-elemanlari/">SlopeX: parsel elemanları (bina, saha, platform, istinat temeli)</a><span>Parseldeki her kazı alanını türüne göre ekler; sınırını, payını, düz ya da eğimli tabanını ve kotunu tanımlar.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “SlopeX: kademeli şev (sert zemin) ve dolgu şevi” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

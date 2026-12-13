@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Çizim dosyalarının açılması (NCZ, DXF, GeoCAD) — HaritaOfis CAD kullanım</title>
+<meta name="description" content="NCZ, DXF ve GeoCAD dosyalarının nasıl açıldığını, nesnelerin ne zaman düzenlenebilir olduğunu ve blokların nasıl aktarıldığını anlatır.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/baslangic/buyuk-cizim/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Çizim dosyalarının açılması (NCZ, DXF, GeoCAD) — HaritaOfis CAD kullanım">
+<meta property="og:description" content="NCZ, DXF ve GeoCAD dosyalarının nasıl açıldığını, nesnelerin ne zaman düzenlenebilir olduğunu ve blokların nasıl aktarıldığını anlatır.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/baslangic/buyuk-cizim/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Başlangıç</a></nav>
+    <h1>Çizim dosyalarının açılması (NCZ, DXF, GeoCAD)</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">NCZ, DXF ve GeoCAD dosyalarının nasıl açıldığını, nesnelerin ne zaman düzenlenebilir olduğunu ve blokların nasıl aktarıldığını anlatır.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Her NCZ, DXF ve GeoCAD dosyası, nesne sayısından bağımsız olarak aynı biçimde açılır. Nesneler sütunlu bir depoda tutulur ve ekran kartıyla çizilir; 100 nesnelik bir dosya da milyonlarca nesnelik bir dosya da akıcı kaydırılır. NCZ'deki <strong>çizgi kalınlığı</strong> zemin genişliğinde bir band olarak çizilir: imar planında 12 m yolun ada kenarı 1,2 m, 7 m yolunki 0,7 m kalınlığında, adanın iç yanında; yakınlaştıkça büyür, Çizdir'de ölçekle basılır (1/1000'de 1,2 mm) ve NCZ'ye kaydederken geri yazılır. Plan alanlarının <strong>tarama desenleri</strong> (park noktaları, sit çizgileri …) Ayarlar ▸ Semboloji'deki kütüphane klasöründen okunup projeye kopyalanır; ekranda kağıt boyuyla çizilir (yakınlaştırınca büyümez). Yeni alanlara desen Katman Özellikleri ▸ Alan ▸ Tarama deseni ▸ Seç… ya da Obje Özellikleri ▸ Tarama deseni ile atanır. Çizdir çıktısına desen henüz basılmaz.</p></li>
+<li><p>Bütün araçlar bütün nesneleri görür: seçim, yakalama (snap), ölçme, seçim süzgeci, bul / değiştir, nokta editörü, öznitelik tablosu, arazi modeli araçları, raporlar, çıktılar, dışa aktarma ve makrolar. Ayrıca bir şey açmanız ya da işaretlemeniz gerekmez.</p></li>
+<li><p>Bir nesneyi değiştirdiğiniz anda (taşı, döndür, kes, özellik değiştir, öznitelik yaz …) o nesne kendiliğinden düzenlenebilir olur; değişiklikle birlikte tek Ctrl+Z ile geri döner. Özellikler panelinde nesneyi doğrudan düzenleyebilirsiniz; Kaydet yeterlidir. Kilitli ya da referans katmandaki nesneler salt okunur görünür. Dosyanın <strong>bütün</strong> nesnelerini seçip Kaydır, Döndür, Ölçekle, Aynala ya da 2 noktayla oturt uygularsanız (ör. mimari projeyi aplikasyona oturtmak) nesneler açılmaz: çizim tek seferde yeni yerine gider, hızlı kalır ve tek Ctrl+Z ile geri döner. Çok nesne seçiliyken hedef beklenirken seçimin yalnız çerçevesi önizlenir.</p></li>
+<li><p>Dosyayı açarken ya da DXF/GeoCAD aktarırken &quot;Bloklar&quot; seçeneği: <strong>Koru</strong> (varsayılan) blokları blok olarak tutar; taşınınca, kopyalanınca yazılarıyla birlikte gider. <strong>Patlat</strong> her bloğu parçalarına (çizgi, yazı) ayırır. <strong>Desenli taramalar</strong> (DXF/DWG HATCH: ANSI31, beton, tuğla, yalıtım …) tek nesne olarak açılır; desen çizgileri ayrı nesne değildir, ekranda çizerken üretilir. Bu yüzden taramalı mimari projeler eskisine göre çok daha az nesneyle açılır. Taramayı seçmek için içine tıklayın (üstündeki ya da yakınındaki çizgi önce seçilir; liste çıkarsa <strong>Tarama</strong> satırını seçin). Yakalama taramaya oturmaz. Kaydır, döndür, ölçekle ve aynala deseni de taşır. Özellikler panelinde desen adı, ölçeği ve açısı görünür. Desen çizgilerini ayrı doğrulara çevirmek için taramayı seçip <strong>Ayrıştır</strong> komutunu verin. Uzaklaşınca çizgileri birbirine çok yaklaşan desen gizlenir, yakınlaşınca geri gelir. DXF, NCZ ve GeoCAD'e kaydederken desen çizgileri ayrı doğrular olarak yazılır.</p></li>
+<li><p>Korunan bir bloğun içindeki yazılar (ör. ağaç bloğunun etiketi) bul / değiştir, seçim süzgeci, öznitelik tablosu, KML / GeoJSON ve makrolarda ayrı yazı olarak görünür; kendi katmanlarında sayılır, Katman ayır'da yalnız kendi katmanları seçilince gider. Bir blok yazısını değiştirdiğinizde (ör. bul / değiştir ile) o blok bütünüyle düzenlenebilir olur: ekranda yalnız yazı değişir, ama bundan sonra sembol ve yazılar ayrı nesnelerdir; sembolü taşımak yazıları sürüklemez. Ctrl+Z bloğu eski hâline döndürür.</p></li>
+<li><p>Numarasız ya da projede zaten bulunan numaralı noktalar aktarılırken D1, D2 … numarası alır (önek pencerede değiştirilebilir); çift nokta oluşmaz.</p></li>
+<li><p>Çok sayıda nesneyi değiştirip kaydettiyseniz, proje bir sonraki açılışta bu nesneleri yeniden sütunlu depoya yazar: sonraki açılışlar daha hızlı ve daha az bellekle olur. Öznitelik eklenmiş, kodlu ya da parsel köşesi olan nesneler düzenlenebilir hâliyle kalır.</p></li>
+<li><p><strong>Otomatik ayrıntı</strong> (Görünüm ▸ Etiket ayarları, varsayılan açık): uzaklaştıkça ekranda okunmayacak kadar küçük görünen yazılar, taramalar ve blok ayrıntıları kendiliğinden gizlenir, yakınlaşınca geri gelir. Ölçüye değil yazının ekrandaki boyuna bakılır: <strong>En küçük yazı</strong> (varsayılan 1,5 mm) altında görünen yazı çizilmez. Örneğin 1/1000 için 2 m boyla yazılmış bir kot yazısı 1/1000'de ekranda 2 mm görünür ve çizilir; 1/10.000'de 0,2 mm'ye iner ve gizlenir. Mahalle, yol adı gibi büyük yazılar uzakta da görünür. Görünen alanda ekrana sığmayacak kadar çok nokta adı ya da kotu varsa (5.000'den fazla) nokta etiketleri hiç çizilmez. Harita kaydırılır ya da yakınlaştırılırken ağır katmanlar (yazı, tarama) yeniden çizilmez, son görüntü kaydırılır; hareket bitince tam çizilir. Kapatırsanız eski davranışa dönülür. Yalnız ekranı etkiler, Çizdir çıktısını değiştirmez.</p></li></ol>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../arazi/arazi-modeli-kilavuzu/">Arazi modeli kılavuzu: noktadan modele, eğriye, hacme ve kesite</a><span>Kotlu noktalardan üçgen modelini kurar, denetler ve düzeltir; eğri, hacim, enkesit, analiz ve veri alışverişini baştan sona tek iş akışında anlatır.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Çizim dosyalarının açılması (NCZ, DXF, GeoCAD)” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

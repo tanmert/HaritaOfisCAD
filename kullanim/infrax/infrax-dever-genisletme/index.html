@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dever, rakortman, kurp genişletmesi ve km değişkenleri — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Kurp başına dever, rakortman ve genişletmeyi kriter setinden getirir, elle değiştirmeye izin verir; dever diyagramını çizer ve km değişkenlerini tanımlar.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/infrax/infrax-dever-genisletme/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Dever, rakortman, kurp genişletmesi ve km değişkenleri — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Kurp başına dever, rakortman ve genişletmeyi kriter setinden getirir, elle değiştirmeye izin verir; dever diyagramını çizer ve km değişkenlerini tanımlar.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/infrax/infrax-dever-genisletme/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">InfraX (yol projesi)</a></nav>
+    <h1>Dever, rakortman, kurp genişletmesi ve km değişkenleri</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Kurp başına dever, rakortman ve genişletmeyi kriter setinden getirir, elle değiştirmeye izin verir; dever diyagramını çizer ve km değişkenlerini tanımlar.</p>
+<p class="onkosul"><b>Önce:</b> Güzergahın yatay ekseni tanımlı olmalı (<b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Yatay tasarım</b>); otomatik dever için projede kriter seti, tasarım hızı ve azami dever bulunmalı.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Dever ve genişletme</b> penceresini açın.</p></li>
+<li><p>Kurp tablosunda her kurbun yönünü, yarıçapını, deverini, rakortman boyunu (Lr), aliymandaki oranını ve genişletmesini okuyun. Boş hücre kriter setinden gelir.</p></li>
+<li><p>Bir değeri değiştirmek için hücreye yazın; hücreyi boşaltınca kriter değeri geri gelir.</p></li>
+<li><p>Rakortman noktalarının km'lerine bakın: A rakortman başı, B dış tarafın %0 olduğu yer, C tek düzlem, D tam dever. Diyagramda sol ve sağ enine eğimi izleyin.</p></li>
+<li><p>Sıyırma, serbest dever ya da değişken genişlik için alttaki tabloda &quot;Satır ekle&quot; deyip değişken adını, km aralığını ve baş, son değerini yazın.</p></li>
+<li><p>&quot;Kaydet&quot; ile değerleri güzergaha yazın. &quot;Diyagramı çiz&quot; dever diyagramını çizime yazar (YOL_DEVER tabakaları).</p></li></ol>
+<p class="uyari"><b>Dikkat:</b> Elle girilen dever azami deveri aşarsa ya da kriter değerinin altında kalırsa bulgu olarak gösterilir. Rakortmanları çakışan kurplarda dever çatı eğimine dönmeden geçirilir; diyagramdan denetleyin.</p>
+<nav class="icindekiler" aria-label="İçindekiler"><h2>İçindekiler</h2><ol><li><a href="#rakortman-nasil-yerlesir">Rakortman nasıl yerleşir</a></li><li><a href="#km-degiskenleri">Km değişkenleri</a></li><li><a href="#denetlenenler">Denetlenenler</a></li></ol></nav>
+<section class="bolum" id="rakortman-nasil-yerlesir"><h3>Rakortman nasıl yerleşir</h3>
+<div class="tablo-kap"><table><thead><tr><th>Kurp ucu</th><th>Kural</th></tr></thead><tbody><tr><td>Geçiş eğrisi yok</td><td>Rakortman boyunun el kitabındaki oranı aliymanda, kalanı kurbun içindedir. Çatı eğiminin giderildiği boy tümüyle aliymandadır</td></tr><tr><td>Geçiş eğrisi var</td><td>Rakortman geçiş eğrisi boyuncadır (boyu geçiş eğrisi boyudur); çatı eğimi geçiş eğrisinden hemen önce giderilir</td></tr><tr><td>İki kurbun rakortmanları çakışıyor</td><td>Dever çatı eğimine dönmeden, iki tam dever arasında doğrusal geçirilir</td></tr></tbody></table></div>
+<p>Dönme ekseni yol eksenidir. Dış taraf önce çatı eğiminden sıfıra, sonra iç tarafla tek düzlem olana dek döner; ardından iki taraf birlikte tam devere çıkar. Genişletme iç tarafa verilir ve rakortman boyunca doğrusal artar.</p>
+</section>
+<section class="bolum" id="km-degiskenleri"><h3>Km değişkenleri</h3>
+<p>Bir satır, bir km aralığında baştan sona doğrusal değişen bir değerdir. Aynı km'de birden çok satır varsa listede sonraki geçerlidir.</p>
+<div class="tablo-kap"><table><thead><tr><th>Değişken adı</th><th>Birim</th><th>Etkisi</th></tr></thead><tbody><tr><td>Dever sol, Dever sağ</td><td>%</td><td>O aralıkta otomatik enine eğimi ezer (dışa doğru aşağı artı)</td></tr><tr><td>Genişletme sol, Genişletme sağ</td><td>m</td><td>O aralıkta otomatik genişletmeyi ezer</td></tr><tr><td>Sıyırma kalınlığı</td><td>m</td><td>Bitkisel toprak sıyırması; toprak işi alanı sıyrılmış zemine göre hesaplanır</td></tr><tr><td>Başka bir ad</td><td>m</td><td>Enkesit şablonunda aynı adı taşıyan bileşenin genişliği</td></tr></tbody></table></div>
+</section>
+<section class="bolum" id="denetlenenler"><h3>Denetlenenler</h3>
+<p>Rakortmanın göreli eğimi, elle girilen deverin azami deveri aşması ya da kriterin altında kalması, tam dever bölümüne yetmeyen kısa kurp, çakışan rakortmanlar ve eksenin dışına taşan rakortman bulgu olarak gösterilir.</p>
+</section>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../infrax/infrax-kilavuzu/">InfraX kılavuzu: yol projesi (eksen, enkesit, kübaj, cetvel, pafta)</a><span>Bir yol projesini baştan sona kurar: kriter seti ve parametreler, yatay ve düşey eksen, enkesit şablonu, dever, proje kesitleri, kübaj, cetveller, paftalar ve yol yüzeyi.</span></li>
+<li><a href="../../infrax/infrax-yatay-tasarim/">Yatay tasarım: some tablosu, kurp ve geçiş eğrisi</a><span>Yol eksenini some tablosuyla tanımlar, kurp ve geçiş eğrisi büyüklüklerini ve ölçüt denetimini gösterir, ekseni çizime yazar.</span></li>
+<li><a href="../../infrax/infrax-enkesit-sablonu/">Enkesit şablonu: bileşenler, şevler, hendek ve üstyapı</a><span>Yolun enkesit şablonunu bileşenler, hendek, şevler ve üstyapı tabakalarıyla kurar, örnek yamaçta önizler ve güzergahın km aralığına atar.</span></li>
+<li><a href="../../infrax/infrax-kesit-kubaj/">Proje kesitleri ve kübaj</a><span>Arazi kesitlerini modelden alır, her km'de proje kesitini kurup gezdirir; kesitlerden toprak işi, sıyırma ve üstyapı hacimlerini hesaplar.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Dever, rakortman, kurp genişletmesi ve km değişkenleri” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

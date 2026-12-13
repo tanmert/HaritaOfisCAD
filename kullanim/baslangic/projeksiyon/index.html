@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Projeksiyon: koordinat sistemini tanımlama ve koordinat gösterimi — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Projenin hangi koordinat sisteminde olduğunu tanımlar ve durum çubuğundaki koordinatları istenen sistemde (coğrafi ya da başka bir TM dilimi) gösterir.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/baslangic/projeksiyon/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Projeksiyon: koordinat sistemini tanımlama ve koordinat gösterimi — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Projenin hangi koordinat sisteminde olduğunu tanımlar ve durum çubuğundaki koordinatları istenen sistemde (coğrafi ya da başka bir TM dilimi) gösterir.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/baslangic/projeksiyon/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Başlangıç</a></nav>
+    <h1>Projeksiyon: koordinat sistemini tanımlama ve koordinat gösterimi</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Projenin hangi koordinat sisteminde olduğunu tanımlar ve durum çubuğundaki koordinatları istenen sistemde (coğrafi ya da başka bir TM dilimi) gösterir.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Durum çubuğundaki dünya simgesine tıklayın ya da komut paletinde (Ctrl+K) <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Projeksiyon (koordinat sistemi)</b> yazın. Simge renkliyse projeksiyon tanımlı, griyse tanımsızdır.</p></li>
+<li><p>NCZ ve DXF dosyaları koordinat sistemi taşımaz; bu dosyalardan açılan proje &quot;Tanımsız&quot; başlar. Mülkiyet raporu ya da ölçü dosyasına bakıp koordinatların ait olduğu dilimi seçin. Liste iki gruptur: güncel <strong>TUREF (ITRF96)</strong> TM27–TM45 ve eski <strong>ED50</strong> TM27–TM45 ile ED50 UTM 35N–38N (2005 öncesi harita ve kadastro arşivi, HGM topoğrafik paftaları).</p></li>
+<li><p>Projeksiyonu tanımlamak koordinatları değiştirmez, yalnız projenin hangi sistemde olduğunu belirtir. Altlık ve ortofoto yerleşimi, coğrafi koordinatlar, KML/GeoJSON ve pafta hesapları bunu kullanır. Koordinatları başka bir dilime ya da datuma taşımak için Hesap ▸ Dönüşümler kullanılır. ED50 ile TUREF arasında yaklaşık 200 m fark vardır; datumu değiştirmek etiketi değiştirir, koordinatları taşımaz.</p></li>
+<li><p>&quot;Koordinat gösterimi&quot; bölümünde durum çubuğundaki koordinatların sistemini seçin: proje projeksiyonu, coğrafi (enlem / boylam) ya da başka bir TM dilimi. Coğrafide derece desimal ya da derece dakika saniye (DMS) seçilebilir.</p></li>
+<li><p>Gösterim yalnız durum çubuğunu etkiler; çizim, ölçü ve hesaplar proje projeksiyonunda kalır. Ayar projeye kaydedilir. Coğrafi gösterim proje datumundadır (ED50 projesinde ED50 enlem/boylam); başka datumdaki dilimler gösterim listesinde çıkmaz.</p></li>
+<li><p>ED50 projesinde altlık haritalar ve Koordinata Git, EPSG'nin yayımladığı Türkiye geneli EPSG:1784 parametresiyle (±2 m) yalnız görsel olarak yerleşir. GeoJSON, WFS, GeoPackage aktarma ve KML / WGS84 GeoJSON kaydında datum farkı varsa pencere uyarır; &quot;EPSG:1784 ile dönüştür&quot; kutusu işaretlenmeden işlem yapılmaz. Ölçü ve tescil için Dönüşümler ▸ Projeksiyon dönüşümünde MEGSİS onaylı 7 parametreyi kullanın.</p></li>
+<li><p>GeoJSON ve GeoPackage aktarma pencerelerinde dosyanın sistemi gruplu bir listeden seçilir: Türkiye (TUREF, ED50), Dünya (WGS84, UTM, dünya haritaları), Avrupa, komşu ülkeler, Kuzey Amerika, Latin Amerika, Orta Doğu ve Afrika, Asya ve Okyanusya, Kutuplar (500'ü aşkın ulusal sistem). Listenin yanındaki arama kutusuna EPSG kodu ya da adın parçası yazılır (&quot;2154&quot;, &quot;lambert 93&quot;, &quot;rd new&quot;). Aranan sistem listede yoksa <strong>Tüm EPSG'de ara</strong> düğmesi EPSG'nin geri kalanını (yaklaşık 5000 sistem, feet birimliler dahil) arar; sonuçlar &quot;EPSG kataloğu&quot; grubunda gelir. Dosyadaki EPSG kodu bu tablodaysa kendiliğinden tanınır. Eski datumlu bir sistemden aktarırken pencere hangi EPSG dönüşümlerinin kullanılacağını ve toplam doğruluğu yazar; onay kutusu işaretlenmeden aktarılmaz. EPSG'de uygulanabilir dönüşümü olmayan datumlardan (ör. Çin CGCS2000) başka datuma aktarma yapılamaz; dosyayı önce başka bir programda proje datumuna çevirin.</p></li></ol>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../baslangic/koordinata-git/">Koordinata git</a><span>Proje koordinatı (Y X), enlem/boylam ya da (açıksa) adres / yer adı yazarak haritayı oraya götürür ve geçici bir işaret koyar.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Projeksiyon: koordinat sistemini tanımlama ve koordinat gösterimi” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

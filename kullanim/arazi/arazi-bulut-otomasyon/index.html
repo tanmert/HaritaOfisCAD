@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bulut ve DEM otomasyonu: otomatik plankote, zemin süzme, yüzeyden kot, kontrol noktası, kenar izleme — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Nokta bulutu ve DEM'den plankoteyi tek adımda üretir; sınıflanmamış bulutta zemini ayırır; noktalara ve çizgilere yüzeyden kot verir; kontrol noktalarıyla yüzeyin kotunu denetleyip düzeltir; bulutta kenarları yarı otomatik izler.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/arazi/arazi-bulut-otomasyon/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Bulut ve DEM otomasyonu: otomatik plankote, zemin süzme, yüzeyden kot, kontrol noktası, kenar izleme — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Nokta bulutu ve DEM'den plankoteyi tek adımda üretir; sınıflanmamış bulutta zemini ayırır; noktalara ve çizgilere yüzeyden kot verir; kontrol noktalarıyla yüzeyin kotunu denetleyip düzeltir; bulutta kenarları yarı otomatik izler.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/arazi/arazi-bulut-otomasyon/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Arazi modeli</a></nav>
+    <h1>Bulut ve DEM otomasyonu: otomatik plankote, zemin süzme, yüzeyden kot, kontrol noktası, kenar izleme</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Nokta bulutu ve DEM'den plankoteyi tek adımda üretir; sınıflanmamış bulutta zemini ayırır; noktalara ve çizgilere yüzeyden kot verir; kontrol noktalarıyla yüzeyin kotunu denetleyip düzeltir; bulutta kenarları yarı otomatik izler.</p>
+<p class="onkosul"><b>Önce:</b> Projede DEM (Raster olarak eklenmiş tek bantlı GeoTIFF) ya da nokta bulutu (LAS/LAZ, yalnız masaüstü) bulunmalı. Kot ver ve kontrol noktası raporu üçgen modeliyle de çalışır.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Arazi Modeli sekmesinde Bulut ve DEM menüsünü açın.</p><span class="ipucu">Şeritte Arazi Modeli sekmesi</span></li>
+<li><p>Kot doğruluğunu önce denetleyin: arazide ölçülmüş kotlu noktaları seçip <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Kontrol noktası raporu</b> penceresinde yüzeyi seçin ve &quot;Hesapla&quot;ya basın.</p></li>
+<li><p>Fark sistematikse &quot;Kot ofsetini düzelt&quot; (DEM, bulut) ya da &quot;Modeli düzelt&quot; (üçgen modeli) ile düzeltin, sonra yeniden hesaplayın.</p></li>
+<li><p>Plankote alanını sınırlamak için kapalı bir çizgi seçin, ardından <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Otomatik plankote</b> penceresini açın.</p></li>
+<li><p>Yüzeyi, bulutta zemin yöntemini, kot toleransını ve çıktıları (kotlu noktalar, üçgen modeli, eş yükselti eğrileri) seçip &quot;Oluştur&quot;a basın.</p></li>
+<li><p>Mevcut çizgilere ya da noktalara kot vermek için onları seçip <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Yüzeyden kot ver</b> penceresini açın; gerekirse &quot;Çizgilere ara köşe ekle&quot; kutusunu işaretleyin.</p></li>
+<li><p>Bordür, şev üstü ya da duvar dibini çizmek için <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">3B görünüm</b> penceresinde Bulut seçicisinden bulutu açın, &quot;Kenar izle&quot; aracıyla kenar üzerine iki nokta tıklayın ve öneriyi Boşluk ile kabul edin.</p></li></ol>
+<p class="uyari"><b>Dikkat:</b> Buluttan ve DEM'den üretilenler ölçü değildir. Plankoteyi teslim etmeden önce kontrol noktası raporuyla kot doğruluğunu belgeleyin; kot referansını (elipsoidal ya da ortometrik) denetleyin.</p>
+<nav class="icindekiler" aria-label="İçindekiler"><h2>İçindekiler</h2><ol><li><a href="#hangi-arac-ne-yapar">Hangi araç ne yapar</a></li><li><a href="#otomatik-plankote">Otomatik plankote</a></li><li><a href="#zemin-suzme-siniflanmamis-bulut">Zemin süzme (sınıflanmamış bulut)</a></li><li><a href="#yuzeyden-kot-ver">Yüzeyden kot ver</a></li><li><a href="#kontrol-noktasi-raporu">Kontrol noktası raporu</a></li><li><a href="#kenar-izle-3b-nokta-bulutu">Kenar izle (3B, nokta bulutu)</a></li><li><a href="#sik-hatalar">Sık hatalar</a></li><li><a href="#sinirlar">Sınırlar</a></li></ol></nav>
+<section class="bolum" id="hangi-arac-ne-yapar"><h3>Hangi araç ne yapar</h3>
+<div class="tablo-kap"><table><thead><tr><th>Araç</th><th>Girdi</th><th>Çıktı</th></tr></thead><tbody><tr><td>Otomatik plankote</td><td>DEM ya da nokta bulutu; isteğe bağlı kapalı alan</td><td>Kotlu noktalar (PLANKOTE), üçgen modeli (ÜÇGEN_PLANKOTE), eş yükselti (PLANKOTE_EĞRİ)</td></tr><tr><td>Zemin süzme</td><td>Sınıflanmamış nokta bulutu</td><td>Zemin kot ızgarası (plankote ve Buluttan zemin penceresinde)</td></tr><tr><td>Yüzeyden kot ver</td><td>Seçili noktalar ve çizgiler; DEM, bulut ya da üçgen modeli</td><td>Kotlanmış noktalar ve köşeler; istenirse ara köşeler</td></tr><tr><td>Kontrol noktası raporu</td><td>Ölçülmüş kotlu noktalar; DEM, bulut ya da üçgen modeli</td><td>Fark tablosu, RMSE, CSV; kot düzeltmesi</td></tr><tr><td>Kenar izle</td><td>3B'de açık nokta bulutu; kenar üzerine iki tık</td><td>Kırık hat ya da 3B çizgi</td></tr></tbody></table></div>
+</section>
+<section class="bolum" id="otomatik-plankote"><h3>Otomatik plankote</h3>
+<p>Plankote noktaları elle seçilmez; program, seçilen noktalardan kurulan model zeminden en çok &quot;Kot toleransı (m)&quot; kadar ayrılacak biçimde seçer. Düz yerde birkaç nokta yeter; şev, hendek ve tepe gibi kırılan yerlerde nokta sıklaşır. Yöntem:</p>
+<ul><li>Kaynak önce proje koordinatında düzenli bir kot ızgarasına çevrilir. DEM'de hücre boyu boşsa DEM çözünürlüğü kullanılır. Bulutta hücre boyu boşsa 1 m kullanılır ve zemin yöntemi (zemin süzme, LAS zemin sınıfı ya da hücredeki en düşük nokta) uygulanır.</li><li>Seyrek bir başlangıç kafesinden üçgen modeli kurulur. Her üçgende zeminden en çok ayrılan hücre noktaya eklenir. Bu, hiçbir hücre toleransı aşmayana kadar sürer.</li><li>Veri olmayan bölgelerin (bina altı, ızgara dışı) üstü üçgenle kapanmaz.</li><li>&quot;En çok nokta&quot; sınırına ulaşılırsa en büyük farklı yerler önce alınır ve iletide &quot;tolerans sağlanamadı&quot; yazar. Bu durumda toleransı büyütün ya da sınırı artırın.</li></ul>
+<p>İletide seçilen nokta sayısı, en büyük fark ve RMSE yazar. Üç çıktı tek adımda yazılır; tek Ctrl+Z hepsini geri alır. Eş yükselti eğrileri PLANKOTE_EĞRİ tabakalarına yazılır; mevcut EĞRİ tabakalarına dokunulmaz. Eğrilere kot yazısı için sonra <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Eğrilere kot yaz</b> kullanın.</p>
+<p>Tolerans seçimi: 1/1000 plankote için 10 cm iyi bir başlangıçtır; 5 cm nokta sayısını yaklaşık iki katına çıkarır. Zemin süzmeli bulutta toleransı bulutun gürültüsünden (drone bulutunda 3–5 cm) küçük seçmeyin; yoksa gürültü de nokta olarak seçilir.</p>
+<p>&quot;Yükseklik verisi ekle&quot; penceresinde (<b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Yükseklik verisi ekle (GeoTIFF, ASC)</b>) de aynı seçim vardır: &quot;Kot toleransıyla (uyarlamalı)&quot;.</p>
+</section>
+<section class="bolum" id="zemin-suzme-siniflanmamis-bulut"><h3>Zemin süzme (sınıflanmamış bulut)</h3>
+<p>Metashape'te sınıflandırma yapılmamış bulutta zemin noktaları programın içinde ayrılır:</p>
+<ol><li>Her hücrede en düşük iki nokta bulunur. LAS gürültü sınıfları (7, 18) hiç kullanılmaz.</li><li>Alçak gürültü: hücrenin en düşüğü komşu hücrelerin ortancasından 1 m'den fazla aşağıdaysa atılır.</li><li>En düşük yüzey kademeli olarak &quot;açılır&quot; (küçükten büyüğe pencere). Bir kademede eğim eşiğinin izin verdiğinden fazla düşen hücreler nesne (bina, ağaç, araç) sayılır.</li><li>Nesneler çıkarılıp geçici zemin modeli kurulur. Bu modele &quot;Kot eşiği (m)&quot; kadar yakın noktalar zemin sayılır. Hücre kotu, o hücredeki zemin noktalarının ortalamasıdır.</li></ol>
+<div class="tablo-kap"><table><thead><tr><th>Ayar</th><th>Ne zaman değiştirilir</th></tr></thead><tbody><tr><td>Eğim eşiği (%)</td><td>Arazinin en dik yeri bundan dik olmamalı. Dik yamaçta şev üstleri nesne sanılıyorsa büyütün (30–50).</td></tr><tr><td>En büyük nesne (m)</td><td>En büyük binanın ya da ağaç kümesinin genişliğinden büyük olmalı. Bina ortası zemin sanılıyorsa büyütün.</td></tr><tr><td>Kot eşiği (m)</td><td>Bulut gürültülüyse (zemin kalın görünüyorsa) büyütün; alçak bitki zemine karışıyorsa küçültün.</td></tr></tbody></table></div>
+<p>Dosya iki kez okunur. Izgara aşaması 4 milyon hücrede yaklaşık 2 s sürer; bu sırada pencere yanıt vermeyebilir.</p>
+</section>
+<section class="bolum" id="yuzeyden-kot-ver"><h3>Yüzeyden kot ver</h3>
+<p>Seçili noktalara ve doğru / çoklu doğru köşelerine seçilen yüzeyin kotu yazılır:</p>
+<ul><li><strong>DEM:</strong> Hücre kotları çift doğrusal olarak okunur; katmanın kot ofseti eklenir.</li><li><strong>Nokta bulutu:</strong> &quot;Arama yarıçapı (m)&quot; içindeki bulut noktalarından &quot;Ortanca (gürültüye dayanıklı)&quot;, &quot;En düşük&quot; ya da &quot;En yakın nokta&quot;. &quot;Yalnız zemin sınıfı (LAS 2)&quot; işaretliyse yalnız zemin noktaları kullanılır; sınıflanmamış bulutta bu kutuyu kaldırın.</li><li><strong>Üçgen modeli:</strong> Açık (görünür) modellerden biri.</li></ul>
+<p>&quot;Çizgilere ara köşe ekle&quot; işaretlenirse çizgilere &quot;Ara köşe aralığı (m)&quot; kadar arayla köşe eklenir; böylece 2B'de çizilmiş bir yol kenarı ya da parsel sınırı arazinin kırıklarını izler. Yaylı parçalara köşe eklenmez. Yüzey dışında kalan ara köşe eklenmez, yüzey dışındaki asıl köşenin kotu değişmez. Noktaya bağlı çizgi köşesi, nokta da seçiliyse noktayla birlikte güncellenir. İşlem tek adımdır.</p>
+</section>
+<section class="bolum" id="kontrol-noktasi-raporu"><h3>Kontrol noktası raporu</h3>
+<p>Seçili kotlu noktalar (GNSS ya da nivelmanla ölçülmüş) ile yüzeyin aynı yerdeki kotu karşılaştırılır. Fark = yüzey − ölçülen; artı değer yüzeyin yüksek olduğunu gösterir.</p>
+<ul><li>Tabloda her noktanın ölçülen ve yüzey kotu ile farkı; altta ortalama fark (sistematik kayma), standart sapma, RMSE ve en büyük fark yazar.</li><li>Ortalamadan 3 standart sapmadan fazla ayrılan nokta aykırı işaretlenir (en az 4 nokta gerekir). Aykırı nokta çoğunlukla yanlış ölçü ya da bulutta bitki altıdır.</li><li>&quot;Tabloyu kopyala&quot; sekmeyle ayrılmış tabloyu panoya, &quot;CSV kaydet…&quot; noktalı virgül ve ondalık virgüllü dosyayı (Türkçe Excel) kaydeder.</li></ul>
+<p>Düzeltme yöntemleri:</p>
+<div class="tablo-kap"><table><thead><tr><th>Yöntem</th><th>Ne düzeltir</th><th>Gereken</th></tr></thead><tbody><tr><td>Sabit kayma</td><td>Bütün yüzeyi ortalama fark kadar kaydırır</td><td>1 nokta</td></tr><tr><td>Eğik düzlem</td><td>Kaymayı ve yüzeyin eğik durmasını (ör. kötü dağılmış yer kontrol noktaları)</td><td>3 nokta, aynı doğru üzerinde olmayan</td></tr><tr><td>Noktalara oturt (yüzey)</td><td>Farkların ters mesafe ağırlıklı yüzeyi; model her kontrol noktasına birebir oturur</td><td>1 nokta; yerel bozulmalarda</td></tr></tbody></table></div>
+<p>Her yöntem için düzeltme sonrası RMSE ve çapraz doğrulama (nokta düzeltmenin kurulmasında kullanılmadan önceki fark) gösterilir. Noktalara oturtmada düzeltme sonrası RMSE her zaman sıfırdır; asıl ölçü çapraz doğrulamadır.</p>
+<ul><li>Üçgen modelinde &quot;Modeli düzelt&quot; köşe kotlarını değiştirir.</li><li>DEM ve bulutta yalnız sabit düzeltme yapılır: &quot;Kot ofsetini düzelt&quot; katmanın kot ofsetini değiştirir, dosya değişmez.</li></ul>
+<p>İşlem tek adımdır. Sonra &quot;Hesapla&quot; ile yeniden denetleyin. Kontrol noktaları düzeltmede kullanıldığından, raporda bağımsız denetim için düzeltmeye katılmayan noktaları ayrıca ölçmeniz önerilir.</p>
+</section>
+<section class="bolum" id="kenar-izle-3b-nokta-bulutu"><h3>Kenar izle (3B, nokta bulutu)</h3>
+<ol><li>3B görünümde Bulut seçicisinden bulutu açın; Çiz grubunda &quot;Kenar izle&quot;yi seçin.</li><li>Kenar üzerinde (bordür altı ya da üstü, şev üstü, duvar dibi) birkaç metre arayla iki nokta tıklayın.</li><li>Program kenara dik kesitlerde kenarın profilini karşılaştırarak devamını kesik turkuaz çizgiyle önerir. Durum satırında öneri uzunluğu ve izlemenin neden durduğu yazar.</li><li>Boşluk ya da &quot;Öneriyi kabul et&quot; öneriyi ekler; öneri yeni uçtan sürer. Öneri sapıyorsa doğru yere tıklayın; izleme oradan devam eder.</li><li>Enter, çift tık ya da &quot;Bitir&quot; çizgiyi yazar: &quot;Kırık hat olarak kaydet&quot; işaretliyse KIRIK_HAT, değilse CIZIM_3B.</li></ol>
+<p>Kot, tıklanan noktanın kenara göre yeri korunarak verilir: bordürün altına tıklarsanız çizgi altta, üstüne tıklarsanız üstte yürür. &quot;Adım&quot; ileri gidiş aralığıdır. Kıvrımlı kenarda küçültün (0,5 m). &quot;Kesit ±&quot; kenar imzasının karşılaştırıldığı bant genişliğidir. Geniş şevde büyütün (2–3 m), dar bordürde küçültün (0,75–1 m). Görünmeyen sınıflar izlemede kullanılmaz; bitki sınıflarını gizlemek sonucu iyileştirir.</p>
+<p>İzleme şu durumlarda durur: kenar imzası değişti (kenar bitti ya da biçim değişti), kesitte yeterli bulut noktası yok, doğrultu bir adımda 35°'den fazla döndü, bulutun kapsamı bitti.</p>
+</section>
+<section class="bolum" id="sik-hatalar"><h3>Sık hatalar</h3>
+<div class="tablo-kap"><table><thead><tr><th>Belirti</th><th>Neden ve çözüm</th></tr></thead><tbody><tr><td>Plankote iletisinde tolerans sağlanamadı</td><td>En çok nokta sınırı düşük ya da bulut gürültülü: toleransı büyütün ya da sınırı artırın.</td></tr><tr><td>Plankote modelinde bina yerinde tepe var</td><td>Zemin süzmede en büyük nesne binadan küçük: büyütün. Ya da LAS zemin sınıfı yöntemini kullanın.</td></tr><tr><td>Şev üstü düzleşmiş</td><td>Eğim eşiği arazi için küçük: büyütün.</td></tr><tr><td>Zemin süzme çok yavaş</td><td>Hücre boyu küçük ya da alan büyük: önce kapalı alan seçin ya da hücreyi büyütün.</td></tr><tr><td>Kot ver iletisinde çoğu nokta yüzey dışında</td><td>Bulutta yarıçap küçük ya da yalnız zemin sınıfı işaretli ama bulut sınıflanmamış: yarıçapı büyütün ya da kutuyu kaldırın.</td></tr><tr><td>Kontrol raporunda bütün farklar yaklaşık 35 m</td><td>Bulut ya da DEM elipsoidal yükseklikte: Kot ofsetini düzelt ile sabit düzeltme yapın.</td></tr><tr><td>Eğik düzlem seçilemiyor</td><td>Kaynak DEM ya da bulut: bunlarda yalnız sabit düzeltme var. Düzlem için önce üçgen modeli kurun.</td></tr><tr><td>Kenar izle düğmesi pasif</td><td>3B'de bulut açık değil: Bulut seçicisinden seçin.</td></tr><tr><td>Kenar izleme hemen duruyor</td><td>Tıklanan iki nokta kenar üzerinde değil ya da Kesit ± kenarın imzasını alamayacak kadar dar: noktaları kenara yakın tıklayın, bandı büyütün.</td></tr></tbody></table></div>
+</section>
+<section class="bolum" id="sinirlar"><h3>Sınırlar</h3>
+<ul><li>Zemin süzme morfolojik süzgeçtir; bez benzetimli süzme (CSF) yok. Süzme sonucu buluta sınıf olarak yazılmaz, yalnız kot ızgarası üretilir.</li><li>Kenar izle tek kenarı izler; paralel kenarları aynı anda izleme ve eksen çıkarma yok.</li><li>Kontrol noktası düzeltmesinde 7 parametreli konum oturtma (yatay kayma ve dönme) yok; yalnız kot düzeltilir.</li><li>Kontrol noktası raporu PDF üretmez; CSV ya da panodan rapora aktarılır.</li></ul>
+</section>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../arazi/arazi-3b-ortofoto-dem-bulut/">3B kılavuzu: ortofoto giydirme, DEM, nokta bulutu, 3B çizim ve kesit</a><span>Ortofotoyu üçgen modeline ya da DEM'e giydirir; DEM ve nokta bulutunu açıp 3B'de gösterir; 3B'de ve kesitte kotlu nokta, çizgi ve kırık hat çizer.</span></li>
+<li><a href="../../arazi/arazi-modeli-kilavuzu/">Arazi modeli kılavuzu: noktadan modele, eğriye, hacme ve kesite</a><span>Kotlu noktalardan üçgen modelini kurar, denetler ve düzeltir; eğri, hacim, enkesit, analiz ve veri alışverişini baştan sona tek iş akışında anlatır.</span></li>
+<li><a href="../../arazi/arazi-dem-shp/">Yükseklik verisi (GeoTIFF, ASC) ve kotlu SHP ekleme</a><span>Raster yükseklik verisinden üçgen modeli ya da kotlu nokta, kotlu SHP'den nokta ve 3B çizgi üretir.</span></li>
+<li><a href="../../arazi/arazi-ucgen-egri/">Üçgen modeli, model düzeltme ve eş yükselti eğrileri</a><span>Kotlu noktalardan üçgen modeli kurar, modeli elle düzeltir, eş yükselti eğrilerini geçirir ve kot yazılarını yerleştirir.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Bulut ve DEM otomasyonu: otomatik plankote, zemin süzme, yüzeyden kot, kontrol noktası, kenar izleme” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

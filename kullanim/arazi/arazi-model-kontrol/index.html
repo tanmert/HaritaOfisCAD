@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Model kontrol ve onarım (yırtık, boşluk, üçgen kalitesi) — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Üçgen modelinde planda görünmeyen yırtıkları (kotun iki model arasında aniden değiştiği yerler), boşlukları, üst üste binen üçgenleri ve kalitesiz üçgenleri bulur; yırtıkları yamayla onarıp tek ve sürekli yeni model üretir.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/arazi/arazi-model-kontrol/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Model kontrol ve onarım (yırtık, boşluk, üçgen kalitesi) — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Üçgen modelinde planda görünmeyen yırtıkları (kotun iki model arasında aniden değiştiği yerler), boşlukları, üst üste binen üçgenleri ve kalitesiz üçgenleri bulur; yırtıkları yamayla onarıp tek ve sürekli yeni model üretir.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/arazi/arazi-model-kontrol/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Arazi modeli</a></nav>
+    <h1>Model kontrol ve onarım (yırtık, boşluk, üçgen kalitesi)</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Üçgen modelinde planda görünmeyen yırtıkları (kotun iki model arasında aniden değiştiği yerler), boşlukları, üst üste binen üçgenleri ve kalitesiz üçgenleri bulur; yırtıkları yamayla onarıp tek ve sürekli yeni model üretir.</p>
+<p class="onkosul"><b>Önce:</b> Projede üçgen modeli (ÜÇGEN ya da ÜÇGEN_… tabakası) bulunmalı.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Arazi Modeli → Model düzelt ▾ → <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Model kontrol</b> ile paneli açın ve denetlenecek modeli seçin.</p><span class="ipucu">Şeritte Arazi modeli grubu</span></li>
+<li><p>&quot;Yırtık ve boşluk&quot; bölümünde konum ve kot toleransını, dik geçiş eşiklerini ve küçük boşluk alanını girin. Aynı yerde farklı kotlu köşeler ve iki yüzeyi bağlayan dik geçiş üçgenleri yırtıktır.</p></li>
+<li><p>İsterseniz &quot;Üçgen kalitesi&quot; ölçütlerini açın: dar açı, model içinde uzun kenar, komşu üçgenler arası eğim sıçraması.</p></li>
+<li><p>&quot;Denetle&quot;ye basın. Her yırtık tek satırdır: uzunluğu, en büyük ve ortalama kot farkı. Satıra tıklayınca (ya da ←/→) harita yırtığa yaklaşır ve eksenini işaretler.</p></li>
+<li><p>&quot;Sınırı ve yırtık eksenlerini çiz&quot; modelin dış sınırını MODEL_SINIRI, yırtık eksenlerini MODEL_YIRTIK tabakasına yazar. &quot;MODEL_HATA tabakasına çiz&quot; bütün bulguları yazar.</p></li>
+<li><p>&quot;Yırtık onarımı&quot; bölümünde yama ötelenme mesafesini, en büyük üçgen kenarını ve örnekleme aralığını girin. Satırda &quot;Bu yırtığı onar&quot; ya da &quot;Tüm yırtıkları onar&quot;a basın; sonuç ÜÇGEN_ONARIM'a yazılır, özgün model değişmez.</p></li>
+<li><p>Onarılmış modeli seçip yeniden denetleyin. Onarılan bölüm tahmini modeldir: yerinde denetleyin, uygunsa hacim, eğri ve kesitlerde ÜÇGEN_ONARIM'ı kullanın.</p></li></ol>
+<p class="uyari"><b>Dikkat:</b> Çok sayıda &quot;dar açı&quot; bulgusu çıkıyorsa eşiği küçültün; binalar gibi bilerek bırakılmış delikler &quot;Boşluk (delik)&quot; olarak bilgi düzeyinde listelenir.</p>
+<nav class="icindekiler" aria-label="İçindekiler"><h2>İçindekiler</h2><ol><li><a href="#denetlenenler">Denetlenenler</a></li><li><a href="#yirtik-onarimi-yama-ne-yapar">Yırtık onarımı (yama) ne yapar</a></li><li><a href="#kose-birlestir-ve-bosluk-doldur-ne-yapar">Köşe birleştir ve boşluk doldur ne yapar</a></li></ol></nav>
+<section class="bolum" id="denetlenenler"><h3>Denetlenenler</h3>
+<ul><li><strong>Yırtık:</strong> kotun iki model arasında aniden değiştiği yer. Farklı zamanlarda alınmış ya da birleştirilmiş modellerde, özellikle sınırlarda görülür; planda görünmez ama hacmi bozar. İki türü vardır: aynı konumda farklı kotlu köşeler (hata) ve iki yüzeyi bağlayan, eğimi dik geçiş eşiğinden büyük, planda ince şerit görünen üçgenler (uyarı: gerçek dik yer de olabilir). Kırık hat kenarı taşıyan üçgen (istinat duvarı gibi) yırtık sayılmaz. Komşu adaylar tek yırtıkta toplanır; listede ekseni, uzunluğu ve kot farkları görünür.</li><li><strong>T-kavşak:</strong> bir köşe komşu üçgenin kenarının üstünde duruyor ama o kenara bağlı değil. Yüzeyde ince bir düşey boşluk vardır.</li><li><strong>Boşluk:</strong> dış sınırın dışındaki sınır halkaları (model içindeki delikler). Küçük boşluk alanından küçükse uyarı, büyükse bilgi olarak listelenir.</li><li><strong>Üst üste üçgenler, ikiden çok üçgenli kenar, sıfır alanlı ve ters yönlü üçgen:</strong> yapısal hatalardır.</li><li><strong>Ayrık parça:</strong> ana modelle kenar paylaşmayan üçgen grupları. Yırtık ve T-kavşakla birlikte görülür.</li></ul>
+</section>
+<section class="bolum" id="yirtik-onarimi-yama-ne-yapar"><h3>Yırtık onarımı (yama) ne yapar</h3>
+<ol><li>Yırtık ekseninden <strong>yama ötelenme mesafesi</strong> içindeki üçgenleri kaldırır. Mesafe yamanın genişliğidir: büyüdükçe geçiş yatıklaşır.</li><li>Açılan deliğin kenarındaki köşeler kotlarıyla sabit kalır; yama modelin geri kalanına dikişsiz bağlanır. Modelin dış kenarına düşen köşelerin yeri korunur, kotu yeniden hesaplanır.</li><li>Yamanın içine <strong>örnekleme aralığı</strong> ile yeni noktalar üretir ve sınırı koruyarak üçgenler. Yamadaki üçgenlerin kenarı <strong>en büyük üçgen kenarı</strong>nı aşmaz. Belli bir sıklıktan sonra örneklemeyi artırmak modeli iyileştirmez.</li><li>Yeni noktaların kotu, kenardaki kotlardan yumuşak geçişle (gerilmiş zar gibi) bulunur; kenar kotlarının dışına taşmaz.</li><li>Yamadaki kırık hatlar korunur (ucu yırtık köşesi olanlar korunamaz; mesajda bildirilir).</li><li>&quot;Onarılacak en uzun&quot; açıksa bundan uzun yırtıklar onarılmaz (bilerek bırakılan duvar ya da şev).</li></ol>
+<p>Onarılan bölüm, hatalı bölgenin seçilen parametrelere göre tahmini modelidir. Düzenlenen bölümlerin doğruluğu kullanıcının sorumluluğundadır.</p>
+</section>
+<section class="bolum" id="kose-birlestir-ve-bosluk-doldur-ne-yapar"><h3>Köşe birleştir ve boşluk doldur ne yapar</h3>
+<ol><li>Birleştirme uzaklığı içindeki köşeleri tek köşede toplar; kot, köşelerin ortalaması olur. Kot farkı küçük yırtıklar (birkaç cm) için uygundur; büyük farkta basamak bir üçgen genişliğine sıkışır, yama onarımını kullanın.</li><li>T-kavşakta kenarı köşeden böler.</li><li>Yinelenen ve sıfır alanlı üçgenleri atar.</li><li>Eşikten küçük iç boşlukları üçgenlerle doldurur.</li></ol>
+</section>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../arazi/arazi-hatali-kotlar/">Hatalı kotları bulma ve düzeltme</a><span>Üçgen modelinde çevresine göre sıçrayan köşe kotlarını bulur; önerilen kotla düzeltir ya da köşeyi modelden çıkarır.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Model kontrol ve onarım (yırtık, boşluk, üçgen kalitesi)” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

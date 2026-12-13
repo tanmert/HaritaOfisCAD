@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Model analizi (tematik, Voronoi, yoğunluk) ve model yöneticisi — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Modeli kot, eğim ya da bakıya göre renkli alanlara ayırır, Voronoi hücrelerini ve nokta yoğunluğunu çizer; projedeki modelleri tek listede yönetir.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/arazi/arazi-analiz/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Model analizi (tematik, Voronoi, yoğunluk) ve model yöneticisi — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Modeli kot, eğim ya da bakıya göre renkli alanlara ayırır, Voronoi hücrelerini ve nokta yoğunluğunu çizer; projedeki modelleri tek listede yönetir.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/arazi/arazi-analiz/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Arazi modeli</a></nav>
+    <h1>Model analizi (tematik, Voronoi, yoğunluk) ve model yöneticisi</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Modeli kot, eğim ya da bakıya göre renkli alanlara ayırır, Voronoi hücrelerini ve nokta yoğunluğunu çizer; projedeki modelleri tek listede yönetir.</p>
+<p class="onkosul"><b>Önce:</b> Projede en az bir üçgen modeli (ÜÇGEN ya da ÜÇGEN_…) bulunmalı.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Arazi Modeli → Analiz ▾ menüsünden analizi seçin; pencerede model ve analiz türü değiştirilebilir.</p><span class="ipucu">Şeritte Arazi modeli grubu</span></li>
+<li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Kot tematiği</b>: üçgenler ortalama kotlarına göre sınıflanır; &quot;Kot aralığı&quot; boşsa kot farkı 10 eşit sınıfa bölünür. <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Eğim tematiği</b>: %0–2, 2–5, 5–10, 10–15, 15–30, 30–45 ve 45 üstü. <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Bakı tematiği</b>: sekiz yön ve düz.</p></li>
+<li><p>&quot;Çiz&quot; ile her sınıf TEMATİK_&lt;TÜR&gt;_01, _02 … tabakasına katı taramalı alanlar olarak yazılır; lejant (renk, sınıf, alan) modelin sağına TEMATİK_&lt;TÜR&gt;_LEJANT tabakasına konur. Pencerede sınıf başına alan ve parça sayısı görünür. Aynı analiz yeniden çizilince eskisi silinir.</p></li>
+<li><p>Delikli alanlar haritada doğru taransın diye bir sınıfın alanı birden çok deliksiz parçaya bölünebilir; toplam alan değişmez.</p></li>
+<li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Voronoi hücreleri</b>: model köşelerinin en yakın olduğu bölgeler VORONOI tabakasına çizilir, model sınırıyla kırpılır; her hücrede nokta adı ve alan öznitelik olarak tutulur.</p></li>
+<li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Nokta yoğunluğu</b>: model noktaları verilen hücre boyunda sayılır, nokta/ha olarak 5 sınıfa ayrılır (TEMATİK_YOĞUNLUK_*). Boş hücre çizilmez.</p></li>
+<li><p>Üçgen oluştur ▾ → <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Model yöneticisi</b>: modellerin üçgen ve nokta sayısı, kot aralığı ve yatay alanı listelenir. Görünürlük, kopyalama, yeniden adlandırma (ÜÇGEN_… biçimi) ve silme buradan yapılır; hepsi Ctrl+Z ile geri alınır.</p></li>
+<li><p>&quot;Etkin&quot; seçilen model, Model düzelt ▾ araçlarının (nokta ekle/sil, üçgen ekle/döndür, köşe kotu düzenle) düzenlediği modeldir; seçim projeyle saklanır. Ana model ÜÇGEN'dir.</p></li></ol>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../arazi/arazi-model-siniri/">Model sınırı bulma, model noktaları ve bozuk üçgenler</a><span>Üçgen modelinin sınırını çizer, köşelerinden nokta üretir; üçgen oluştururken atılan üçgenleri ve elenen noktaları ayrı tabakalarda tutar.</span></li>
+<li><a href="../../arazi/arazi-model-kontrol/">Model kontrol ve onarım (yırtık, boşluk, üçgen kalitesi)</a><span>Üçgen modelinde planda görünmeyen yırtıkları (kotun iki model arasında aniden değiştiği yerler), boşlukları, üst üste binen üçgenleri ve kalitesiz üçgenleri bulur; yırtıkları yamayla onarıp tek ve sürekli yeni model üretir.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Model analizi (tematik, Voronoi, yoğunluk) ve model yöneticisi” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

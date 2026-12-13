@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Enkesit şablonu: bileşenler, şevler, hendek ve üstyapı — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Yolun enkesit şablonunu bileşenler, hendek, şevler ve üstyapı tabakalarıyla kurar, örnek yamaçta önizler ve güzergahın km aralığına atar.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/infrax/infrax-enkesit-sablonu/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Enkesit şablonu: bileşenler, şevler, hendek ve üstyapı — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Yolun enkesit şablonunu bileşenler, hendek, şevler ve üstyapı tabakalarıyla kurar, örnek yamaçta önizler ve güzergahın km aralığına atar.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/infrax/infrax-enkesit-sablonu/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">InfraX (yol projesi)</a></nav>
+    <h1>Enkesit şablonu: bileşenler, şevler, hendek ve üstyapı</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Yolun enkesit şablonunu bileşenler, hendek, şevler ve üstyapı tabakalarıyla kurar, örnek yamaçta önizler ve güzergahın km aralığına atar.</p>
+<p class="onkosul"><b>Önce:</b> Yol projesi bulunmalı (<b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Yeni yol projesi</b>). Şablonu atamak için güzergah gerekir.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Enkesit şablonları</b> penceresini açın ve &quot;Yeni şablon&quot; deyin: şerit ve banket proje parametrelerinden, dolgu şevi ve yarma hendeği kriter setinden gelir.</p></li>
+<li><p>Bileşenleri eksenden dışa doğru düzenleyin: tür, ad, kod, genişlik. Eğim hücresi boşsa bileşen yolun enine eğimini (çatı eğimi ya da dever) izler; sayı yazarsanız sabit eğimlidir. &quot;Simetrik&quot; işaretini kaldırırsanız sağ taraf ayrı düzenlenir.</p></li>
+<li><p>Üstyapı varsa &quot;Tabaka ekle&quot; ile tabakaları üstten alta girin: ad, kalınlık ve kapsam (yalnız şeritlerin altı ya da bütün platform).</p></li>
+<li><p>Yarma şevine &quot;Kademe ekle&quot; ile kademe ekleyip yatay ve düşey oranını yazın. Yüksekliğe göre değişen şev için her kademeye üst yükseklik sınırı verin; son kademe sınırsız kalır.</p></li>
+<li><p>Önizlemede kırmızı kot farkını ve arazi eğimini değiştirerek şablonu yarmada ve dolguda sınayın: taraf başına şev yüksekliği, oranı, şev ucu ve tabaka alanları yazılır.</p></li>
+<li><p>&quot;Kaydet&quot; ile şablonu projeye yazın.</p></li>
+<li><p>Güzergaha atama bölümünde km aralığını girip &quot;Seçili şablonu ata&quot; deyin. Projede tek şablon varsa ve hiç atama yoksa o şablon bütün güzergahta kullanılır; birden çok şablon varken atama gerekir.</p></li></ol>
+<p class="uyari"><b>Dikkat:</b> Yarma şev oranı ve palye aralığı el kitabında verilmez; jeolojik-jeoteknik rapora göre girin. Üstyapı kalınlıkları üstyapı projesinden alınır.</p>
+<nav class="icindekiler" aria-label="İçindekiler"><h2>İçindekiler</h2><ol><li><a href="#bilesenler-ve-kodlar">Bileşenler ve kodlar</a></li><li><a href="#sevler-palye-ve-hendek">Şevler, palye ve hendek</a></li><li><a href="#ustyapi-ve-tesviye-cizgisi">Üstyapı ve tesviye çizgisi</a></li></ol></nav>
+<section class="bolum" id="bilesenler-ve-kodlar"><h3>Bileşenler ve kodlar</h3>
+<p>Her bileşenin dış ucu kesitte bir noktadır ve bileşenin koduyla adlandırılır (sol ve sağ için ayrı). Bu kodlar kazık cetvelinde, enkesit paftasında ve yol yüzeyinde kullanılır. Eksen, platform kenarı, hendek ve şev noktalarının kodları ayrılmıştır; bileşene verilemez.</p>
+<p>Bileşenin <strong>Değişken</strong> sütununa bir km değişkeni adı yazarsanız genişliği o değişkenden gelir (değişkenin tanımlı olmadığı km'de şablondaki genişlik geçerlidir). Tırmanma şeridi ve cep bu yolla tanımlanır; değişken Dever ve genişletme penceresinde girilir.</p>
+</section>
+<section class="bolum" id="sevler-palye-ve-hendek"><h3>Şevler, palye ve hendek</h3>
+<div class="tablo-kap"><table><thead><tr><th>Öğe</th><th>Kaynağı</th><th>Not</th></tr></thead><tbody><tr><td>Dolgu şevi kademeleri</td><td>Kriter seti</td><td>Alçak dolguda daha yatık; yüksek dolgu sınırını aşan kesitte uyarı verilir</td></tr><tr><td>Yarma şevi kademeleri</td><td>Siz girersiniz</td><td>Jeoteknik rapora göre</td></tr><tr><td>Palye</td><td>Genişlik ve eğim kriter setinden, aralık sizden</td><td>Aralık yüksekliği kadar yükselince bir palye konur</td></tr><tr><td>Yarma hendeği</td><td>Kriter seti</td><td>Bant, iç şev, derinlik, taban, dış şev; dış şev boşsa yarma şevi hendek dibinden başlar</td></tr></tbody></table></div>
+<p>Şev oranı şev yüksekliğine göre seçilir ve şevin <strong>tamamına</strong> uygulanır. Şevin araziyle kesişimi kesin bulunur; arazi kesiti yetmezse kesitte uyarı çıkar.</p>
+</section>
+<section class="bolum" id="ustyapi-ve-tesviye-cizgisi"><h3>Üstyapı ve tesviye çizgisi</h3>
+<p>Tabakalar yol yüzeyine paraleldir, kalınlık düşey ölçülür, kenarları düşey alınır. Tesviye çizgisi üstyapının altıdır; toprak işi kazı ve dolgu alanı bu çizgiye göre hesaplanır. Şevler yol yüzeyindeki platform kenarından başlar. Tabaka taşması ve kenar şevi bu sürümde yoktur.</p>
+</section>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../infrax/infrax-kilavuzu/">InfraX kılavuzu: yol projesi (eksen, enkesit, kübaj, cetvel, pafta)</a><span>Bir yol projesini baştan sona kurar: kriter seti ve parametreler, yatay ve düşey eksen, enkesit şablonu, dever, proje kesitleri, kübaj, cetveller, paftalar ve yol yüzeyi.</span></li>
+<li><a href="../../infrax/infrax-dever-genisletme/">Dever, rakortman, kurp genişletmesi ve km değişkenleri</a><span>Kurp başına dever, rakortman ve genişletmeyi kriter setinden getirir, elle değiştirmeye izin verir; dever diyagramını çizer ve km değişkenlerini tanımlar.</span></li>
+<li><a href="../../infrax/infrax-kesit-kubaj/">Proje kesitleri ve kübaj</a><span>Arazi kesitlerini modelden alır, her km'de proje kesitini kurup gezdirir; kesitlerden toprak işi, sıyırma ve üstyapı hacimlerini hesaplar.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Enkesit şablonu: bileşenler, şevler, hendek ve üstyapı” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

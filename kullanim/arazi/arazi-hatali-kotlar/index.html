@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hatalı kotları bulma ve düzeltme — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Üçgen modelinde çevresine göre sıçrayan köşe kotlarını bulur; önerilen kotla düzeltir ya da köşeyi modelden çıkarır.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/arazi/arazi-hatali-kotlar/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Hatalı kotları bulma ve düzeltme — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Üçgen modelinde çevresine göre sıçrayan köşe kotlarını bulur; önerilen kotla düzeltir ya da köşeyi modelden çıkarır.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/arazi/arazi-hatali-kotlar/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Arazi modeli</a></nav>
+    <h1>Hatalı kotları bulma ve düzeltme</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Üçgen modelinde çevresine göre sıçrayan köşe kotlarını bulur; önerilen kotla düzeltir ya da köşeyi modelden çıkarır.</p>
+<p class="onkosul"><b>Önce:</b> Projede üçgen modeli (ÜÇGEN ya da ÜÇGEN_… tabakası) bulunmalı.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Yalnız bir bölgeyi denetlemek istiyorsanız önce o bölgeyi çeviren kapalı çoklu doğruyu seçin.</p></li>
+<li><p>Arazi Modeli → Model düzelt ▾ → <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Hatalı kotları bul</b> ile paneli açın.</p><span class="ipucu">Şeritte Arazi modeli grubu</span></li>
+<li><p>Modeli ve yöntemi seçin. &quot;Komşu ortalaması&quot; köşeyi yarıçap içindeki komşularının ortalamasıyla, &quot;En yakın kot&quot; en yakın komşularının kotuyla karşılaştırır.</p></li>
+<li><p>Arama yarıçapını, en az komşu sayısını ve izin verilen kot farkını girip &quot;Ara&quot;ya basın. Liste en çok sapandan başlar.</p></li>
+<li><p>←/→ ile bulgular arasında gezin; harita seçilen köşeye yaklaşır ve çevresindeki üçgenleri gösterir.</p></li>
+<li><p>&quot;Değiştir&quot; önerilen kotu köşeye yazar (&quot;Nokta kotlarını da düzelt&quot; işaretliyse aynı yerdeki noktanın kotunu da). &quot;Sil&quot; köşeyi modelden çıkarır, çevresi yeniden üçgenlenir; nokta projede kalır. &quot;Atla&quot; bulguyu listeden çıkarır.</p></li>
+<li><p>&quot;Tümünü değiştir&quot; ya da &quot;Tümünü sil&quot; listedeki bütün bulguları tek adımda uygular. Her eylem Ctrl+Z ile geri alınır.</p></li></ol>
+<p class="uyari"><b>Dikkat:</b> Bulgu çıkmıyorsa kot farkını küçültün ya da yarıçapı büyütün; komşusu az olan kenar köşeleri &quot;En az komşu&quot; sayısına takılabilir.</p>
+<nav class="icindekiler" aria-label="İçindekiler"><h2>İçindekiler</h2><ol><li><a href="#yontemler-nasil-calisir">Yöntemler nasıl çalışır</a></li><li><a href="#ipuclari">İpuçları</a></li></ol></nav>
+<section class="bolum" id="yontemler-nasil-calisir"><h3>Yöntemler nasıl çalışır</h3>
+<ul><li><strong>Komşu ortalaması:</strong> Köşenin arama yarıçapı içindeki komşularının kot ortalaması alınır. Köşenin kotu bu ortalamadan &quot;kot farkı&quot;ndan fazla sapıyorsa hatalıdır; öneri bu ortalamadır.</li><li><strong>En yakın kot:</strong> Köşe en yakın komşularıyla (komşu sayısı kadar) karşılaştırılır. Hepsinden kot farkından fazla sapıyorsa hatalıdır; öneri en yakın komşunun kotudur.</li><li>Bir sıçrama, çevresindeki doğru noktaların ortalamasını da bozar. Program en çok sapandan başlayarak bulguları kabul eder ve kabul edilenleri sonraki hesaplardan çıkarır. Bu yüzden sıçramanın çevresindeki doğru noktalar listeye girmez.</li></ul>
+</section>
+<section class="bolum" id="ipuclari"><h3>İpuçları</h3>
+<ul><li>Şev üstü ve şev altı gibi kot farkının doğal olarak büyük olduğu yerlerde kot farkını yüksek tutun ya da o bölgeyi seçili alanın dışında bırakın.</li><li>Düzeltmeden sonra eş yükselti eğrilerini yeniden geçirin.</li></ul>
+</section>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Hatalı kotları bulma ve düzeltme” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

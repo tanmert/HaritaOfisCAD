@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SlopeX: kazı tasarımı oluşturma (bina, çalışma payı, kotlar) — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Bina oturumundan kazı tasarımı kurar; çalışma payı, temel ve kazı taban kotlarıyla kazı sınırını ve tabanını tanımlar.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/slopex/slopex-kazi-tasarimi/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="SlopeX: kazı tasarımı oluşturma (bina, çalışma payı, kotlar) — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Bina oturumundan kazı tasarımı kurar; çalışma payı, temel ve kazı taban kotlarıyla kazı sınırını ve tabanını tanımlar.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/slopex/slopex-kazi-tasarimi/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">SlopeX (kazı tasarımı)</a></nav>
+    <h1>SlopeX: kazı tasarımı oluşturma (bina, çalışma payı, kotlar)</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Bina oturumundan kazı tasarımı kurar; çalışma payı, temel ve kazı taban kotlarıyla kazı sınırını ve tabanını tanımlar.</p>
+<p class="onkosul"><b>Önce:</b> Arazi noktaları (kotlu) ve bina oturumu kapalı çoklu doğru ya da daire olarak çizilmiş olmalı.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Zemin modeli yoksa Arazi Modeli sekmesinde arazi noktalarından üçgen modeli (ÜÇGEN tabakası) oluşturun. Sonra SlopeX sekmesini açın.</p><span class="ipucu">Şeritte SlopeX sekmesi</span></li>
+<li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">SlopeX: Tasarımı Aç</b> düğmesine basın. İlk kez açılıyorsa &quot;Yeni kazı tasarımı&quot; formunda adı, ilk blok adını ve başlangıç profilini seçip &quot;Oluştur&quot;a basın. Hazır profiller yalnız başlangıç şablonudur, güvenli şev değeri değildir.</p></li>
+<li><p>Eleman sekmesinde &quot;Bina sınırını çizimden seç&quot; ile bina oturumunu seçin: kapalı çoklu doğruyu ya da daireyi tıklayın, sağ tık ya da Enter ile bitirin. Başka bina eklemek için Eleman ekle → <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">SlopeX: Bina Temeli Ekle</b> kullanılır.</p></li>
+<li><p>&quot;Çalışma payı&quot; bölümüne payı (m) yazıp &quot;Uygula&quot;ya basın. Kazı sınırı bina oturumundan yuvarlatılmış köşelerle oluşur.</p></li>
+<li><p>&quot;Temel ve kazı taban kotları&quot; bölümünde temel alt kotunu girin. Kazı tabanı için &quot;temel alt kotunda&quot;, &quot;temel alt kotundan aşağıda&quot; (taban farkıyla) ya da &quot;bağımsız kot&quot; seçip &quot;Uygula&quot;ya basın.</p></li>
+<li><p>Kazı sınırını kendiniz çizdiyseniz &quot;Kazı sınırını çizimden seç&quot; ile seçin. Bu sınır kullanıcı düzenlemesi olarak saklanır, otomatik hesap onu ezmez; &quot;Otomatiğe döndür&quot; paydan yeniden üretir.</p></li>
+<li><p>Kazı içinde farklı kotta taban gerekiyorsa &quot;Platformlar&quot; bölümünde &quot;Platform ekle (çizimden seç)&quot; ile kapalı çoklu doğruyu seçin ve kotunu girin.</p></li>
+<li><p>Şev ve palyeleri tasarlamaya geçin: Şev ve palye sekmesi (SlopeX: şev ve palye tasarımı rehberi).</p></li></ol>
+<div class="girisler"><b>Kullanılan girişler:</b> <span>Sol tık: nokta / nesne</span><span>Sağ tık: bitir / devam</span><span>Enter: bitir</span><span>Esc: komuttan çık</span></div>
+<p class="uyari"><b>Dikkat:</b> &quot;Zemin modeli yok&quot; uyarısında önce Arazi Modeli sekmesinde üçgen modeli (ÜÇGEN) oluşturun; ayar yanlış elemana gittiyse soldaki listeden doğru elemanı seçin.</p>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../slopex/slopex-parsel-kazisi/">SlopeX kılavuzu: parselde birden fazla kazı alanı</a><span>Bir parseldeki bina temeli, eğimli saha kazısı, platform ve istinat temelini tek kazı tasarımında kurar; şemada ve haritada önizler, uygular, kesit, plan, hacim ve rapor alır.</span></li>
+<li><a href="../../slopex/slopex-parsel-elemanlari/">SlopeX: parsel elemanları (bina, saha, platform, istinat temeli)</a><span>Parseldeki her kazı alanını türüne göre ekler; sınırını, payını, düz ya da eğimli tabanını ve kotunu tanımlar.</span></li>
+<li><a href="../../slopex/slopex-sev-palye/">SlopeX: şev ve palye tasarımı</a><span>Kazı sınırından araziye şev ve palyeleri önerir, şemada görür, kenar kenar düzenler, tasarımı denetler ve sürüm olarak kaydeder.</span></li>
+<li><a href="../../slopex/slopex-hacim-rapor/">SlopeX: hacim, kazı planı, kazık noktaları ve raporlar</a><span>Bütün elemanları uygular; kazı-dolgu hacmini, kotlar arası hacmi, kazı planını ve şev kazık noktalarını üretir, raporları alır.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “SlopeX: kazı tasarımı oluşturma (bina, çalışma payı, kotlar)” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>3B yapı modeli: aç, incele, ön doğrula — HaritaOfis CAD kullanım</title>
+<meta name="description" content="TKGM 3B sayısal yapı modeli (M-YapıID.gml) dosyasını açar, 3B gösterir, Yapı Özet Formu çıkarır ve doğrulama sitesine yüklemeden önce ön doğrulama yapar.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/imar/yapi3b-modeli/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="3B yapı modeli: aç, incele, ön doğrula — HaritaOfis CAD kullanım">
+<meta property="og:description" content="TKGM 3B sayısal yapı modeli (M-YapıID.gml) dosyasını açar, 3B gösterir, Yapı Özet Formu çıkarır ve doğrulama sitesine yüklemeden önce ön doğrulama yapar.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/imar/yapi3b-modeli/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">İmar</a></nav>
+    <h1>3B yapı modeli: aç, incele, ön doğrula <span class="etiket">Deneysel</span></h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">TKGM 3B sayısal yapı modeli (M-YapıID.gml) dosyasını açar, 3B gösterir, Yapı Özet Formu çıkarır ve doğrulama sitesine yüklemeden önce ön doğrulama yapar.</p>
+<p class="uyari"><b>Deneysel.</b> Programda Ayarlar ▸ Gelişmiş ▸ Deneysel ▸ <i>3B yapı modeli</i> işaretlenince açılır. Üretilen modeli teslimden önce TKGM doğrulama sitesinde kontrol edin.</p>
+<p class="onkosul"><b>Önce:</b> Ayarlar ▸ Gelişmiş ▸ Deneysel ▸ 3B yapı modeli işaretli olmalı.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Ctrl+K <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">3B yapı modeli aç</b> ile GML dosyasını seçin ya da .gml dosyasını pencereye sürükleyip bırakın.</p></li>
+<li><p>Solda ağaçtan bina, kat, bağımsız bölüm ve odaları seçin; ortada 3B görünüm (LoD1, LoD2, LoD4), sağda seçilenin öznitelikleri (kodların anlamıyla) görünür. LoD4'te kat süzgeciyle tek katı inceleyin.</p></li>
+<li><p>Alttaki <strong>Ön doğrulama</strong> sekmesinde hata, uyarı ve bilgi satırları vardır; satıra tıklayınca nesne seçilir. Denetimler: dosya adı ve EPSG, zorunlu öznitelikler ve kod listeleri, BB / kat sayıları, çoklu kat (dubleks) parçaları, geometri (val3dity -101 … -104, -203), alan farkları (%10), TIC ve kotlar, projede parsel varsa taban izi ↔ ada/parsel.</p></li>
+<li><p>TKGM sitesinden gelen hata iletisini sol üstteki arama kutusuna yapıştırırsanız iletideki nesne bulunur ve görünüme sığdırılır.</p></li>
+<li><p><strong>Kontrol listesi</strong> sekmesi Genelge 2025/2 Ek-2 (yapı ruhsatı düzenleyen kurum, 14 madde) ve Ek-4 (Kadastro Müdürlüğü, 12 madde) maddelerini listeler: ön doğrulama bulgularına göre &quot;Uygun&quot; ya da &quot;Sorunlu&quot;, program denetleyemeyenler (evrak, dönüşüm parametresi, arşiv koordinatları …) &quot;Elle&quot;. Model üretim panelinden üretildiyse yapı aplikasyon projesiyle karşılaştırma da (taban izi sapması, TIC ↔ aplikasyon köşe ve kotları, ±0,00, giriş, temel, gabari, parsel) ön doğrulamaya ve Ek-4 m.10–11'e katılır. <strong>Raporu kaydet</strong> düz metin rapor yazar.</p></li>
+<li><p><strong>Yapı Özet Formu</strong> sekmesi TKGM formunun bölümlerini aynı sırayla verir (parsel, TIC koordinatları, yapı, kat, bağımsız bölüm, kat kat kısımlar); Excel ya da PDF kaydedilebilir.</p></li>
+<li><p><strong>Haritaya ekle</strong> taban izini, TIC'i ve BB tabanlarını YAPI3B_TABAN / YAPI3B_TIC / YAPI3B_BB katmanlarına çizer (parsel ve yapı aplikasyon binasıyla karşılaştırmak için; Ctrl+Z ile geri alınır).</p></li>
+<li><p>Ön doğrulama bağlayıcı değildir: geçerli olan 3dbinadogrula.tkgm.gov.tr sonucu ve doğrulama kodudur.</p></li></ol>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../imar/belge-ve-raporlar/">Belge ve raporlar: koordinatlı kroki projesi</a><span>Seçilen ya da adı yazılan parseller ve kapalı alanlar için krokiyi ayrı ve koordinatlı bir proje olarak hazırlar. Referans projenin çizimi değişmez.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “3B yapı modeli: aç, incele, ön doğrula” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

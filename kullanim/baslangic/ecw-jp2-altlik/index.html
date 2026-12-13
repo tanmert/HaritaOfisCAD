@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ECW ve JPEG2000 altlık — HaritaOfis CAD kullanım</title>
+<meta name="description" content="ECW, JPEG2000 ve MrSID altlıklar bilgisayardaki GDAL ile GeoTIFF'e (COG) çevrilip eklenir.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/baslangic/ecw-jp2-altlik/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="ECW ve JPEG2000 altlık — HaritaOfis CAD kullanım">
+<meta property="og:description" content="ECW, JPEG2000 ve MrSID altlıklar bilgisayardaki GDAL ile GeoTIFF'e (COG) çevrilip eklenir.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/baslangic/ecw-jp2-altlik/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Başlangıç</a></nav>
+    <h1>ECW ve JPEG2000 altlık</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">ECW, JPEG2000 ve MrSID altlıklar bilgisayardaki GDAL ile GeoTIFF'e (COG) çevrilip eklenir.</p>
+<p class="onkosul"><b>Önce:</b> Masaüstü uygulaması ve ECW okuyabilen bir GDAL. En kolayı QGIS'i kurmaktır; Windows kurulumu ECW ve MrSID sürücülerini içerir. Tarayıcı kipinde bu biçimler açılmaz.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Neden çevriliyor: ECW ve MrSID okuyucuları ticari kütüphane ister. Program GDAL'ı kendi içine koymaz (kurulum çok büyür); bilgisayarda kurulu GDAL'ı kullanır, dosyayı bir kez GeoTIFF'e çevirip o dosyayı açar.</p></li>
+<li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Raster / altlık ekle</b> ▸ Dosya seç… ile .ecw, .jp2 ya da .sid dosyasını seçin. ECW aç penceresi açılır; program GDAL'ı sırayla şuralarda arar: Ayarlar ▸ Program ▸ GDAL klasörü, QGIS kurulumları (en yeni sürüm önce), C:\OSGeo4W ve PATH. Pencere dosyanın boyutunu, bant sayısını, piksel boyunu, koordinat sistemini ve kapsamını gösterir.</p></li>
+<li><p>Koordinat sistemi: dosyada programın tanıdığı bir sistem (EPSG kodu) varsa o kullanılır. ECW'lerin bir kısmı ER Mapper'ın kendi adlarıyla (&quot;TM30&quot;, &quot;LOCAL&quot;) yazılır ve kodu yoktur; o zaman proje sistemi önerilir. Seçilen sistem dosyaya atanır, koordinatlar dönüştürülmez: dosyanın gerçekten o sistemde olduğundan emin olun.</p></li>
+<li><p>Sıkıştırma: 8 bitlik renkli ya da gri ortofotoda JPEG (kayıplı, küçük; ECW zaten kayıplıdır), yükseklik verisi ve dört bantlı dosyada DEFLATE (kayıpsız) önerilir; DEFLATE ile çıktı ECW'nin on katını bulabilir. Siyah kenarları saydam yap: 0 değerli pikseller veri yok sayılır; JPEG'de kenarda tam siyah olmayan lekeler kalabilir, temiz kenar için DEFLATE seçin.</p></li>
+<li><p>Çevir ve ekle: ilerleme çubuğu görünür, İptal yarım dosyayı siler. Çıktı ECW'nin yanına <code>&lt;ad&gt;.hocad.tif</code> olarak yazılır; o klasör yazılamıyorsa (ağ paylaşımı, salt okunur disk) programın önbellek klasörüne. Çevrilen dosya küçük ölçek kopyalarını (COG) içerir, uzaktan bakarken de hızlı açılır.</p></li>
+<li><p>Aynı dosyayı yeniden eklerken çevrilmiş ve ECW'den yeni bir dosya varsa Çevrilmişi ekle ile beklemeden eklenir. Projede çevrilmiş GeoTIFF'in ve özgün dosyanın yolu saklanır; proje açılırken GeoTIFF silinmiş ama ECW duruyorsa yeniden çevirmek önerilir.</p></li>
+<li><p>GDAL bulunamazsa ya da bulunan GDAL bu biçimi okuyamıyorsa pencere söyler. QGIS'i kurun ya da GDAL klasörünü seçin (gdal_translate.exe'nin bulunduğu klasör, ör. C:\Program Files\QGIS 3.40\bin). OSGeo4W'de ECW için gdal-ecw, MrSID için gdal-mrsid paketi gerekir; JPEG2000'i her GDAL okur.</p></li>
+<li><p>Elle çevirmek isterseniz: QGIS'te Raster ▸ Dönüştür ▸ Çevir (çıktı GeoTIFF ya da COG) veya <code>gdal_translate -of COG -co COMPRESS=DEFLATE ortofoto.ecw ortofoto.tif</code>; koordinat sistemi için <code>-a_srs EPSG:5254</code> (TUREF / TM30). Çevrilen .tif'i <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Raster / altlık ekle</b> ile ekleyin. Raster yalnız görsel altlıktır, hesaba girmez.</p></li></ol>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../baslangic/geojson-wfs/">GeoJSON, WFS ve WMS katman listesi</a><span>GeoJSON dosyasını ya da WFS servisinden gelen objeleri öznitelikleriyle yeni katmana aktarır, katmanları GeoJSON olarak kaydeder, WMS servisinin katmanlarını listeden seçtirir.</span></li>
+<li><a href="../../arazi/arazi-3b-ortofoto-dem-bulut/">3B kılavuzu: ortofoto giydirme, DEM, nokta bulutu, 3B çizim ve kesit</a><span>Ortofotoyu üçgen modeline ya da DEM'e giydirir; DEM ve nokta bulutunu açıp 3B'de gösterir; 3B'de ve kesitte kotlu nokta, çizgi ve kırık hat çizer.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “ECW ve JPEG2000 altlık” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

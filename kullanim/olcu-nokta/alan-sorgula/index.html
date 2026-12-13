@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alan sorgula (birleşik, çakışma, ortak alan) — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Seçili alanların tek tek alanını, toplamını, birleşik ve çakışma alanını, ortak alanını, farkını ve iç içe net alanını obje üretmeden gösterir.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/olcu-nokta/alan-sorgula/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Alan sorgula (birleşik, çakışma, ortak alan) — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Seçili alanların tek tek alanını, toplamını, birleşik ve çakışma alanını, ortak alanını, farkını ve iç içe net alanını obje üretmeden gösterir.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/olcu-nokta/alan-sorgula/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Ölçü ve nokta</a></nav>
+    <h1>Alan sorgula (birleşik, çakışma, ortak alan)</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Seçili alanların tek tek alanını, toplamını, birleşik ve çakışma alanını, ortak alanını, farkını ve iç içe net alanını obje üretmeden gösterir.</p>
+<p class="onkosul"><b>Önce:</b> Kapalı çoklu doğru, daire ya da parsel seçilmeli (seçim yoksa komut seçim ister).</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Ölçülendir sekmesi ▸ <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Alan sorgula (birleşik, çakışma, ortak alan)</b>. Önceden seçim yaptıysanız pencere hemen açılır; yoksa alanları seçip Enter / sağ tık ile devam edin.</p></li>
+<li><p>Üstteki listede her alanın adı ve alanı görünür; parsellerde delikler düşülmüştür. Açık çizgi ve yazı gibi alan olmayan seçilenler atlanır.</p></li>
+<li><p>Altta: toplam (tek tek alanların toplamı), birleşik alan (çakışmalar bir kez), çakışma (fazladan sayılan), ortak alan (hepsinin kesiştiği bölge) ve ilk seçilen alandan diğerlerinin farkı.</p></li>
+<li><p>Bir alan tümüyle başka bir alanın içindeyse &quot;iç içe net alan&quot; da görünür: içteki alanlar delik sayılır.</p></li>
+<li><p>&quot;Kopyala&quot; sonucu sekmeyle ayrılmış metin olarak panoya alır (Excel'e yapıştırılabilir). &quot;Ortak alanı çiz&quot; ortak bölgeyi ALAN_SORGU katmanına kapalı çoklu doğru olarak ekler; Ctrl+Z ile geri alınır.</p></li>
+<li><p>Sorgu bilgi amaçlıdır: parsel alanı ve tecviz hesabı değişmez. Yaylar 0,5 mm sapmayla kirişlere açılarak hesaplanır.</p></li></ol>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../parsel/alan-hesabi/">Alan hesabı ve alan çıktıları</a><span>Parsel ya da kapalı alanların hesap alanını görür ve alan çıktısı (özet, cepheli, koordine özetli) üretir.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Alan sorgula (birleşik, çakışma, ortak alan)” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
