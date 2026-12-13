@@ -6,9 +6,9 @@ Harita ve kadastro büroları için Windows masaüstü CAD programı. Ölçü no
 
 ## Son sürümü indir
 
-**[HaritaOfis-CAD-setup.exe](https://github.com/tanmert/haritaofis-cad-surumler/releases/latest/download/HaritaOfis-CAD-setup.exe)**: her zaman en son sürüm.
+**[HaritaOfis-CAD-setup.exe](https://github.com/tanmert/HaritaOfisCAD/releases/latest/download/HaritaOfis-CAD-setup.exe)**: her zaman en son sürüm. Tanıtım ve indirme sayfası: <https://tanmert.github.io/HaritaOfisCAD/>
 
-Sürüm notları ve eski sürümler için [Sürümler](https://github.com/tanmert/haritaofis-cad-surumler/releases) sayfasına bakın.
+Bu sürümde neler var: [sürüm notları](https://github.com/tanmert/HaritaOfisCAD/releases/latest). Bu depoda yalnız son sürüm bulunur.
 
 ## Neler yapar
 
@@ -93,8 +93,12 @@ Sürüm notları ve eski sürümler için [Sürümler](https://github.com/tanmer
 
 - Windows 10 ya da 11 (64 bit) gerekir.
 - Kurulum dosyası dijital olarak imzalı değildir. Windows SmartScreen uyarı verirse "Ek bilgi" ▸ "Yine de çalıştır" ile devam edin.
-- Yeni sürüm ilk açıldığında "Yenilikler" penceresi o sürümde nelerin değiştiğini kısaca gösterir.
+- İlk açılışta kayıt istenir: ad ve e-postanızı yazar, e-postanıza gelen 6 haneli kodu girersiniz. Kayıt bir kez yapılır ve internet bağlantısı ister; kayıt olmadan program 14 gün açılır.
+- Bir e-postayla en çok 3 bilgisayar kaydolabilir. Kayıtta yalnız ad, e-posta ve isteğe bağlı büro adı tutulur; çizim, proje ya da koordinat gönderilmez.
+- Kayıtlı bilgisayarda program yeni sürümü kendisi bulur ve güncellenir. Yeni sürüm ilk açıldığında "Yenilikler" penceresi o sürümde nelerin değiştiğini kısaca gösterir.
 
 Program hesap ve çizimde yardımcıdır. Tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır. InfraX'in kriter seti taranmış el kitabından sayısallaştırılmıştır; yol projesi çıktıları taslaktır ve sorumlu mühendis kontrolü gerektirir.
 
-Bu depoda yalnız kurulum dosyaları bulunur, kaynak kod yoktur.
+Bu depoda yalnız son sürümün kurulum dosyası bulunur, kaynak kod yoktur.
+
+**Geliştirici:** BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · info@bmtanmuhendislik.com · 0252 313 3023
