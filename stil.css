@@ -205,3 +205,7 @@ dialog button {
   opacity: 0; transition: opacity .2s; pointer-events: none;
 }
 .bildirim.gorunur { opacity: 1; }
+.tablo-kap { overflow-x: auto; margin-top: 10px; }
+.bilesenler { border-collapse: collapse; width: 100%; font-size: 14px; }
+.bilesenler th, .bilesenler td { text-align: left; padding: 6px 10px; border-bottom: 1px solid rgba(0,0,0,.08); vertical-align: top; }
+.bilesenler th { color: var(--soluk); font-weight: 600; }

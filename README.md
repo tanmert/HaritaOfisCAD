@@ -103,4 +103,10 @@ Program hesap ve çizimde yardımcıdır. Tescile konu belgeler yetkili mühendi
 
 Bu depoda yalnız son sürümün kurulum dosyası bulunur, kaynak kod yoktur.
 
+## Lisans ve koşullar
+
+Tüm hakları saklıdır. Program ücretsiz kullanıma sunulur; kopyalanması, değiştirilerek dağıtılması ve tersine mühendislikle çözülmesi yasaktır. HaritaOfis CAD olduğu gibi, hiçbir garanti verilmeden sunulur; kullanımından doğabilecek zararlardan geliştirici sorumlu tutulamaz. Tam metin ve programdaki üçüncü taraf bileşenler: <https://cad.haritaofis.com/kosullar/>
+
+Netcad ve GeoCAD ilgili sahiplerinin markalarıdır. HaritaOfis CAD bu firmalarla bağlantılı değildir; adlar yalnız dosya uyumluluğunu belirtmek için kullanılır.
+
 **Geliştirici:** BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · info@bmtanmuhendislik.com · 0252 313 3023
