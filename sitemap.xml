@@ -61,6 +61,7 @@
   <url><loc>https://cad.haritaofis.com/kullanim/baslangic/kose-tasi/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/cogo/cogo-polar/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/arazi/arazi-landxml/</loc></url>
+  <url><loc>https://cad.haritaofis.com/kullanim/baslangic/maden-haritasi-mapeg/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/baslangic/makro/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/infrax/infrax-menfez/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/baslangic/mesaj-paneli/</loc></url>
@@ -102,19 +103,22 @@
   <url><loc>https://cad.haritaofis.com/kullanim/arazi/arazi-sev-hacim/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/baslangic/sifreli-proje/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/olcu-nokta/tampon-birlestir/</loc></url>
-  <url><loc>https://cad.haritaofis.com/kullanim/imar/malik-ice-aktar/</loc></url>
+  <url><loc>https://cad.haritaofis.com/kullanim/imar/tapu-verisi-dosyasi/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/cogo/cogo-ters/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/olcu-nokta/ara-mesafe/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/baslangic/toplu-kot/</loc></url>
+  <url><loc>https://cad.haritaofis.com/kullanim/imar/malik-ice-aktar/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/arazi/arazi-ucgen-egri/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/imar/vaziyet-bagimsiz-bolum/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/baslangic/yakalama-modlari/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/imar/yapi-aplikasyon/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/infrax/infrax-yatay-tasarim/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/infrax/infrax-cetveller/</loc></url>
+  <url><loc>https://cad.haritaofis.com/kullanim/infrax/infrax-yol-projesi-klasoru/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/infrax/infrax-proje-kriter/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/arazi/arazi-dem-shp/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/arazi/arazi-yuzey-kotu-kot-farki/</loc></url>
+  <url><loc>https://cad.haritaofis.com/kullanim/imar/zemin-tespit-tutanagi/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/cogo/cogo-zemine-indirgeme/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/baslangic/</loc></url>
   <url><loc>https://cad.haritaofis.com/kullanim/olcu-nokta/</loc></url>

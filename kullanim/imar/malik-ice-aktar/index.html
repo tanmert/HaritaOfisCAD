@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Tapu malik ve takyidatını topluca içe aktarma (Excel, XML) — HaritaOfis CAD kullanım</title>
-<meta name="description" content="Tapu malik, hisse ve takyidat bilgisini Excel ya da XML dosyasından parsellere tek seferde aktarır; parsel parsel elle girişi gereksiz kılar.">
+<title>Toplu veri al: tapu verisini Excel, CSV ya da XML'den parsellere eşleştirme — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Tapu malik, hisse, cins, yüzölçüm, şerh ve beyan bilgisini Excel, CSV ya da XML dosyasından alır, projedeki parsellerle eşleştirir ve tek seferde yazar; parsel parsel elle girişi gereksiz kılar.">
 <meta name="theme-color" content="#15365A">
 <link rel="canonical" href="https://cad.haritaofis.com/kullanim/imar/malik-ice-aktar/">
 <link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
@@ -13,8 +13,8 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="HaritaOfis CAD">
-<meta property="og:title" content="Tapu malik ve takyidatını topluca içe aktarma (Excel, XML) — HaritaOfis CAD kullanım">
-<meta property="og:description" content="Tapu malik, hisse ve takyidat bilgisini Excel ya da XML dosyasından parsellere tek seferde aktarır; parsel parsel elle girişi gereksiz kılar.">
+<meta property="og:title" content="Toplu veri al: tapu verisini Excel, CSV ya da XML'den parsellere eşleştirme — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Tapu malik, hisse, cins, yüzölçüm, şerh ve beyan bilgisini Excel, CSV ya da XML dosyasından alır, projedeki parsellerle eşleştirir ve tek seferde yazar; parsel parsel elle girişi gereksiz kılar.">
 <meta property="og:url" content="https://cad.haritaofis.com/kullanim/imar/malik-ice-aktar/">
 <meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
 </head>
@@ -32,24 +32,26 @@
       </nav>
     </div>
     <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">İmar</a></nav>
-    <h1>Tapu malik ve takyidatını topluca içe aktarma (Excel, XML)</h1>
+    <h1>Toplu veri al: tapu verisini Excel, CSV ya da XML'den parsellere eşleştirme</h1>
     
   </div>
 </header>
 <main class="kap kullanim" id="icerik">
-<p class="amac">Tapu malik, hisse ve takyidat bilgisini Excel ya da XML dosyasından parsellere tek seferde aktarır; parsel parsel elle girişi gereksiz kılar.</p>
-<p class="onkosul"><b>Önce:</b> Parseller oluşturulmuş ve ada/parsel numaraları girilmiş olmalı.</p>
+<p class="amac">Tapu malik, hisse, cins, yüzölçüm, şerh ve beyan bilgisini Excel, CSV ya da XML dosyasından alır, projedeki parsellerle eşleştirir ve tek seferde yazar; parsel parsel elle girişi gereksiz kılar.</p>
+<p class="onkosul"><b>Önce:</b> Parseller oluşturulmuş ya da çizimde kapalı alan olarak duruyor olmalı.</p>
 <h2>Adımlar</h2>
-<ol class="adimlar"><li><p>Malik verisini hazırlayın. Excel'de malikler bir sayfada (Mahalle, Ada, Parsel, Ad Soyad ya da Ad ve Soyad, Baba Adı, Pay ve Payda ya da Hisse: 1/2, Tam), takyidat ayrı sayfada (Ada, Parsel, Tür, Açıklama, Lehdar, Tarih) olsun. XML'de tekrar eden kayıtlar okunur; ada/parsel üst öğede de olabilir.</p></li>
-<li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Parsel tablosu</b> ile Parsel Tablosu'nu açın ve gerekirse aramayla listeyi daraltın; yalnız listelenen parsellere aktarılır. 18. madde sihirbazında Kadastro adımındaki aynı düğme kadastro listesine aktarır.</p><span class="ipucu">Şeritte İmar sekmesi</span></li>
-<li><p>&quot;Malik / takyidat içe aktar…&quot; düğmesine basıp &quot;Dosya seç…&quot; ile .xlsx ya da .xml dosyasını açın. Komut paletinden <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Malik / takyidat içe aktar (Excel, XML)</b> tüm parselleri hedefler.</p></li>
-<li><p>Malik ve takyidat tablosunu (Excel sayfası ya da XML kayıt grubu) seçin. Sütunlar başlık adlarından tahmin edilir; yanlış olanı açılır listeden düzeltin.</p></li>
-<li><p>Önizlemeyi denetleyin: her parselin malik ve takyidat sayısı, hisse toplamı (✓ ya da ✗) ve değişecek mevcut kayıtlar. Altta projede bulunamayan ada/parseller, birden çok parsele uyanlar ve okunamayan satırlar yazar.</p></li>
-<li><p>&quot;Aktar&quot;a basın. Aktarım tek Geri al adımıdır; sonuç durum satırında yazar. Hisse toplamı 1 olmayan parselleri parsel formunun Malik sekmesinde düzeltin.</p></li></ol>
-<p class="uyari"><b>Dikkat:</b> Dosyada kaydı olan parselin malik ve takyidat listesi dosyadakiyle değiştirilir. Malik bilgisi kişisel veridir; yalnız proje dosyasında saklanır.</p>
+<ol class="adimlar"><li><p>Veriyi hazırlayın. Kadastrodan alınan tabloda her satır bir malik olabilir: Mahalle, Ada, Parsel, Pafta, Mevkii, Cins, Yüzölçüm, Cilt, Sayfa, Zemin ID, Adı, Soyadı (ya da Ad Soyad), Baba Adı, TC Kimlik No, Hisse Pay ve Hisse Payda (ya da Hisse: 1/2, Tam), Edinme Sebebi, Parsel Şerh Beyan, Malik Şerh Beyan. Taşınmazın bilgileri her malik satırında tekrar edebilir; bir kez alınır. Şerhler ayrı bir sayfada da olabilir (Ada, Parsel, Tür, Açıklama, Lehdar, Tarih). Bir hücrede birden çok şerh varsa her satırı ayrı kayıt sayılır.</p></li>
+<li><p>Dosya .xlsx, .csv (noktalı virgül, virgül ya da sekmeyle ayrılmış; UTF-8 ya da Windows Türkçe) veya .xml olabilir. Eski .xls dosyasını Excel'de .xlsx ya da .csv olarak kaydedin.</p></li>
+<li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Parsel tablosu</b> ile Parsel Tablosu'nu açın ve gerekirse aramayla listeyi daraltın; yalnız listelenen parseller hedeflenir. 18. madde sihirbazında Kadastro adımındaki aynı düğme kadastro listesini hedefler. Komut paletinden <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Toplu veri al: tapu (Excel, CSV, XML)</b> tüm parselleri hedefler.</p><span class="ipucu">Şeritte İmar sekmesi</span></li>
+<li><p>&quot;Toplu veri al…&quot; düğmesine basıp &quot;Dosya seç…&quot; ile dosyayı açın. Ana tabloyu ve varsa ayrı şerh tablosunu seçin. Sütunlar başlık adlarından tahmin edilir; yanlış olanı açılır listeden düzeltin. Seçim bir sonraki dosya için hatırlanır.</p></li>
+<li><p>Eşleştirme listesini denetleyin: her taşınmazın projedeki karşılığı, tapu alanı, çizim alanı, farkı ve yanılma sınırı durumu (TPYSY), hisse toplamı, malik ve şerh sayısı, neyin değişeceği ve uyarılar. Uyarılar: hisse toplamı 1 değil, aynı malik birden çok satırda, alan farkı sınır dışında, 3194/18 imar uygulaması belirtmesi, satırlarda çelişen değerler. Satıra tıklayınca parsel haritada gösterilir. Süzgeçle sorunlu ya da eşleşmeyen satırları ayırın; almak istemediğiniz satırın işaretini kaldırın. Pencere açıkken harita boyanır: eşleşen parsel yeşil, alan farkı ya da uyarısı olan sarı, dosyada kaydı olmayan ya da belirsiz parsel kırmızı. &quot;Çizimde&quot; sütunu kaydın karşılığını gösterir: Parsel, Kapalı alan ya da Haritadan.</p></li>
+<li><p>Parsel kaydı olmayan çizim de eşleşir. Numarası özniteliğinde, adında ya da içindeki &quot;101/5&quot; yazısında olan kapalı alan bulunur; yazıda yalnız &quot;5&quot; varsa ada numarası onu çevreleyen ada alanından alınır. Durum &quot;Yeni parsel&quot; olur, oluşacak parsel haritada önizlenir ve Al'da o alandan parsel oluşturulur. Yeni parseller Parsel ayarındaki katmana ve köşe noktası önekiyle yazılır.</p></li>
+<li><p>Eşleşmeyen ya da belirsiz kayıtta &quot;Haritadan seç&quot;e basın; pencere gizlenir, parselin içine tıklayın (Esc ya da sağ tık: vazgeç). Tıklanan yer bir parselin içindeyse o parsel bağlanır; numarası boşsa kaydın numarası yazılır, farklıysa değişmez ve uyarı verilir. Parsel yoksa çizgiler ve parsel kenarlarıyla kapanan bölge alınır ve Al'da parsel olur. &quot;Bağı kaldır&quot; bağlantıyı geri alır.</p></li>
+<li><p>Kipi seçin: &quot;Üzerine yaz&quot; ya da &quot;Yalnız boşları doldur&quot; (projede dolu olan alana dokunulmaz). &quot;Al&quot;a basın. İşlem tek Geri al adımıdır; her parsele verinin hangi dosyadan, hangi tarihte alındığı yazılır.</p></li></ol>
+<p class="uyari"><b>Dikkat:</b> &quot;Üzerine yaz&quot; kipinde dosyada değeri olan alan projedekinin yerine geçer; malik ve şerh listeleri bütün olarak değişir. Malik bilgisi (T.C. kimlik no dahil) kişisel veridir; yalnız proje dosyasında saklanır.</p>
 <h2>İlgili konular</h2>
 <ul class="konular"><li><a href="../../imar/ifraz-madde18/">İfraz ve 18. madde uygulaması</a><span>Bir parseli seçilen yöntemle ifraz eder ya da 18. madde uygulamasını sihirbazla adım adım yürütür.</span></li></ul>
-<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Tapu malik ve takyidatını topluca içe aktarma (Excel, XML)” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Toplu veri al: tapu verisini Excel, CSV ya da XML'den parsellere eşleştirme” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
 </main>
 <footer>
   <div class="kap">

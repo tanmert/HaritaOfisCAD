@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tapu veri dosyası (.htv): tapu verisini projeden ayrı kaydetme ve başka bilgisayarda açma — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Parsellerin tapu verisini (malik, hisse, şerh/beyan, cins, yüzölçüm, 18. madde girdileri ve dağıtımı) projeden ayrı küçük bir dosyaya kaydeder; başka bir bilgisayarda o projeyle karşılaştırıp alır.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/imar/tapu-verisi-dosyasi/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Tapu veri dosyası (.htv): tapu verisini projeden ayrı kaydetme ve başka bilgisayarda açma — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Parsellerin tapu verisini (malik, hisse, şerh/beyan, cins, yüzölçüm, 18. madde girdileri ve dağıtımı) projeden ayrı küçük bir dosyaya kaydeder; başka bir bilgisayarda o projeyle karşılaştırıp alır.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/imar/tapu-verisi-dosyasi/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">İmar</a></nav>
+    <h1>Tapu veri dosyası (.htv): tapu verisini projeden ayrı kaydetme ve başka bilgisayarda açma</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Parsellerin tapu verisini (malik, hisse, şerh/beyan, cins, yüzölçüm, 18. madde girdileri ve dağıtımı) projeden ayrı küçük bir dosyaya kaydeder; başka bir bilgisayarda o projeyle karşılaştırıp alır.</p>
+<p class="onkosul"><b>Önce:</b> Masaüstü uygulama. Açarken hedef projede parseller oluşturulmuş ve ada/parsel numaraları girilmiş olmalı.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Kaydetmek için <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Tapu verisini kaydet (.htv)</b> (tüm parseller), Parsel Tablosu'ndaki &quot;Tapu verisini kaydet…&quot; (listelenen parseller) ya da 18. madde Kadastro adımındaki aynı düğmeyi (kadastro parselleri) kullanın.</p><span class="ipucu">Şeritte İmar sekmesi</span></li>
+<li><p>Pencerede kaydedilecek taşınmaz, malik ve şerh sayısı yazar. &quot;T.C. kimlik no dosyaya yazılsın&quot;, &quot;18. madde parsel girdileri dahil&quot; ve &quot;18. madde dağıtımı dahil&quot; seçeneklerini belirleyin; &quot;Kaydet…&quot; ile dosya adını seçin. Dosyada geometri yoktur; taşınmazlar mahalle, ada ve parselle tanınır. Ada/parsel numarası olmayan parseller kaydedilmez, adlarıyla yazılır.</p></li>
+<li><p>Başka bilgisayarda projeyi açın ve <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Tapu verisi aç (.htv)</b> ya da Parsel Tablosu / 18. madde Kadastro adımındaki &quot;Tapu verisi aç…&quot; ile .htv dosyasını seçin. Pencerenin üstünde dosyayı kaydeden proje, tarih ve taşınmaz sayısı görünür.</p></li>
+<li><p>Liste her taşınmaz için durumu verir: Aynı (projedekiyle aynı), Farklı (neyin değişeceği yazar), Projede yok. Altta yalnız projede olan parsel sayısı yazar. Farklı olanlarda işaretliyse dosyadaki alınır; işareti kaldırırsanız projedeki korunur. Satıra tıklayınca parsel haritada gösterilir.</p></li>
+<li><p>Kipi seçin (&quot;Üzerine yaz&quot; ya da &quot;Yalnız boşları doldur&quot;) ve &quot;Al&quot;a basın. İşlem tek Geri al adımıdır. 18. madde girdileri yalnız projede 18. madde sahası tanımlıysa alınır; yapı sınırı bağlantısı hedef projede korunur.</p></li>
+<li><p>Dosyada 18. madde dağıtımı varsa pencerede &quot;18. madde dağıtımı&quot; bölümü çıkar. Kadastro parselleri listedeki eşleşmeyle, imar parselleri ada/parsel numarasıyla bulunur; kaç satırın ve ne kadar alanın alınacağı, projede bulunmayan ya da alanı farklı imar parselleri yazar. Hisse düzeyindeki dağıtım yalnız malik listeleri dosyadakiyle aynı kalırsa alınır, değilse parsel düzeyi alınır. Projede dağıtım varsa yerine geçer; önceki dağıtım &quot;Tapu verisi açılmadan önce&quot; sürümü olarak saklanır. Geri yüklenen dağıtımı 18. madde 7. adımında denetleyip uygulayın.</p></li></ol>
+<p class="uyari"><b>Dikkat:</b> Dosya kişisel veri içerir (malik adı, isteğe bağlı T.C. kimlik no). Yalnız güvendiğiniz kişilerle paylaşın. Proje dosyası asıl kaynaktır; .htv onun alınıp verilen bir kopyasıdır.</p>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../imar/malik-ice-aktar/">Toplu veri al: tapu verisini Excel, CSV ya da XML'den parsellere eşleştirme</a><span>Tapu malik, hisse, cins, yüzölçüm, şerh ve beyan bilgisini Excel, CSV ya da XML dosyasından alır, projedeki parsellerle eşleştirir ve tek seferde yazar; parsel parsel elle girişi gereksiz kılar.</span></li>
+<li><a href="../../imar/ifraz-madde18/">İfraz ve 18. madde uygulaması</a><span>Bir parseli seçilen yöntemle ifraz eder ya da 18. madde uygulamasını sihirbazla adım adım yürütür.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Tapu veri dosyası (.htv): tapu verisini projeden ayrı kaydetme ve başka bilgisayarda açma” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a><a href="../../../kosullar/">Kullanım koşulları</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır. Program olduğu gibi sunulur; kullanımından doğabilecek zararlardan geliştirici sorumlu tutulamaz.</p>
+    <p>Netcad ve GeoCAD ilgili sahiplerinin markalarıdır. HaritaOfis CAD bu firmalarla bağlantılı değildir; adlar yalnız dosya uyumluluğunu belirtmek için kullanılır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

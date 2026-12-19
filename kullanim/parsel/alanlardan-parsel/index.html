@@ -38,11 +38,11 @@
 </header>
 <main class="kap kullanim" id="icerik">
 <p class="amac">Başka programdan gelen kapalı alanları adlarındaki ada/parsel numarasıyla tek seferde parsel yapar; ifraz, tevhit ve terk bu parsellerde çalışır.</p>
-<p class="onkosul"><b>Önce:</b> Alanlar projede kapalı çoklu doğru (ya da daire) olarak bulunmalı; Netcad, GeoCAD, DXF ya da SHP'den açılmış olabilir.</p>
+<p class="onkosul"><b>Önce:</b> Alanlar projede kapalı çoklu doğru (ya da daire) olarak bulunmalı; NCZ, GeoCAD, DXF ya da SHP dosyasından açılmış olabilir.</p>
 <h2>Adımlar</h2>
-<ol class="adimlar"><li><p>Netcad (NCZ), GeoCAD, DXF ya da SHP dosyasını açın.</p></li>
+<ol class="adimlar"><li><p>NCZ, GeoCAD, DXF ya da SHP dosyasını açın.</p></li>
 <li><p>İsterseniz parsel yapılacak alanları seçin; seçmezseniz pencerede bir katman seçersiniz.</p></li>
-<li><p>İmar sekmesinin Veri grubunda (ya da Çiz sekmesinin Parsel grubunda) <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Alanlardan toplu parsel üret</b> düğmesine basın.</p></li>
+<li><p>İmar sekmesinin Veri grubunda <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Alanlardan toplu parsel üret</b> düğmesine basın.</p></li>
 <li><p>&quot;Alanlar&quot; bölümünde &quot;Seçili alanlar&quot;ı ya da &quot;Katmandaki bütün alanlar&quot;ı seçin.</p></li>
 <li><p>Önizlemede her alanın numarasını, alanını ve numaranın nereden okunduğunu görün. Numarasız ya da tekrar eden numaralar sarı yazılır.</p></li>
 <li><p>&quot;Parsel üret&quot; deyin. Hepsi tek işlemdir; tek Ctrl+Z ile geri alınır.</p></li></ol>
@@ -53,7 +53,7 @@
 <ul><li>Ad 1, 1/1 ya da 0/1 biçiminde olur (yalnız sayı, ada/parsel ya da adasız 0/parsel). Başka biçim kabul edilmez.</li><li>Kutuya son verilen addan sonraki boş ad önerilir (1/1 → 1/2). Enter ya da Tamam adı yazar; İptal alanı adsız bırakır, boş Tamam da öyle.</li><li>Ad başka bir alanda kullanılıyorsa uyarı çıkar ve o alan haritada işaretlenir:</li><li><strong>Değiştir:</strong> Bu alan verdiğiniz adı alır, var olan alanın adı önerilen yeni ada (aynı serideki ilk boş ad) değişir. Öneriyi değiştirebilirsiniz.</li><li><strong>Yenile:</strong> Var olan alana dokunulmaz, bu alana önerilen (düzenlenebilir) yeni ad verilir.</li><li><strong>İptal:</strong> Ad kutusuna döner.</li><li>Ad verme tek işlemdir: ilk Ctrl+Z adı (Değiştir'de iki adı birlikte), ikincisi alanı geri alır.</li><li>Pencereyi Ayarlar ▸ İmleç ve yakalama ▸ &quot;Alan çizilince ad sor&quot; ile kapatabilirsiniz. Kutu ve Parsel üret ▸ Yeni kendi pencerelerinde ad sorar.</li></ul>
 </section>
 <section class="bolum" id="numara-nereden-okunur"><h3>Numara nereden okunur</h3>
-<div class="tablo-kap"><table><thead><tr><th>Sıra</th><th>Kaynak</th><th>Örnek</th></tr></thead><tbody><tr><td>1</td><td>Alanın <code>ada</code> ve <code>parsel</code> öznitelikleri (SHP, DBF)</td><td>ada 101, parsel 1</td></tr><tr><td>2</td><td>Alanın adı (Netcad ve GeoCAD alan adı)</td><td>101/1, 101-1, 101 / 1 ya da yalnız 1</td></tr><tr><td>3</td><td>Alanın içindeki yazı</td><td>101/1</td></tr></tbody></table></div>
+<div class="tablo-kap"><table><thead><tr><th>Sıra</th><th>Kaynak</th><th>Örnek</th></tr></thead><tbody><tr><td>1</td><td>Alanın <code>ada</code> ve <code>parsel</code> öznitelikleri (SHP, DBF)</td><td>ada 101, parsel 1</td></tr><tr><td>2</td><td>Alanın adı (NCZ ve GeoCAD dosyalarındaki alan adı)</td><td>101/1, 101-1, 101 / 1 ya da yalnız 1</td></tr><tr><td>3</td><td>Alanın içindeki yazı</td><td>101/1</td></tr></tbody></table></div>
 <p>Yalnız parsel numarası varsa ada &quot;Ada numarası yoksa&quot; kutusundan alınır. Numara bulunamayan alan numarasız parsel olur; numarasını Parsel tablosundan girin.</p>
 </section>
 <section class="bolum" id="kendiliginden-dolanlar"><h3>Kendiliğinden dolanlar</h3>
