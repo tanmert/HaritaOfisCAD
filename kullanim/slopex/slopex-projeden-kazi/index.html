@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SlopeX: Projeden Kazı (çizilen alanlardan kazı modeli) — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Mimari projeden çizdiğiniz bina, bodrum, saha, otopark, rampa, teras, sahanlık, istinat ve parsel çoklu doğrularına rol ve kot verip kazı modelini tek adımda kurar.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/slopex/slopex-projeden-kazi/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="SlopeX: Projeden Kazı (çizilen alanlardan kazı modeli) — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Mimari projeden çizdiğiniz bina, bodrum, saha, otopark, rampa, teras, sahanlık, istinat ve parsel çoklu doğrularına rol ve kot verip kazı modelini tek adımda kurar.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/slopex/slopex-projeden-kazi/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">SlopeX (kazı tasarımı)</a></nav>
+    <h1>SlopeX: Projeden Kazı (çizilen alanlardan kazı modeli)</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Mimari projeden çizdiğiniz bina, bodrum, saha, otopark, rampa, teras, sahanlık, istinat ve parsel çoklu doğrularına rol ve kot verip kazı modelini tek adımda kurar.</p>
+<p class="onkosul"><b>Önce:</b> Arazi modeli (ÜÇGEN) ve alanların çoklu doğruları çizimde olmalı; alanlar istediğiniz bir katmanda olabilir.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Mimari vaziyet planından kazı alanlarını kapalı çoklu doğru olarak çizin: bina oturumu, zeminden farklıysa bodrum katlar, bina dışı saha ve otopark kazısı, rampa, teraslar, sahanlıklar, parsel sınırı. İstinat duvarını eksen çizgisi olarak çizin. Hepsi tek katmanda olabilir. Altta ilk durumun üçgen modeli (ÜÇGEN) bulunsun.</p></li>
+<li><p>SlopeX şeridinde <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">SlopeX: Projeden Kazı</b> düğmesine basın.</p></li>
+<li><p>Panelde bir rol düğmesine (ör. Bina) basın, çizimden o alanları seçin, sağ tık ya da Enter ile bitirin. Seçilenler rolün katmanına (KZ_BINA) taşınır ve &quot;Bina 1, Bina 2&quot; diye adlandırılır. Bütün roller için tekrarlayın; &quot;Rolsüz kapalı alanlar&quot; sayacı unutulanı gösterir.</p></li>
+<li><p>Tabloda her alana kotunu girin: binada temel alt kotu ve çalışma payı, bodrumda taban kotu, rampada alt ve üst kenar kotu ile &quot;Alt kenarı seç&quot;, istinatta temel alt kotu ve temel genişliği. Derinlik &quot;kazı&quot; ya da &quot;dolgu&quot; olarak hemen görünür; eksikler kırmızı yazılır.</p></li>
+<li><p>&quot;Bitişik kenarlar&quot; tablosunda dokunan alanların ortak kenarı için Şev ya da İstinat seçin. Kot farkı eşiği aşan kenara istinat önerilir.</p></li>
+<li><p>&quot;Denetim&quot; listesine bakın, sonra &quot;Haritada önizle&quot; ile kazıyı kaydetmeden görün.</p></li>
+<li><p>&quot;Kur&quot; ile &quot;Projeden Kazı&quot; adlı SlopeX kazı tasarımı kurulur. &quot;SlopeX'te aç&quot; ile açıp Uygula, kesit, hacim, kazı planı ve raporları SlopeX'in kendi komutlarıyla alın.</p></li></ol>
+<div class="girisler"><b>Kullanılan girişler:</b> <span>Sol tık: nokta / nesne</span><span>Enter: bitir</span><span>Sağ tık: bitir / devam</span><span>Esc: komuttan çık</span><span>Değer yaz + Enter</span></div>
+<p class="uyari"><b>Dikkat:</b> Hazır şev profilleri başlangıç değeridir, stabilite hesabı yapılmaz; oranları geoteknik rapora göre SlopeX'te düzeltin.</p>
+<nav class="icindekiler" aria-label="İçindekiler"><h2>İçindekiler</h2><ol><li><a href="#roller-ve-girilen-degerler">Roller ve girilen değerler</a></li><li><a href="#alanlar-nasil-birlesir">Alanlar nasıl birleşir</a></li><li><a href="#onizleme-ve-kur">Önizleme ve Kur</a></li><li><a href="#sinirlar">Sınırlar</a></li></ol></nav>
+<section class="bolum" id="roller-ve-girilen-degerler"><h3>Roller ve girilen değerler</h3>
+<div class="tablo-kap"><table><thead><tr><th>Rol</th><th>Katman</th><th>Çizim</th><th>Girilen değerler</th></tr></thead><tbody><tr><td>Bina</td><td>KZ_BINA</td><td>Bina oturumu (kapalı)</td><td>Temel alt kotu, çalışma payı</td></tr><tr><td>Bodrum</td><td>KZ_BODRUM</td><td>Bodrumun taban alanı (kapalı)</td><td>Taban kotu, iç kademe (düşey ya da şev)</td></tr><tr><td>Saha</td><td>KZ_SAHA</td><td>Bina dışı kazı alanı (kapalı)</td><td>Kazı kotu</td></tr><tr><td>Otopark</td><td>KZ_OTOPARK</td><td>Otopark alanı (kapalı)</td><td>Kazı kotu</td></tr><tr><td>Rampa</td><td>KZ_RAMPA</td><td>Rampa alanı (kapalı)</td><td>Alt kenar kotu, üst kenar kotu, alt kenar</td></tr><tr><td>Teras</td><td>KZ_TERAS</td><td>Teras alanı (kapalı)</td><td>Kot</td></tr><tr><td>Sahanlık</td><td>KZ_SAHANLIK</td><td>Sahanlık alanı (kapalı)</td><td>Kot</td></tr><tr><td>İstinat</td><td>KZ_ISTINAT</td><td>Duvar ekseni (açık çizgi)</td><td>Temel alt kotu, temel genişliği</td></tr><tr><td>Parsel</td><td>KZ_PARSEL</td><td>Parsel sınırı (kapalı)</td><td>Yok (kazı limiti olur)</td></tr></tbody></table></div>
+<p>KZ_ katmanlarını kendiniz açıp çizdiyseniz nesneler katman adından tanınır, rol vermek gerekmez. Rampa 3B çoklu doğru olarak (köşelerinde gerçek kot) çizilmişse kotlar köşelerden alınır. Rolü değiştirmek için nesneyi başka rol düğmesiyle yeniden seçin (onay sorulur); &quot;Kaldır&quot; nesneyi eski katmanına döndürür. Rol, ad ve kotlar proje dosyasında saklanır.</p>
+</section>
+<section class="bolum" id="alanlar-nasil-birlesir"><h3>Alanlar nasıl birleşir</h3>
+<p>Her alan kendi tabanından araziye kendi şevini çıkarır; bütün alanlar tek yüzeyde birleşir, çakışan yerde düşük kot geçerli olur. Bu yüzden alanların birbirine dokunması gerekmez.</p>
+<ul><li><strong>Aralarında boşluk:</strong> şevler araziden önce kesişirse arada sırt kalır. Boşluk 1 m'den darsa denetim uyarır.</li><li><strong>Dokunan, kot farkı olan alanlar:</strong> Şev seçilirse alttaki alanın şevi üstteki alanın kenarından şerit yer (önizlemede turuncu). İstinat seçilirse kenar düşey olur, üstteki alan tam boyunu korur. KZ_ISTINAT ekseni ortak kenarın üstündeyse o kenar kendiliğinden istinattır ve duvarın temel kazısı da kurulur.</li><li><strong>İki teras arasında bina:</strong> bina çukurunun şevi hangi tarafta önce neye değerse orada biter: yukarıdaki terasta, aşağıdaki terasta ya da arazide.</li><li><strong>Bodrum:</strong> iç kademesi düşeyse binanın içinde farklı kotlu taban olur; şevse ya da bir binanın içinde değilse ayrı alan olarak kurulur.</li><li><strong>Dolgu terası ya da sahanlık (kot araziden yüksek):</strong> önce araziye eklenir; yanındaki kazının şevi dolgunun içinden çıkar. Yüzey kesintisiz olur. Bu kural Projeden Kazı ile kurulan tasarımda SlopeX hesaplarında da geçerlidir.</li></ul>
+</section>
+<section class="bolum" id="onizleme-ve-kur"><h3>Önizleme ve Kur</h3>
+<p>&quot;Haritada önizle&quot; modeli geçici olarak kurar; çizime bir şey yazmaz. Haritada kazı derinliğine göre renkler, kazı tabanı (gri kesikli), şev üstü (kırmızı), istinat kenarları (koyu kalın), şevin üst alandan yediği şerit (turuncu) ve parsel dışına taşan şev görünür; panelde kazı ve dolgu hacmi yazar. Çizimde ya da ayarlarda değişiklik olunca önizleme kalkar.</p>
+<p>&quot;Kur&quot;, projeye &quot;Projeden Kazı&quot; adlı kendi SlopeX kazı tasarımını açar; projedeki öbür SlopeX tasarımlarına dokunmaz ve tek adımda geri alınır. Eksiği olan alan kurulmaz. Sonradan çizimi ya da kotları değiştirip &quot;Yeniden kur&quot;a basın: elemanlar çoğalmaz, güncellenir. Bir elemanı SlopeX'te elle değiştirdiyseniz &quot;Üzerine yaz&quot; ya da &quot;Değiştirilenleri koru&quot; diye sorulur; rolü kaldırılan ya da silinen alanın elemanı da sorularak kaldırılır.</p>
+</section>
+<section class="bolum" id="sinirlar"><h3>Sınırlar</h3>
+<ul><li>Bina kenarları bitişik kenar tablosunda yer almaz; bina kazısının iksasını SlopeX'in İksa sekmesinden verin.</li><li>Önerilen istinat kenarı kenarı düşey yapar; duvarın temel kazısı yalnız KZ_ISTINAT ekseninden kurulur (eksenin iki yanında 0,5 m pay).</li><li>Ortak parça bir kenarın yalnız bir bölümüyse istinat kararı o kenarın tamamına uygulanır.</li><li>Bütün alanlar aynı zemin ve şev profiliyle kurulur; alan bazında farklı şev için SlopeX'te Şev ve palye sekmesini kullanın.</li></ul>
+</section>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../slopex/slopex-parsel-kazisi/">SlopeX kılavuzu: parselde birden fazla kazı alanı</a><span>Bir parseldeki bina temeli, eğimli saha kazısı, platform ve istinat temelini tek kazı tasarımında kurar; şemada ve haritada önizler, uygular, kesit, plan, hacim ve rapor alır.</span></li>
+<li><a href="../../slopex/slopex-parsel-elemanlari/">SlopeX: parsel elemanları (bina, saha, platform, istinat temeli)</a><span>Parseldeki her kazı alanını türüne göre ekler; sınırını, payını, düz ya da eğimli tabanını ve kotunu tanımlar.</span></li>
+<li><a href="../../slopex/slopex-hacim-rapor/">SlopeX: hacim, kazı planı, kazık noktaları ve raporlar</a><span>Bütün elemanları uygular; kazı-dolgu hacmini, kotlar arası hacmi, kazı planını ve şev kazık noktalarını üretir, raporları alır.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “SlopeX: Projeden Kazı (çizilen alanlardan kazı modeli)” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a><a href="../../../kosullar/">Kullanım koşulları</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır. Program olduğu gibi sunulur; kullanımından doğabilecek zararlardan geliştirici sorumlu tutulamaz.</p>
+    <p>Netcad ve GeoCAD ilgili sahiplerinin markalarıdır. HaritaOfis CAD bu firmalarla bağlantılı değildir; adlar yalnız dosya uyumluluğunu belirtmek için kullanılır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
