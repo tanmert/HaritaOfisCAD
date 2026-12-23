@@ -145,8 +145,11 @@ details + details { margin-top: 10px; }
 summary { cursor: pointer; font-weight: 600; padding: 14px 0; color: var(--lacivert); }
 details p { margin: 0 0 14px; color: var(--soluk); }
 
-.alt-indir { text-align: center; margin: 44px 0 8px; }
+.alt-indir { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 16px; margin: 44px 0 8px; }
 .alt-indir .indir { background: var(--lacivert); color: #fff; }
+.alt-indir .indir.ikincil { background: transparent; color: var(--lacivert); border-color: var(--lacivert); }
+.alt-indir .indir.ikincil:hover { background: rgba(21, 54, 90, .06); }
+.alt-indir .indir small { color: var(--soluk); }
 
 footer { color: var(--soluk); font-size: 13px; padding: 28px 0 calc(36px + env(safe-area-inset-bottom)); border-top: 1px solid var(--cizgi); margin-top: 48px; }
 footer p { margin: 6px 0; max-width: none; }
