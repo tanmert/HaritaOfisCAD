@@ -54,6 +54,9 @@ h1 { font-size: clamp(26px, 6vw, 42px); line-height: 1.2; margin: 28px 0 12px; f
 .indir:active { transform: translateY(1px); }
 .indir svg { width: 22px; height: 22px; flex: none; }
 .surum { color: #b9cbe0; font-size: 14px; }
+.indir.ikincil { background: transparent; color: #fff; border: 1.5px solid rgba(255, 255, 255, .55); box-shadow: none; font-size: 16px; padding: 13px 20px; }
+.indir.ikincil:hover { background: rgba(255, 255, 255, .1); }
+.indir small { font-weight: 400; font-size: 13px; color: #b9cbe0; }
 
 /* Telefon uyarısı */
 .telefon {
