@@ -14,14 +14,16 @@ Bu sürümde neler var: [sürüm notları](https://github.com/tanmert/HaritaOfis
 
 - **Çizim:** Programda nokta, doğru, çoklu doğru, yay, daire, yazı ve sembol çizilebilir. Katman yöneticisi, nesne yakalama ve komut paleti (Ctrl+K) çizimi kolaylaştırır.
 - **Veri alışverişi:**
-  - Açılan dosyalar: NCZ, DXF, DWG ve GeoCAD.
+  - Açılan dosyalar: NCZ, DXF, DWG, DGN (MicroStation V8) ve GeoCAD; başka bir proje açık projeye eklenir.
   - İçe aktarılan noktalar: TXT, CSV, NCN ve Excel.
-  - Dışa aktarma: DXF, NCZ, KML/KMZ ve GeoJSON.
+  - Kaydetme: NCZ, DXF, DGN ve GeoCAD.
+  - Dışa aktarma: KML/KMZ, GeoJSON, Shapefile, GeoPackage ve LandXML; WFS servisinden veri alınır.
 - **İmar:**
   - Parsel üretme.
-  - İfraz, tevhit, terk, ihdas ve cins değişikliği.
+  - İfraz (sırayla ifraz dahil), tevhit, terk (yola ve umumi hizmet alanlarına), ihdas, cins değişikliği ve yapılı hale getirme.
+  - Alan dengeleme çizelgesi; tapu verisi Excel, CSV ya da XML'den toplu alınır.
   -  3194 Sy. kanunun 18. madde uygulaması.
-  - Belge ve raporlar.
+  - Belge ve raporlar: arkalı-önlü tescil beyannamesi, ölçü krokisi, durum haritası, Ek-11 ve Ek-18 şablonları, imar barışı zemin tespit tutanağı, 18. madde dağıtım cetvelleri ve kontrol raporları.
 - **Parsel denetimi:** Parsel tablosunda yanılma sınırı denetimi yapılır.
 - **Arazi modeli:**
   - Üçgen ağı ve eş yükselti eğrileri.
@@ -38,14 +40,16 @@ Bu sürümde neler var: [sürüm notları](https://github.com/tanmert/HaritaOfis
   - Parselde bina temeli, saha kazısı, platform ve istinat temeli tek kazı tasarımında birleşir.
   - Kademeli şev ve palye, dolgu şevi, eğimli taban ve iksa / istinat duvarı tanımlanır; şev şeması canlı görünür.
   - Kazı kesit editörü, haritada önizleme, kazı planı ve şev kazık noktaları.
+  - Mimari projeden kazı modeli; parsel sınırını aşan şevler kenar kenar listelenir; kenar alt duvarı.
   - Kazı-dolgu hacmi, kotlar arası hacim (ör. kaya kotunun altı ayrı), raporlar ve 3B görünüm.
 - **InfraX (yol projesi):**
   - Karayolu Tasarım El Kitabı 2022 kriterleri: yol sınıfı, arazi ve tasarım hızına göre parametreler; her değer kaynağıyla gösterilir.
   - Some tabanlı yatay tasarım (yarıçap ve klotoid), düşey tasarım (parabolik kurp, K değeri), dever ve genişletme; ölçüt denetimi anlık çalışır.
-  - Bileşenli enkesit şablonları, kesit gezgini, verev kesit; kübaj, Brückner ve taşıma, kırmızı kot önerisi.
-  - Aplikasyon cetvelleri (Excel, PDF), enkesit ve boykesit paftaları, yol yüzeyi, şevli kotlu plan, LandXML ve ölçüm cihazına aktarım.
+  - Bileşenli enkesit şablonları, kesit gezgini, verev kesit; KGM ve DSİ yöntemleriyle kübaj, Brückner ve taşıma, hakediş ve metraj, kırmızı kot önerisi.
+  - Aplikasyon cetvelleri (Excel, PDF), enkesit ve boykesit paftaları, yol yüzeyi, şevli kotlu plan, LandXML alışverişi ve ölçüm cihazına aktarım.
   - Duvarlar, kutu menfez, hendek ve otokorkuluk denetimi, eşdüzey kavşak, koridor analizi, güzergah sürümleri.
 - **3B Yapı (deneysel):** TKGM 3B sayısal yapı modelini (M-YapıID.gml) mimari kat planlarından üretir, açar, ön doğrulamadan geçirir ve Yapı Özet Formu çıkarır. [Örnek binayı tarayıcıda 3B gezin](https://cad.haritaofis.com/3b-yapi/).
+- **Ölçek ve semboloji:** Çizim ölçeği projeye aittir; ölçek değişince yazı, sembol ve taramalar uyarlanır, başka ölçekte alınan çıktıda da kâğıtta doğru boyda çıkar. Çizgi tipleri ölçeğe uyar. Maden haritaları için 145 işaretli MAPEG kütüphanesi ve renkli semboller.
 - **Hesap:**
   - COGO hesapları.
   - Koordinat dönüşümleri (TUREF ve ED50 TM dilimleri).

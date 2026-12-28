@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>HaritaOfis CAD — harita büroları için Windows CAD programı</title>
-<meta name="description" content="Harita ve kadastro büroları için ücretsiz Windows masaüstü CAD programı: çizim, imar, arazi modeli, nokta bulutu, kazı-şev, yol projesi ve 3B yapı modeli tek uygulamada.">
+<meta name="description" content="Harita ve kadastro büroları için ücretsiz Windows masaüstü CAD programı: NCZ, DWG, DGN çizim, imar ve tescil belgeleri, arazi modeli, nokta bulutu, kazı-şev, yol projesi ve 3B yapı modeli tek uygulamada.">
 <meta name="theme-color" content="#15365A">
 <link rel="canonical" href="https://cad.haritaofis.com/">
 <link rel="icon" href="ekran/web/logo.svg" type="image/svg+xml">
@@ -68,12 +68,14 @@
   <h2 id="ozellikler">Neler yapar</h2>
   <p style="margin-top:-6px">Her özelliğin adım adım anlatımı <a href="kullanim/">Kullanım kılavuzunda</a>.</p>
   <div class="ozellikler">
-    <div class="ozellik"><h3>Çizim ve veri</h3><p>Nokta, çizgi, yay, yazı ve sembol; katmanlar, nesne yakalama. NCZ, DXF, DWG ve GeoCAD açar; TXT, CSV, NCN, Excel nokta alır; DXF, NCZ, KML, GeoJSON verir.</p></div>
-    <div class="ozellik"><h3>İmar</h3><p>Parsel üretme, ifraz, tevhit, terk, ihdas, 18. madde uygulaması, yanılma sınırı denetimi, belge ve raporlar.</p></div>
-    <div class="ozellik"><h3>Arazi modeli</h3><p>Üçgen ağı, eş yükselti eğrileri, kot yazıları, plankote, enkesit, 3B görünüm; hacim hesabı ve kotlu planlı, enkesitli PDF hacim raporu.</p></div>
+    <div class="ozellik"><h3>Çizim ve veri</h3><p>Nokta, çizgi, yay, yazı ve sembol; katmanlar, nesne yakalama, hazır makrolar. NCZ, DXF, DWG, DGN (MicroStation V8) ve GeoCAD açar; NCZ, DXF, DGN ve GeoCAD olarak kaydeder. TXT, CSV, NCN, Excel nokta alır; KML, GeoJSON, Shapefile, GeoPackage ve LandXML verir, WFS servisinden veri çeker. Başka bir proje açık projeye eklenir.</p></div>
+    <div class="ozellik"><h3>Ölçek ve semboloji</h3><p>Çizim ölçeği projeye aittir; ölçek değişince yazı ve semboller uyarlanır, başka ölçekte alınan çıktıda da doğru boyda çıkar. Çizgi tipleri ölçeğe uyar. Maden haritaları için 145 işaretli MAPEG kütüphanesi, renkli semboller.</p></div>
+    <div class="ozellik"><h3>İmar</h3><p>Parsel üretme, ifraz (sırayla ifraz dahil), tevhit, terk (yola ve umumi hizmet alanlarına), ihdas, cins değişikliği ve yapılı hale getirme, 18. madde uygulaması. Yanılma sınırı denetimi ve alan dengeleme çizelgesi; tapu verisi Excel, CSV ya da XML’den toplu alınır.</p></div>
+    <div class="ozellik"><h3>Belge ve çıktı</h3><p>Arkalı-önlü tescil beyannamesi ve ölçü krokisi, durum haritası, Ek-11 ve Ek-18 ölçü krokisi şablonları, imar barışı zemin tespit tutanağı, 18. madde dağıtım cetvelleri ve kontrol raporları; ölçekli PDF çıktı ve tek PDF ölçüm paketi.</p></div>
+    <div class="ozellik"><h3>Arazi modeli</h3><p>Üçgen ağı, şev ve kırık hatlar, eş yükselti eğrileri, kot yazıları, plankote, enkesit, 3B görünüm; hacim hesabı ve kotlu planlı, enkesitli PDF hacim raporu.</p></div>
     <div class="ozellik"><h3>Nokta bulutu ve altlık</h3><p>LAS/LAZ, GeoTIFF ve dünya dosyalı resim açılır; ECW, JPEG2000 ve MrSID bilgisayardaki QGIS ile çevrilip eklenir. Zemin süzülür, ortofoto yüzeye giydirilir.</p></div>
-    <div class="ozellik"><h3>SlopeX: kazı ve şev</h3><p>Bina temeli ve saha kazısı, kademeli şev, iksa; kazı-dolgu hacmi, kazı planı ve raporlar.</p></div>
-    <div class="ozellik"><h3>InfraX: yol projesi</h3><p>Karayolu Tasarım El Kitabı 2022 kriterleriyle yatay ve düşey tasarım, enkesit, kübaj, aplikasyon cetvelleri ve paftalar.</p></div>
+    <div class="ozellik"><h3>SlopeX: kazı ve şev</h3><p>Bina temeli ve saha kazısı, kademeli şev, iksa ve kenar alt duvarı; mimari projeden kazı modeli ve parsel sınırını aşan şev denetimi. Kazı-dolgu hacmi, kazı planı ve raporlar.</p></div>
+    <div class="ozellik"><h3>InfraX: yol projesi</h3><p>Karayolu Tasarım El Kitabı 2022 kriterleriyle yatay ve düşey tasarım, enkesit, KGM ve DSİ yöntemleriyle kübaj, Brückner, hakediş ve metraj, LandXML alışverişi, aplikasyon cetvelleri ve paftalar.</p></div>
     <a class="ozellik" href="3b-yapi/"><h3>3B Yapı <span class="etiket">Deneysel</span></h3><p>TKGM 3B sayısal yapı modelini mimari kat planlarından üretir, açar ve yüklemeden önce denetler.</p><span class="devam">Örnek binayı 3B gezin →</span></a>
   </div>
 
@@ -97,7 +99,7 @@
     <ul>
       <li>Windows 10 ya da 11 (64 bit) gerekir.</li>
       <li>İlk açılışta ad ve e-postanızla kaydolursunuz; e-postanıza gelen 6 haneli kodu girmeniz yeterli. Kayıt olmadan program 14 gün açılır.</li>
-      <li>Kayıtlı bilgisayarda program yeni sürümü kendisi bulur ve güncellenir.</li>
+      <li>Kayıtlı bilgisayarda program yeni sürümü kendisi bulur ve güncellenir; yenilikler ilk açılışta gösterilir.</li>
     </ul>
     <p style="margin-top:10px"><a href="kurulum/">Kurulum, kayıt ve sık sorulanlar →</a></p>
   </div>
