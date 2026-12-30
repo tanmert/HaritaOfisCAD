@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Taranmış paftayı yerleştirme (Raster hazırla) — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Konum bilgisi olmayan taranmış paftayı ya da krokiyi yerine koymak, döndürmek, aynalamak ve kırpmak.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/baslangic/raster-hazirla/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Taranmış paftayı yerleştirme (Raster hazırla) — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Konum bilgisi olmayan taranmış paftayı ya da krokiyi yerine koymak, döndürmek, aynalamak ve kırpmak.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/baslangic/raster-hazirla/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Başlangıç</a></nav>
+    <h1>Taranmış paftayı yerleştirme (Raster hazırla)</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Konum bilgisi olmayan taranmış paftayı ya da krokiyi yerine koymak, döndürmek, aynalamak ve kırpmak.</p>
+<p class="onkosul"><b>Önce:</b> Projenin koordinat sistemi seçili olmalı; taranmış JPG, PNG ya da TIF dosyası.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Raster / altlık ekle</b> ile dosyayı seçin. Yanında dünya dosyası (.tfw, .jgw, .pgw) varsa resim yerine gelir; konum bilgisi yoksa Raster hazırla penceresi açılır. Sonradan Rasterler panelinde sağ tık ▸ Raster hazırla ile de açılır.</p></li>
+<li><p>Konumsuz TIF, özgünün yanına yazılan bir PNG kopyasıyla kullanılır (ör. pafta_raster.png); özgün dosya değişmez. 120 milyon pikselden büyük tarama küçültülür, durum satırında yazar.</p></li>
+<li><p>Resim yan ya da ters duruyorsa önce &quot;Döndür, kırp&quot; sekmesinde çevirin. Kırpma yalnız görünümü keser, &quot;Kırpmayı kaldır&quot; geri getirir.</p></li>
+<li><p>Pafta adı sekmesinde adı yazın (N18-c-23-d-1-b; 1/25.000 için L19-c1) ve paftanın datumunu seçin; datum pafta kenarında yazar. Dört köşenin koordinatı listelenir.</p></li>
+<li><p>&quot;Yaklaşık yerleştir&quot; paftayı yerine koyar. Çerçevenin dışında boşluk varsa kutuyu işaretli bırakın: resim gerçek ölçeğinde paftanın ortasına konur. Boşluk yoksa kutuyu kaldırın, kenarlar köşelere oturur.</p></li>
+<li><p>Kesin oturtmak için &quot;Dört köşeden oturt&quot; deyin ve resimde çerçevenin sol üst, sağ üst, sağ alt, sol alt köşelerini sırayla tıklayın. Sonuç Raster dönüştür penceresinde hatalarıyla açılır; oradan nokta ekleyebilirsiniz.</p></li>
+<li><p>Pafta adı yoksa &quot;DPI ve ölçek&quot; sekmesinde tarama çözünürlüğünü ve ölçeği yazıp sol alt köşeyi, &quot;İki nokta&quot; sekmesinde sol üst ve sağ alt köşeyi gösterin. Koordinat komut satırına da yazılabilir (Y X).</p></li>
+<li><p>ED50 paftanın TUREF projeye dönüşümü ±2 m doğruluktadır; daha kesin iş için yerel ortak noktalarla Raster dönüştür kullanın. Kırpma 2B haritada ve çıktıda geçerlidir, 3B görünümde resmin tamamı kullanılır.</p></li></ol>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../baslangic/raster-ozellikleri/">Raster özellikleri, şeffaf renk ve bant sırası</a><span>Rasterin dosya bilgilerini görmek; bir rengi görünmez yapmak ve bant sırasını değiştirmek.</span></li>
+<li><a href="../../baslangic/buyuk-ortofoto-hizli-ac/">Büyük ortofotoyu hızlı açılır biçime çevirme</a><span>Büyük ve önizlemesiz bir GeoTIFF açılırken program onu kendiliğinden karolu, piramitli düzene (COG) çevirir; ortofoto her ölçekte hızlı açılır.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Taranmış paftayı yerleştirme (Raster hazırla)” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a><a href="../../../kosullar/">Kullanım koşulları</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır. Program olduğu gibi sunulur; kullanımından doğabilecek zararlardan geliştirici sorumlu tutulamaz.</p>
+    <p>Netcad ve GeoCAD ilgili sahiplerinin markalarıdır. HaritaOfis CAD bu firmalarla bağlantılı değildir; adlar yalnız dosya uyumluluğunu belirtmek için kullanılır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

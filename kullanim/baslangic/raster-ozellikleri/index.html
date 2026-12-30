@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Raster özellikleri, şeffaf renk ve bant sırası — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Rasterin dosya bilgilerini görmek; bir rengi görünmez yapmak ve bant sırasını değiştirmek.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/baslangic/raster-ozellikleri/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Raster özellikleri, şeffaf renk ve bant sırası — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Rasterin dosya bilgilerini görmek; bir rengi görünmez yapmak ve bant sırasını değiştirmek.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/baslangic/raster-ozellikleri/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">Başlangıç</a></nav>
+    <h1>Raster özellikleri, şeffaf renk ve bant sırası</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Rasterin dosya bilgilerini görmek; bir rengi görünmez yapmak ve bant sırasını değiştirmek.</p>
+<p class="onkosul"><b>Önce:</b> Projede en az bir raster (GeoTIFF, JPG, PNG ya da çevrimiçi altlık).</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p>Rasterler panelinde rastere çift tıklayın ya da sağ tık ▸ Özellikler deyin. Raster eklemek için <b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Raster / altlık ekle</b>.</p></li>
+<li><p>Bilgi sekmesi dosyadan okunur: tür ve uzantı, dosya boyutu, sıkıştırma, piksel olarak genişlik ve yükseklik, renk derinliği, bantlar, piksel büyüklüğü, koordinat sistemi, köşe koordinatları (projenin sisteminde) ve önizleme (piramit) durumu. Çevrimiçi altlık, nokta bulutu ve mesh modelde yalnız kendine ait satırlar çıkar.</p></li>
+<li><p>&quot;Klasörü aç&quot; dosyayı Dosya Gezgini'nde seçili gösterir (masaüstü), &quot;Yolu kopyala&quot; yolu panoya alır. Dosya hızlı açılır kopyaya çevrildiyse hem kopyanın hem özgün dosyanın yolu yazılır.</p></li>
+<li><p>Görüntü sekmesinde &quot;Bir rengi şeffaf yap&quot; kutusunu işaretleyin, rengi seçin. Taranmış paftanın beyaz zemini için Beyaz, ortofotonun siyah kenarı için Siyah düğmesi yeter; &quot;Ekrandan al&quot; haritada tıkladığınız noktanın rengini alır.</p></li>
+<li><p>Tolerans, seçilen renge ne kadar yakın renklerin de görünmez olacağını belirler (kanal başına 0–255). Kenarda leke kalıyorsa artırın, görüntüde delik açılıyorsa azaltın.</p></li>
+<li><p>Renkler ters görünüyorsa (deniz kırmızı, çatı mavi) Bant sırasını BGR yapın. Çok bantlı görüntüde kırmızı, yeşil ve mavi için bantları tek tek seçebilirsiniz; 4. bant saydamlık değil başka bir veriyse &quot;Saydamlık bandı&quot;nı Yok yapın.</p></li>
+<li><p>Uygula pencereyi kapatmadan gösterir, Tamam kapatır; ikisi de tek geri alma adımıdır. Özgün dosya değişmez. Ayarlar 2B haritada ve çıktıda geçerlidir; 3B görünümdeki ortofoto dosyanın kendi renkleriyle giydirilir.</p></li></ol>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../baslangic/buyuk-ortofoto-hizli-ac/">Büyük ortofotoyu hızlı açılır biçime çevirme</a><span>Büyük ve önizlemesiz bir GeoTIFF açılırken program onu kendiliğinden karolu, piramitli düzene (COG) çevirir; ortofoto her ölçekte hızlı açılır.</span></li>
+<li><a href="../../baslangic/ecw-jp2-altlik/">ECW ve JPEG2000 altlık</a><span>ECW, JPEG2000 ve MrSID altlıklar bilgisayardaki GDAL ile GeoTIFF'e (COG) çevrilip eklenir.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Raster özellikleri, şeffaf renk ve bant sırası” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a><a href="../../../kosullar/">Kullanım koşulları</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır. Program olduğu gibi sunulur; kullanımından doğabilecek zararlardan geliştirici sorumlu tutulamaz.</p>
+    <p>Netcad ve GeoCAD ilgili sahiplerinin markalarıdır. HaritaOfis CAD bu firmalarla bağlantılı değildir; adlar yalnız dosya uyumluluğunu belirtmek için kullanılır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
