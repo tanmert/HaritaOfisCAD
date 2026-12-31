@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tapu-Çizim Denetimi: alan farkı, eksik tapu alanı, çakışma, aynı numara, yapı taşması — HaritaOfis CAD kullanım</title>
+<meta name="description" content="Projedeki parselleri tapu bilgileriyle ve birbirleriyle karşılaştırır, parsel dışına taşan yapıları bulur ve hepsini tek raporda verir. Çizimde hiçbir şeyi değiştirmez.">
+<meta name="theme-color" content="#15365A">
+<link rel="canonical" href="https://cad.haritaofis.com/kullanim/imar/tapu-cizim-denetimi/">
+<link rel="icon" href="../../../ekran/web/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+<link rel="stylesheet" href="../../../kullanim/kullanim.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HaritaOfis CAD">
+<meta property="og:title" content="Tapu-Çizim Denetimi: alan farkı, eksik tapu alanı, çakışma, aynı numara, yapı taşması — HaritaOfis CAD kullanım">
+<meta property="og:description" content="Projedeki parselleri tapu bilgileriyle ve birbirleriyle karşılaştırır, parsel dışına taşan yapıları bulur ve hepsini tek raporda verir. Çizimde hiçbir şeyi değiştirmez.">
+<meta property="og:url" content="https://cad.haritaofis.com/kullanim/imar/tapu-cizim-denetimi/">
+<meta property="og:image" content="https://cad.haritaofis.com/ekran/web/paylasim.jpg">
+</head>
+<body>
+<a class="gizli-baglanti" href="#icerik">İçeriğe geç</a>
+<header class="ust kisa">
+  <div class="kap">
+    <div class="cubuk">
+      <a class="marka" href="../../../"><img src="../../../ekran/web/logo.svg" alt="" width="40" height="40">HaritaOfis CAD</a>
+      <nav class="menu" aria-label="Site">
+        <a href="../../../#ozellikler">Özellikler</a>
+        <a href="../../../kullanim/" aria-current="page">Kullanım</a>
+        <a href="../../../3b-yapi/">3B Yapı</a>
+        <a href="../../../kurulum/">Kurulum ve kayıt</a>
+      </nav>
+    </div>
+    <nav class="yol-gosterge" aria-label="Konum"><a href="../../">Kullanım</a> ▸ <a href="../">İmar</a></nav>
+    <h1>Tapu-Çizim Denetimi: alan farkı, eksik tapu alanı, çakışma, aynı numara, yapı taşması</h1>
+    
+  </div>
+</header>
+<main class="kap kullanim" id="icerik">
+<p class="amac">Projedeki parselleri tapu bilgileriyle ve birbirleriyle karşılaştırır, parsel dışına taşan yapıları bulur ve hepsini tek raporda verir. Çizimde hiçbir şeyi değiştirmez.</p>
+<p class="onkosul"><b>Önce:</b> Parseller oluşturulmuş olmalı. Yapı taşması için yapılar kapalı çizgi olmalı.</p>
+<h2>Adımlar</h2>
+<ol class="adimlar"><li><p><b class="komut" title="Programda Ctrl+K ile adını yazarak açılır">Tapu-Çizim Denetimi</b> düğmesine basın. Pencere açıkken harita gezilebilir.</p><span class="ipucu">Şeritte İmar sekmesi</span></li>
+<li><p>&quot;Parsel katmanları&quot;nda denetlenecek katmanları işaretleyin. Kadastro ve imar parselleri üst üsteyse yalnız birinin katmanını seçin; ikisi birden seçilirse hepsi çakışma görünür.</p></li>
+<li><p>Yapılar için kaynağı siz gösterirsiniz: &quot;Katmandan&quot; seçip yapı katmanını işaretleyin ya da &quot;Haritadaki seçimden&quot; seçip yapıları haritada seçin ve &quot;Seçimi al&quot;a basın. Program hangi çizginin yapı olduğunu tahmin etmez; &quot;Yapılar denetlenmesin&quot;de bırakırsanız taşma denetlenmez.</p></li>
+<li><p>&quot;Denetle&quot;ye basın. Sekmelerde Alan farkı (yanılma sınırını aşan, sınıra eşit olan ya da ölçek/yöntemi eksik parseller), Tapu alanı eksik, Parsel çakışması, Aynı numara ve Yapı taşması listelenir.</p></li>
+<li><p>Satıra tıklayınca ilgili parsel ya da yapı seçilir ve harita oraya gider. Çakışan ve taşan kısımlar haritada işaretlenir; pencere kapanınca işaretler silinir.</p></li>
+<li><p>Yapı taşmasında m², zemin tespit krokisiyle aynı hesaptır: 0,05 m² ve altı yazılmaz, parselin içindeki başka parsele (deliğe) giren kısım da taşmadır. &quot;Taştığı yer&quot; sütunu komşu parselleri ve parsel olmayan yeri ayrı verir.</p></li>
+<li><p>&quot;Excel&quot; ya da &quot;PDF&quot; ile raporun tamamını kaydedin. Çizim denetimden sonra değişirse pencerede uyarı çıkar; &quot;Yeniden denetle&quot;ye basın.</p></li></ol>
+<p class="uyari"><b>Dikkat:</b> Yapının parseli, en büyük kısmının içinde kaldığı parsel sayılır. Yarıdan çoğu komşuda olan yapıda &quot;Parsel&quot; sütununu kontrol edin.</p>
+<h2>İlgili konular</h2>
+<ul class="konular"><li><a href="../../imar/malik-ice-aktar/">Toplu veri al: tapu verisini Excel, CSV ya da XML'den parsellere eşleştirme</a><span>Tapu malik, hisse, cins, yüzölçüm, şerh ve beyan bilgisini Excel, CSV ya da XML dosyasından alır, projedeki parsellerle eşleştirir ve tek seferde yazar; parsel parsel elle girişi gereksiz kılar.</span></li>
+<li><a href="../../imar/tapu-verisi-dosyasi/">Tapu veri dosyası (.htv): tapu verisini projeden ayrı kaydetme ve başka bilgisayarda açma</a><span>Parsellerin tapu verisini (malik, hisse, şerh/beyan, cins, yüzölçüm, 18. madde girdileri ve dağıtımı) projeden ayrı küçük bir dosyaya kaydeder; başka bir bilgisayarda o projeyle karşılaştırıp alır.</span></li></ul>
+<p class="programda">Programda aynı konuyu <b>F1</b> ile açılan yardımda “Tapu-Çizim Denetimi: alan farkı, eksik tapu alanı, çakışma, aynı numara, yapı taşması” diye arayarak bulabilirsiniz; oradaki komut adlarına tıklayınca komut çalışır.</p>
+</main>
+<footer>
+  <div class="kap">
+    <nav aria-label="Alt bağlantılar"><a href="../../../">Ana sayfa</a><a href="../../../kullanim/">Kullanım</a><a href="../../../3b-yapi/">3B Yapı</a><a href="../../../kurulum/">Kurulum ve kayıt</a><a href="../../../gizlilik/">Gizlilik ve kişisel veriler</a><a href="../../../kosullar/">Kullanım koşulları</a></nav>
+    <p>Bu sayfalar programdaki yardımdan (F1) üretilir. Program hesap ve çizimde yardımcıdır; tescile konu belgeler yetkili mühendisin kontrolüyle hazırlanır. Program olduğu gibi sunulur; kullanımından doğabilecek zararlardan geliştirici sorumlu tutulamaz.</p>
+    <p>Netcad ve GeoCAD ilgili sahiplerinin markalarıdır. HaritaOfis CAD bu firmalarla bağlantılı değildir; adlar yalnız dosya uyumluluğunu belirtmek için kullanılır.</p>
+    <p><b>Geliştirici:</b> BM TAN MÜHENDİSLİK İNŞ. TUR. VE TİC. LTD. ŞTİ. · Bitez / Bodrum / Muğla · <a href="mailto:info@bmtanmuhendislik.com">info@bmtanmuhendislik.com</a> · <a href="tel:+902523133023">0252 313 3023</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://haritaofis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
